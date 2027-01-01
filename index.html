@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>2027 설 연휴 삿포로 4인 가족 실전 예약 보고서 (2/6~2/9 항공 확정)</title>
+  <title>2027 설 연휴 삿포로 4인 가족 가성비 실전 보고서 (식비 제외 200만원 이내 · 경차/소형4WD/톨비/주유 포함)</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
@@ -44,7 +44,6 @@
       color: #1f2937;
     }
 
-    /* Sticky Topbar */
     .topbar {
       position: sticky;
       top: 0;
@@ -69,11 +68,7 @@
       gap: 14px;
       flex-wrap: wrap;
     }
-    .topbar-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--ink);
-    }
+    .topbar-title { font-size: 14px; font-weight: 700; color: var(--ink); }
     .mini-tabs {
       display: inline-flex;
       background: #f3f4f6;
@@ -124,16 +119,16 @@
     }
     .doc-header h1 {
       margin: 0 0 10px;
-      font-size: 27px;
+      font-size: 26.5px;
       font-weight: 800;
-      line-height: 1.3;
+      line-height: 1.32;
       letter-spacing: -0.02em;
     }
     .doc-lead {
       margin: 0;
-      font-size: 15.5px;
+      font-size: 15.3px;
       color: var(--body);
-      max-width: 960px;
+      max-width: 980px;
     }
     .meta-bar {
       display: grid;
@@ -145,22 +140,17 @@
       border: 1px solid var(--line);
       border-radius: 8px;
     }
-    @media (max-width: 860px) {
-      .meta-bar { grid-template-columns: repeat(2, 1fr); }
-    }
+    @media (max-width: 860px) { .meta-bar { grid-template-columns: repeat(2, 1fr); } }
     .meta-item .k { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
     .meta-item .v { font-size: 13.8px; font-weight: 700; color: var(--ink); }
 
-    /* Primary 3-Tab Switcher */
     .dest-tabs {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
       margin-bottom: 32px;
     }
-    @media (max-width: 820px) {
-      .dest-tabs { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 820px) { .dest-tabs { grid-template-columns: 1fr; } }
     .dest-tab {
       text-align: left;
       padding: 17px 20px;
@@ -203,38 +193,23 @@
     .tab-pane { display: none; }
     .tab-pane.active { display: block; }
 
-    /* Summary Strip */
     .summary-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
       margin-bottom: 38px;
     }
-    @media (max-width: 900px) {
-      .summary-strip { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 900px) { .summary-strip { grid-template-columns: 1fr; } }
     .summary-box {
       border: 1px solid var(--line);
       border-radius: 8px;
       padding: 18px 20px;
       background: #fff;
     }
-    .summary-box .s-label {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-    .summary-box .s-headline {
-      font-size: 16.5px;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 8px;
-      line-height: 1.38;
-    }
-    .summary-box p { margin: 0; font-size: 13.5px; color: var(--body); }
+    .summary-box .s-label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 6px; }
+    .summary-box .s-headline { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 8px; line-height: 1.38; }
+    .summary-box p { margin: 0; font-size: 13.4px; color: var(--body); }
 
-    /* Section */
     .sec { margin-bottom: 52px; scroll-margin-top: 76px; }
     .sec-head {
       display: flex;
@@ -255,27 +230,16 @@
       align-items: baseline;
       gap: 10px;
     }
-    .sec-idx {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-    }
+    .sec-idx { font-size: 13px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
     .sec-caption { font-size: 13px; color: var(--muted); }
 
-    /* Clean Tables */
     .tbl-scroll {
       width: 100%;
       overflow-x: auto;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13.8px;
-      background: #fff;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 13.7px; background: #fff; }
     thead th {
       background: var(--surface);
       color: var(--body);
@@ -298,6 +262,7 @@
     th.r, td.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .price-main { font-size: 15px; font-weight: 700; color: var(--ink); }
     .price-accent { font-size: 15px; font-weight: 700; color: var(--accent); }
+    .price-ok { font-size: 15px; font-weight: 800; color: var(--ok); }
     .subtext { display: block; font-size: 12.2px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
 
     .tag {
@@ -347,8 +312,8 @@
       color: var(--body);
     }
     .note-box.accent { border-left-color: var(--accent); background: #f8faff; }
+    .note-box.ok { border-left-color: var(--ok); background: #f0fdf4; }
 
-    /* Calculator */
     .calc-panel {
       border: 1px solid var(--line);
       border-radius: 8px;
@@ -393,10 +358,9 @@
     .calc-total { font-size: 22px; font-weight: 800; color: var(--ink); }
     .calc-per { font-size: 14px; font-weight: 600; color: var(--accent); margin-left: 8px; }
 
-    /* Master-Detail Planner */
     .planner-wrap {
       display: grid;
-      grid-template-columns: 290px 1fr;
+      grid-template-columns: 295px 1fr;
       gap: 20px;
       align-items: start;
     }
@@ -423,9 +387,9 @@
     }
     .case-btn .cb-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 6px; }
     .case-btn .cb-id { font-size: 13px; font-weight: 800; color: var(--ink); }
-    .case-btn .cb-title { font-size: 13.4px; font-weight: 600; color: var(--body); line-height: 1.38; margin-bottom: 6px; }
+    .case-btn .cb-title { font-size: 13.2px; font-weight: 600; color: var(--body); line-height: 1.38; margin-bottom: 6px; }
     .case-btn .cb-price { font-size: 15px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
-    .case-btn .cb-dates { font-size: 11.8px; color: var(--muted); margin-top: 2px; }
+    .case-btn .cb-dates { font-size: 11.7px; color: var(--muted); margin-top: 3px; line-height: 1.35; }
 
     .case-detail {
       border: 1px solid var(--line);
@@ -441,21 +405,31 @@
       flex-wrap: wrap;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--line);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
-    .cd-head h3 { margin: 6px 0 4px; font-size: 18.5px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
-    .cd-dates { font-size: 13px; color: var(--muted); font-weight: 500; }
+    .cd-head h3 { margin: 6px 0 4px; font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+    .cd-dates { font-size: 12.8px; color: var(--muted); font-weight: 500; }
     .cd-price-box {
       text-align: right;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 7px;
       padding: 10px 15px;
-      min-width: 210px;
+      min-width: 225px;
     }
     .cd-price-box .big { font-size: 20px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
     .cd-price-box .small { font-size: 12.5px; color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
-    .cd-summary { margin: 0 0 22px; font-size: 14px; color: var(--body); line-height: 1.6; }
+    .cd-summary { margin: 0 0 12px; font-size: 14px; color: var(--body); line-height: 1.6; }
+    .cd-alt-strip {
+      margin: 0 0 22px;
+      padding: 9px 13px;
+      border-radius: 6px;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      font-size: 12.8px;
+      color: #166534;
+      font-weight: 600;
+    }
     .cd-block-title {
       font-size: 14.5px;
       font-weight: 700;
@@ -476,6 +450,103 @@
     .bk-item { font-size: 13.8px; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
     .bk-spec { font-size: 12.2px; color: var(--muted); line-height: 1.45; margin-bottom: 9px; }
 
+    /* Day-by-Day Editorial Photo Itinerary Cards (1 real photo per day) */
+    .day-photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 820px) { .day-photo-grid { grid-template-columns: 1fr; } }
+    .day-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+    .day-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #f3f4f6;
+      overflow: hidden;
+    }
+    .day-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 24%;
+      display: block;
+    }
+    .day-chip {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(17, 24, 39, 0.86);
+      color: #ffffff;
+      font-size: 11.8px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 5px;
+      backdrop-filter: blur(4px);
+    }
+    .day-spend-chip {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(255, 255, 255, 0.94);
+      color: #111827;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 5px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    .day-photo-cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px 12px 7px;
+      background: linear-gradient(to top, rgba(17, 24, 39, 0.78), rgba(17, 24, 39, 0));
+      color: #f9fafb;
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+    .day-body {
+      padding: 13px 15px 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .day-title {
+      margin: 0;
+      font-size: 14.3px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.38;
+    }
+    .day-route {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      background: var(--accent-soft);
+      padding: 5px 8px;
+      border-radius: 5px;
+      line-height: 1.4;
+    }
+    .day-ul {
+      margin: 2px 0 0;
+      padding-left: 16px;
+      font-size: 12.6px;
+      color: var(--body);
+      line-height: 1.5;
+    }
+    .day-ul li { margin-bottom: 4px; }
+
     .sroad-box {
       background: #fafaf8;
       border: 1px solid var(--line);
@@ -488,7 +559,6 @@
     .tl-group-row td { background: #f3f4f6 !important; font-weight: 700; font-size: 12.8px; color: var(--ink); padding: 9px 14px; }
     .tl-total-row td { background: #f8faff !important; border-top: 2px solid var(--ink); font-weight: 800; color: var(--ink); font-size: 14.5px; }
 
-    /* Map */
     .map-block { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
     .map-header {
       padding: 14px 18px;
@@ -561,11 +631,11 @@
 <header class="topbar">
   <div class="topbar-inner">
     <div class="topbar-left">
-      <div class="topbar-title">2027 설 연휴 삿포로 확정 가이드 (2/6~2/9)</div>
+      <div class="topbar-title">2027 설 연휴 삿포로 확정 가이드 (식비 제외 200만원 이내 · 경차~미니밴 비교)</div>
       <div class="mini-tabs">
-        <button class="mini-tab active" data-tab="plan" onclick="switchTab('plan', true)">확정 코스 · 예산</button>
-        <button class="mini-tab" data-tab="rental" onclick="switchTab('rental', true)">렌터카 업체별 비교</button>
-        <button class="mini-tab" data-tab="hotels" onclick="switchTab('hotels', true)">숙소 플랫폼별 비교</button>
+        <button class="mini-tab active" data-tab="plan" onclick="switchTab('plan', true)">200만 이내 코스·예산</button>
+        <button class="mini-tab" data-tab="rental" onclick="switchTab('rental', true)">경차·소형·미니밴·톨·유류</button>
+        <button class="mini-tab" data-tab="hotels" onclick="switchTab('hotels', true)">가성비~4.5성 숙소 비교</button>
       </div>
     </div>
     <nav class="topbar-nav" id="topbar-anchors"></nav>
@@ -575,29 +645,28 @@
 <main class="page">
 
   <section class="doc-header">
-    <div class="doc-kicker">Flight Confirmed · HA2638714658 · Trinity Airways (T'way) 4 Adults</div>
-    <h1>2027 설 연휴 삿포로 3박 4일 실전 예약 리포트 (렌터카 업체 · 숙소 · 코스)</h1>
+    <div class="doc-kicker">Flight Confirmed · HA2638714658 · 식비 제외 [숙소 2실 + 4WD 렌터카 + 기름값 + 톨비 + 주차비] 정밀 산출</div>
+    <h1>2027 설 연휴 삿포로 3박 4일 가성비·퀄리티 실전 보고서 (식비 제외 122.6만 ~ 195.6만 원 달성)</h1>
     <p class="doc-lead">
-      결제 완료된 <strong>트리니티항공(구 티웨이항공) 4인 왕복 스케줄(<code>2/6 토 10:20 ICN→13:10 CTS</code> / <code>2/9 화 14:40 CTS→ICN</code>)</strong>에 맞춰,
-      <strong>타비라이 · 마이리얼트립 신치토세공항 10개 렌터카 업체 실측 견적(<code>2/6 14:00 ~ 2/9 12:00</code>, 딱 70시간 = 3일 요금)</strong>과
-      필수 조건(<strong>2실 · 트윈 침대 2개 · 성인 4인 조식 · 금연</strong>) 숙소를 전면 재조사해 정리했습니다.
+      확정된 <strong>트리니티항공(구 티웨이항공) 4인 왕복(<code>2/6 토 10:20 ICN→13:10 CTS</code> / <code>2/9 화 14:40 CTS→ICN</code>)</strong> 일정에 맞춰,
+      가족여행 필수 조건(<strong>2실 · 트윈 침대 2개 · 성인 4인 조식 · 금연</strong>)을 100% 지키면서도 <strong>식비를 제외한 [숙소 2실 + 4WD 완전자차 렌터카 + 기름값 + 고속도로 톨비 + 주차비] 총합을 122.6만 ~ 195.6만 원(200만 원 이내!)</strong>으로 맞춘 실전 플랜과 <strong>경차(660cc) vs 소형 하이브리드/SUV 4WD vs 6인승 시엔타</strong> 전수 비교입니다.
     </p>
     <div class="meta-bar">
       <div class="meta-item">
-        <div class="k">확정 항공 스케줄 (성인 4명)</div>
-        <div class="v num">2/6(토) 10:20 출국 · 2/9(화) 14:40 귀국</div>
+        <div class="k">예산 산출 기준 (식비·쇼핑 제외)</div>
+        <div class="v">숙소 2실 + 4WD렌트 + 기름값 + 톨비 + 주차</div>
       </div>
       <div class="meta-item">
-        <div class="k">렌터카 골든타임 (72시간 이내 3일 과금)</div>
-        <div class="v num">2/6 14:00 픽업 → 2/9 11:30~12:00 반납</div>
+        <div class="k">200만 원 이내 달성 여부</div>
+        <div class="v num" style="color:var(--ok);">122.6만 ~ 195.6만 원 (4개 케이스 달성!)</div>
       </div>
       <div class="meta-item">
-        <div class="k">숙소 고정 필수 조건</div>
+        <div class="k">경차 vs 소형 4WD 실측 반전</div>
+        <div class="v num">경차 N-BOX 21.4만 = 소형 4WD 21.4~22.1만</div>
+      </div>
+      <div class="meta-item">
+        <div class="k">숙소 고정 필수 조건 (타협 없음)</div>
         <div class="v">트윈(2베드) 2실 · 4인 조식 · 금연</div>
-      </div>
-      <div class="meta-item">
-        <div class="k">실시간 조회 기준 · 환율</div>
-        <div class="v num">2027-01-01 14:35 KST (100엔 = 816.34원)</div>
       </div>
     </div>
   </section>
@@ -605,148 +674,168 @@
   <!-- PRIMARY 3-TAB SWITCHER -->
   <div class="dest-tabs" role="tablist">
     <button class="dest-tab active" data-tab="plan" onclick="switchTab('plan', false)">
-      <div class="dt-eyebrow"><span>TAB 01 · COURSE &amp; BUDGET</span><span>항공 외 261만 ~ 490만원</span></div>
-      <div class="dt-title">확정 항공 맞춤 4대 코스 · 예산</div>
-      <div class="dt-sub">2+1 거점분리(추천) · 10만원대 연박 · S자 로드맵 · 시간순 비용 · 지도</div>
+      <div class="dt-eyebrow"><span>TAB 01 · UNDER 2M KRW PLANS</span><span>식비 제외 122.6만 ~ 195.6만원</span></div>
+      <div class="dt-title">200만 이내 코스 · 일차별 포토 · 예산</div>
+      <div class="dt-sub">2+1 도심4.5성 포함(195.6만) · 대욕장+6인승밴(181.5만) · 뉴오지 3박(122.6만)</div>
     </button>
     <button class="dest-tab" data-tab="rental" onclick="switchTab('rental', false)">
-      <div class="dt-eyebrow"><span>TAB 02 · RENTAL CAR VENDORS</span><span>10개 업체 정밀 비교</span></div>
-      <div class="dt-title">렌터카 업체별 · 마이리얼트립 비교</div>
-      <div class="dt-sub">오릭스 · 닛폰 · 버젯(AVIS) · 타임즈 · 토요타 · SIXT · IX Rental 실측</div>
+      <div class="dt-eyebrow"><span>TAB 02 · KEI VS COMPACT VS MINIVAN</span><span>렌트+기름+톨 합계 29.9만원~</span></div>
+      <div class="dt-title">경차 · 소형 4WD · 시엔타 · 유류/톨비</div>
+      <div class="dt-sub">경차(660cc) 한계 vs 동가격 5인승 소형 4WD · 360km 기름값·HEP 톨비 정밀 계산</div>
     </button>
     <button class="dest-tab" data-tab="hotels" onclick="switchTab('hotels', false)">
-      <div class="dt-eyebrow"><span>TAB 03 · HOTELS (TWIN · BF · NS)</span><span>마이리얼트립 · 하나투어 · 트립닷컴</span></div>
-      <div class="dt-title">숙소 플랫폼별 실결제가 비교</div>
-      <div class="dt-sub">도마코마이 15.1만/박 · 2/8 평일 도심 4.5성 분리 · 홀리데이인 오도리 IHG</div>
+      <div class="dt-eyebrow"><span>TAB 03 · VALUE 3.5~4.5★ HOTELS</span><span>마이리얼트립 · 하나투어 · 트립닷컴</span></div>
+      <div class="dt-title">가성비 4성 · 온천리조트 숙소 비교</div>
+      <div class="dt-sub">오타루 노천온천 리조트(189만) · 아스펜4성 1박(89.1만) · 몬테레이4.5성(100.4만)</div>
     </button>
   </div>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 1: CONFIRMED FLIGHT COURSE & BUDGET & MAP                  -->
+  <!-- TAB PANE 1: UNDER-2M KRW COURSES, DAY PHOTOS, CALCULATOR & MAP      -->
   <!-- =================================================================== -->
   <div class="tab-pane active" id="pane-plan">
 
     <section class="summary-strip">
       <div class="summary-box">
-        <div class="s-label">확정 항공편이 만든 최고의 이점</div>
-        <div class="s-headline">13:10 도착 / 14:40 출발<br/>→ 렌터카 70시간(딱 3일 요금!)</div>
+        <div class="s-label">핵심 결론 1 · 식비 제외 200만 원 이내 가능?</div>
+        <div class="s-headline" style="color:var(--ok);">충분히 가능합니다! (122.6만 ~ 195.6만)<br/>도심 4.5성 온천호텔 포함해도 195.6만 원!</div>
         <p>
-          일본 렌터카는 24시간 단위 과금입니다. <code>2/6 14:00 픽업 ~ 2/9 12:00 반납</code>은 <strong>69.5~70시간(72시간 이내)</strong>이라 4일치가 아닌 <strong>3일치 요금(오릭스 4WD 미니밴 49,104엔 = 약 40.1만 원)</strong>으로 끊어집니다.
+          주말 2박 도마코마이 뉴오지(61.5만) + 월요일 1박 삿포로 도심 4.5성 몬테레이 천연온천(100.4만) + 소형 하이브리드 4WD 완전자차(22.15만) + 무제한 톨비(6.73만) + 기름값·주차(4.83만)까지 <strong>전부 합쳐 1,956,401원</strong>입니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">숙소비 150만 원 아끼는 핵심 전략</div>
-        <div class="s-headline">토·일 2박 도마코마이(61.5만)<br/>+ 월요일 1박 도심 4.5성(100.4만)</div>
+        <div class="s-label">핵심 결론 2 · 경차(660cc) vs 소형 4WD 반전</div>
+        <div class="s-headline">경차 N-BOX(21.4만)와 5인승 소형 4WD<br/>(21.4~22.1만)가 가격이 완전히 같습니다!</div>
         <p>
-          눈축제 주말(2/6~7) 도심은 1실 70만~100만 원이지만 월요일(2/8) 밤은 반값으로 떨어집니다. <strong>주말 2박 뉴오지 + 월요일 1박 몬테레이 에델호프(천연온천 스파)</strong>로 나누면 3박 합계 <strong>161.9만 원</strong>에 도심 눈축제 도보 관람까지 해결됩니다.
+          성인 4명 탑승 시 경차는 트렁크가 거의 없고 고속도로 오르막이 버겁습니다. <strong>단 0원~7천 원 차이로 1,300~1,500cc 5인승 4WD(Fit Hybrid·Rocky·Note)</strong>를 빌릴 수 있고, <strong>+7.9만 원이면 캐리어 4개가 실리는 6인승 시엔타 하이브리드 4WD(30.0만)</strong>가 됩니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">마이리얼트립 vs 타비라이 결론</div>
-        <div class="s-headline">렌터카: 타비라이 직영(오릭스·버젯) 우위<br/>도심숙소: 마이리얼트립 홀리데이인 IHG 강세</div>
+        <div class="s-label">핵심 결론 3 · 기름값 + 톨비 실측 합계</div>
+        <div class="s-headline">360km 기름값 단 3.2~3.4만 원(HV)<br/>+ HEP 4일 무제한 톨비 6.73만 원!</div>
         <p>
-          동일 <code>AVIS 델리카 4WD</code>도 타비라이(NOC 포함 45.0만)가 마이리얼트립(기본보장 50.3만)보다 저렴합니다. 반면 도심 숙소는 마이리얼트립의 <strong>홀리데이 인 오도리 IHG(294.8~327.2만, ~2/4 무료취소)</strong>가 매우 우수합니다.
+          하이브리드 4WD(<code>Fit HV</code> / <code>Aqua HV</code> / <code>Sienta HV</code>)는 겨울 히터 가동 시에도 약 16~17km/L가 나와 3박 4일 총 주유비가 <strong>약 22L(3.2~3.4만 원)</strong>에 불과합니다. 렌트+기름+무제한 톨비를 다 합쳐도 <strong>32.1만 원</strong>입니다.
         </p>
       </div>
     </section>
 
-    <!-- PLAN 01: 4 CASES SUMMARY TABLE -->
+    <!-- PLAN 01: 5 VALUE CASES SUMMARY TABLE (FOOD EXCLUDED) -->
     <section class="sec" id="plan-summary">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">01</span> 확정 항공편(2/6~2/9) 맞춤 4가지 예산·코스 비교표</h2>
-        <span class="sec-caption">항공권(HA2638714658)은 결제 완료되었으므로 앞으로 지출할 [숙소 2실 + 4WD 렌터카·톨·유류·주차 + 4인 식비·온천] 합계입니다</span>
+        <h2 class="sec-title"><span class="sec-idx">01</span> 식비 제외 [숙소 2실 + 4WD 렌터카(NOC포함) + 기름값 + 톨비 + 주차비] 5가지 실전 조합 비교</h2>
+        <span class="sec-caption">모든 케이스는 [트윈 침대 2개 × 2실 · 성인 4인 조식 포함 · 금연] 및 [70시간=3일 과금 4WD+스노우타이어+NOC 완전자차] 기준입니다</span>
       </div>
       <div class="tbl-scroll">
         <table>
           <thead>
             <tr>
-              <th>케이스 · 전략</th>
+              <th>케이스 · 200만 달성 여부</th>
               <th>숙소 2실 (트윈 2베드 · 4인 조식 · 금연)</th>
-              <th>4WD 미니밴 · 교통비 (70시간)</th>
-              <th class="r">4인 식비·온천·입장</th>
-              <th class="r">항공 외 추가 총액<br/><span style="font-weight:400;">(1인당 추가액)</span></th>
-              <th>상세 코스</th>
+              <th>4WD 차량 (NOC 완전자차 포함)</th>
+              <th class="r">기름값 + 톨비 + 주차</th>
+              <th class="r">식비 제외 총액<br/><span style="font-weight:400;">(1인당 고정경비)</span></th>
+              <th>포토 코스·예약</th>
             </tr>
           </thead>
           <tbody>
             <tr class="row-recommended">
               <td>
-                <span class="tag tag-blue">밸런스 1위 강력 추천</span><br/>
-                <strong>Case P-1 · 2+1 거점분리</strong>
-                <span class="subtext">주말 피크 회피 + 마지막 밤 도심 눈축제 도보</span>
+                <span class="tag tag-blue">200만 이내 최고퀄리티 ★1위</span><br/>
+                <strong>Case V-1 · 2+1 도심 4.5성 포함</strong>
+                <span class="subtext">아스펜 4성(89.1만) 대체 시 <strong>184.3만 원!</strong></span>
               </td>
               <td>
-                <strong>2/6~8 뉴오지 2박(61.5만) + 2/8~9 몬테레이 4.5성 1박(100.4만)</strong>
-                <span class="subtext num">합계 1,619,255원 (평균 1실 1박 26.9만 · 몬테레이 ~2/3 무료취소)</span>
+                <strong>2/6~8 뉴오지 2박(61.5만) + 2/8 몬테레이 4.5성 1박(100.4만)</strong>
+                <span class="subtext num">합계 1,619,255원 (14층 천연온천 스파 · ~2/03 무료취소)</span>
               </td>
               <td>
-                오릭스 Step Wagon 4WD + NOC<span class="subtext num">542,500원 (렌트 40.1만+HEP·유류·주차1박)</span>
+                오릭스 Fit Hybrid / Rocky SUV 4WD<span class="subtext num">221,498원 (시엔타 6인승 변경 시 +7.86만)</span>
               </td>
-              <td class="r num">1,210,000원<span class="subtext">온천·카이센동·대게</span></td>
-              <td class="r num"><span class="price-main">3,371,755원</span><span class="subtext">1인 842,939원</span></td>
-              <td><button class="ext-link primary" onclick="selectCase('P-1', true)">코스·예약 보기 →</button></td>
+              <td class="r num">115,648원<span class="subtext">HEP 6.73만+기름·주차 4.83만</span></td>
+              <td class="r num"><span class="price-ok">1,956,401원</span><span class="subtext">1인 489,100원</span></td>
+              <td><button class="ext-link primary" onclick="selectCase('V-1', true)">일정·사진 보기 →</button></td>
             </tr>
-            <tr>
+            <tr class="row-recommended">
               <td>
-                <span class="tag tag-ok">10만원대 초가성비</span><br/>
-                <strong>Case P-2 · 도마코마이 3박 연박</strong>
-                <span class="subtext">짐 이동 0회 · 무료 평면주차 · 최단 공항 반납</span>
+                <span class="tag tag-ok">초가성비 · 예산 77만 여유</span><br/>
+                <strong>Case V-2 · 뉴오지 3박 연박</strong>
+                <span class="subtext">시엔타 6인승 업그레이드 시 <strong>130.7만 원!</strong></span>
               </td>
               <td>
                 <strong>그랜드 호텔 뉴 오지 도마코마이 3박 연박</strong>
-                <span class="subtext num">905,516원 (1실 1박 150,919원 · 코코 도마코마이 91.3만)</span>
+                <span class="subtext num">905,516원 (1실 1박 150,919원 · 평면 무료주차)</span>
               </td>
               <td>
-                오릭스 Step Wagon 4WD + NOC<span class="subtext num">526,200원 (렌트 40.1만+HEP·유류·주차0원)</span>
+                오릭스 Fit Hybrid / Rocky SUV 4WD<span class="subtext num">221,498원 (타임즈 Note 21.39만 동일)</span>
               </td>
-              <td class="r num">1,180,000원<span class="subtext">온천·오타루·징기스칸</span></td>
-              <td class="r num"><span class="price-accent">2,611,716원</span><span class="subtext">1인 652,929원</span></td>
-              <td><button class="ext-link" onclick="selectCase('P-2', true)">코스·예약 보기 →</button></td>
+              <td class="r num">99,348원<span class="subtext">HEP 6.73만+기름·주차 3.2만</span></td>
+              <td class="r num"><span class="price-ok">1,226,362원</span><span class="subtext">1인 306,591원</span></td>
+              <td><button class="ext-link primary" onclick="selectCase('V-2', true)">일정·사진 보기 →</button></td>
             </tr>
-            <tr>
+            <tr class="row-recommended">
               <td>
-                <span class="tag">대욕장 온천 힐링</span><br/>
-                <strong>Case P-3 · 대욕장 호텔 3박 연박</strong>
-                <span class="subtext">매일 밤 대욕장 + 노보리베츠·호헤이쿄 2대 명탕</span>
+                <span class="tag tag-ok">200만 이내 · 대욕장+캐리어4개</span><br/>
+                <strong>Case V-3 · 대욕장 3박 + 시엔타 6인승</strong>
+                <span class="subtext">소형 4WD 선택 시 <strong>173.5만 원!</strong></span>
               </td>
               <td>
                 <strong>뉴 도마코마이 프린스 호텔 나고미 3박 연박</strong>
-                <span class="subtext num">1,413,780원 (1실 1박 235,630원 · 대욕장 · ~1/27 무료취소)</span>
+                <span class="subtext num">1,413,780원 (인공온천 대욕장 · ~1/27 무료취소)</span>
               </td>
               <td>
-                오릭스 Step Wagon 4WD + NOC<span class="subtext num">526,200원 (버젯 Delica 변경 시 +4.9만)</span>
+                <strong>오릭스 Sienta Hybrid 6인승 4WD</strong><span class="subtext num">300,070원 (24~26인치 캐리어 4개 수납!)</span>
               </td>
-              <td class="r num">1,250,000원<span class="subtext">2대 명탕·대게 만찬</span></td>
-              <td class="r num"><span class="price-main">3,189,980원</span><span class="subtext">1인 797,495원</span></td>
-              <td><button class="ext-link" onclick="selectCase('P-3', true)">코스·예약 보기 →</button></td>
+              <td class="r num">101,348원<span class="subtext">HEP 6.73만+기름·주차 3.4만</span></td>
+              <td class="r num"><span class="price-ok">1,815,198원</span><span class="subtext">1인 453,800원</span></td>
+              <td><button class="ext-link primary" onclick="selectCase('V-3', true)">일정·사진 보기 →</button></td>
             </tr>
             <tr>
               <td>
-                <span class="tag">삿포로 도심 4성 연박</span><br/>
-                <strong>Case P-4 · 시내 3박 연박</strong>
-                <span class="subtext">눈축제 도보 관람 · 짐 이동 없음</span>
+                <span class="tag">200만 근접 · 정통 온천리조트</span><br/>
+                <strong>Case V-4 · 오타루 노천온천 리조트 3박</strong>
+                <span class="subtext">삿포로 30분 · 오타루 15분 · 숲속 천연온천</span>
               </td>
               <td>
-                <strong>삿포로 엑셀 호텔 도큐 금연트윈 3박 (트립닷컴)</strong>
-                <span class="subtext num">3,114,338원 (무료취소 · 마이리얼트립 홀리데이인 IHG 294.8~327.2만)</span>
+                <strong>아사리 클라스 호텔 오타루 (금연트윈 27㎡ × 2실)</strong>
+                <span class="subtext num">1,890,150원 (마이리얼트립 ~2/03 무료취소 · 무료주차)</span>
               </td>
               <td>
-                오릭스 Step Wagon 4WD + NOC<span class="subtext num">575,000원 (도심 주차 3박 포함)</span>
+                오릭스 Fit Hybrid / Rocky SUV 4WD<span class="subtext num">221,498원 (4WD 언덕 주행 안정)</span>
               </td>
-              <td class="r num">1,210,000원<span class="subtext">오타루·노보리베츠·대게</span></td>
-              <td class="r num"><span class="price-main">4,899,338원</span><span class="subtext">1인 1,224,835원</span></td>
-              <td><button class="ext-link" onclick="selectCase('P-4', true)">코스·예약 보기 →</button></td>
+              <td class="r num">77,470원<span class="subtext">실비ETC 4.55만+기름·주차 3.2만</span></td>
+              <td class="r num"><span class="price-accent">2,189,118원</span><span class="subtext">1인 547,280원</span></td>
+              <td><button class="ext-link" onclick="selectCase('V-4', true)">일정·사진 보기 →</button></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="tag">비교 기준선 · 도심 4성 연박</span><br/>
+                <strong>Case V-5 · 삿포로 도심 3박 연박</strong>
+                <span class="subtext">오도리 공원 도보 3분 · 주말 피크 포함</span>
+              </td>
+              <td>
+                <strong>홀리데이 인 &amp; 스위트 오도리 공원 IHG (대욕장)</strong>
+                <span class="subtext num">2,948,452원 (4싱글 복층스위트 · 엑셀도큐 트윈2실 311.4만)</span>
+              </td>
+              <td>
+                오릭스 Fit Hybrid / Rocky SUV 4WD<span class="subtext num">221,498원</span>
+              </td>
+              <td class="r num">148,248원<span class="subtext">HEP 6.73만+기름2.6만+주차3박 5.5만</span></td>
+              <td class="r num"><span class="price-main">3,318,198원</span><span class="subtext">1인 829,550원</span></td>
+              <td><button class="ext-link" onclick="selectCase('V-5', true)">일정·사진 보기 →</button></td>
             </tr>
           </tbody>
         </table>
       </div>
+      <div class="note-box ok">
+        <strong>한눈에 보는 예산 가이드:</strong> 식비를 제외하고 <strong>200만 원 안쪽</strong>으로 맞추면서 호텔 퀄리티까지 챙기려면 ① <strong>Case V-1(184.3만~195.6만 · 주말 2박 뉴오지 + 월요일 1박 도심 4~4.5성 호텔)</strong> 또는 ② <strong>Case V-3(173.5만~181.5만 · 3박 내내 온천 대욕장 호텔 + 6인승 시엔타 하이브리드 4WD)</strong>가 가장 만족도가 높고, 식비까지 포함해서 전체 지출을 최소화하려면 ③ <strong>Case V-2(고정비 122.6만 원 → 남은 77만 원으로 4인 식비 충당!)</strong>가 최적입니다.
+      </div>
     </section>
 
-    <!-- PLAN 02: INTERACTIVE MASTER-DETAIL COURSE PLANNER -->
+    <!-- PLAN 02: INTERACTIVE MASTER-DETAIL COURSE PLANNER WITH DAY PHOTOS -->
     <section class="sec" id="plan-planner">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">02</span> 케이스별 실전 예약 링크 · 일자별 S자 코스 로드맵 · 시간순 누적 비용</h2>
-        <span class="sec-caption">좌측 케이스를 클릭하면 우측에 예약 순서별 링크, 13:10 도착·14:40 출발 맞춤 S자 동선, 시간순 지출표가 열립니다</span>
+        <h2 class="sec-title"><span class="sec-idx">02</span> 케이스별 예약 링크 · 일자별 현장 포토 일정표 · S자 코스 로드맵 · 고정비 타임라인</h2>
+        <span class="sec-caption">좌측 케이스를 클릭하면 우측에 예약 링크와 1~4일차 대표 현장 사진, S자 동선도, 기름값·톨비 포함 시간순 누적 비용이 표시됩니다</span>
       </div>
       <div class="planner-wrap">
         <div class="case-nav" id="spk-case-nav"></div>
@@ -754,56 +843,63 @@
       </div>
     </section>
 
-    <!-- PLAN 03: CUSTOM BUDGET SIMULATOR (WITH ALREADY-PAID FLIGHT INPUT) -->
+    <!-- PLAN 03: CUSTOM BUDGET SIMULATOR (FOOD EXCLUDED DEFAULT + OPTIONAL TOGGLE) -->
     <section class="sec" id="plan-calc">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">03</span> 맞춤 총예산 계산기 (기결제 항공권 금액 + 숙소 + 렌터카 업체 조합)</h2>
-        <span class="sec-caption">이미 결제하신 하나투어 항공권 총액을 입력하시면 숙소·렌터카 업체 선택에 따른 4인 가족 최종 총경비가 계산됩니다</span>
+        <h2 class="sec-title"><span class="sec-idx">03</span> 맞춤 예산 시뮬레이터 (식비 제외 고정경비 기본 · 경차~미니밴 · 톨비/주유 자동 반영)</h2>
+        <span class="sec-caption">숙소와 차종(경차·소형 4WD·왜건·6인승 시엔타·7인승 미니밴), 톨비 방식을 조합해 200만 원 이내 달성 여부를 바로 확인해 보세요</span>
       </div>
       <div class="calc-panel">
         <div class="calc-grid">
           <div class="calc-field">
-            <label for="sim-paid-air">기결제 항공권 4인 총액 (원 · 선택입력)</label>
-            <input type="number" id="sim-paid-air" value="0" step="10000" min="0" placeholder="예: 2800000 (0 입력 시 추가경비만 계산)" oninput="calcSim()" />
-          </div>
-          <div class="calc-field">
-            <label for="sim-htl">숙소 2실 (2/6~2/9 · 트윈·4인조식·금연)</label>
+            <label for="sim-htl">1. 숙소 2실 (트윈 2베드 · 4인 조식 · 금연)</label>
             <select id="sim-htl" onchange="calcSim()">
-              <option value="1619255" selected>[2+1 추천] 뉴오지 2박 + 몬테레이 삿포로 4.5성 1박 (1,619,255원)</option>
-              <option value="1669547">[2+1 분리] 뉴오지 2박 + 머큐어 스스키노 4성 1박 (1,669,547원)</option>
-              <option value="1742042">[2+1 분리] 뉴오지 2박 + 게이오 플라자 4.5성 1박 (1,742,042원)</option>
-              <option value="905516">[위성 3박] 그랜드 호텔 뉴 오지 도마코마이 (905,516원)</option>
-              <option value="913143">[위성 3박] 코코 호텔 도마코마이 (913,143원)</option>
+              <option value="1619255" selected>[2+1 추천] 뉴오지 2박 + 몬테레이 4.5성 천연온천 1박 (1,619,255원)</option>
+              <option value="1505885">[2+1 가성비] 뉴오지 2박 + 마이스테이스 아스펜 4성 1박 (1,505,885원)</option>
+              <option value="1607456">[2+1 금연명시] 뉴오지 2박 + 삿포로 엑셀 도큐 4성 1박 (1,607,456원)</option>
+              <option value="905516">[초실속 3박] 그랜드 호텔 뉴 오지 도마코마이 (905,516원)</option>
+              <option value="913143">[초실속 3박] 코코 호텔 도마코마이 (913,143원)</option>
               <option value="1413780">[대욕장 3박] 뉴 도마코마이 프린스 호텔 나고미 (1,413,780원)</option>
-              <option value="1802837">[공항7분 3박] 코코 호텔 치토세 금연트윈 (1,802,837원)</option>
-              <option value="2948452">[도심 3박] 홀리데이 인 오도리 IHG 2베드룸 복층스위트 4싱글 (2,948,452원)</option>
-              <option value="3114338">[도심 3박] 삿포로 엑셀 호텔 도큐 금연트윈 (3,114,338원)</option>
-              <option value="3272242">[도심 3박] 홀리데이 인 오도리 IHG 프리미엄 트윈 2실 (3,272,242원)</option>
-              <option value="3555864">[도심 3박] 스스키노 그랑벨 호텔 금연트윈 (3,555,864원)</option>
-              <option value="4229526">[도심 3박] 게이오 플라자 삿포로 4.5성 (4,229,526원)</option>
+              <option value="1802837">[공항7분 3박] 코코 호텔 치토세 34㎡ 금연트윈 (1,802,837원)</option>
+              <option value="1890150">[노천온천 리조트 3박] 아사리 클라스 호텔 오타루 금연트윈 (1,890,150원)</option>
+              <option value="2197104">[4성 스파리조트 3박] 샤터라즈 가토 킹덤 삿포로 금연트윈 (2,197,104원)</option>
+              <option value="2948452">[도심 3박] 홀리데이 인 오도리 IHG 4싱글 복층스위트 (2,948,452원)</option>
+              <option value="3114338">[도심 3박] 삿포로 엑셀 호텔 도큐 금연트윈 2실 (3,114,338원)</option>
             </select>
           </div>
           <div class="calc-field">
-            <label for="sim-car">렌터카 업체 · 차종 (2/6 14:00 ~ 2/9 12:00 · 70시간)</label>
+            <label for="sim-car">2. 렌터카 차급 (70시간 = 딱 3일 과금)</label>
             <select id="sim-car" onchange="calcSim()">
-              <option value="400856" selected>[타비라이] 오릭스 Step Wagon 7인승 4WD+NOC (약 400,856원)</option>
-              <option value="439109">[타비라이] 닛폰 Voxy/Serena 8인승 4WD+NOC (약 439,109원)</option>
-              <option value="440007">[타비라이] 타임즈 Serena 8인승 4WD+NOC포함시 (약 440,007원)</option>
-              <option value="449803">[타비라이] 버젯 Delica D:5 7인승 4WD+NOC (약 449,803원)</option>
-              <option value="502800">[마이리얼트립] AVIS Delica D:5 4WD 기본보장 (502,800원)</option>
-              <option value="632174">[타비라이 VIP] 오릭스 Alphard Hybrid 8인승 4WD+NOC (약 632,174원)</option>
-              <option value="300070">[타비라이 6인승] 오릭스 Sienta Hybrid 4WD+NOC (약 300,070원)</option>
-              <option value="300070">[타비라이 SUV] 오릭스 CX-5 5인승 4WD+NOC (약 300,070원)</option>
-              <option value="384200">[마이리얼트립 SUV] SIXT 혼다 베젤 eHEV 고급보장 (384,200원)</option>
-              <option value="274900">[마이리얼트립 저가] IX Rental 세레나 8인승 기본보장*옵션별도 (274,900원)</option>
+              <option value="221498" selected>[소형HV/SUV ★추천] 오릭스 Fit Hybrid / Rocky 4WD+NOC (221,498원)</option>
+              <option value="213881">[소형 5인승] 타임즈 Nissan Note 4WD+NOC (213,881원)</option>
+              <option value="215514">[소형 5인승] 닛폰 Fit / Corolla 4WD+NOC (215,514원)</option>
+              <option value="204085">[경차 660cc] 혼다 N-WGN 4인승 4WD+NOC (204,085원 · 짐주의)</option>
+              <option value="213881">[경차 660cc] 혼다 N-BOX 4인승 4WD+NOC (213,881원 · 짐주의)</option>
+              <option value="146941">[경차 최저가] MID Delica Mini 4WD 기본보장*NOC별도 (146,941원)</option>
+              <option value="232657">[소형 SUV] 버젯 Toyota Raize 4WD+NOC (232,657원)</option>
+              <option value="247351">[준중형HV/SUV] 타임즈 Prius / CX-30 4WD+NOC (247,351원)</option>
+              <option value="254127">[왜건 트렁크] 닛폰 Corolla Touring 왜건 4WD+NOC (254,127원)</option>
+              <option value="300070">[6인승밴 ★캐리어4개] 오릭스 Sienta Hybrid 4WD+NOC (300,070원)</option>
+              <option value="400856">[7인승 대형밴] 오릭스 Step Wagon 4WD+NOC (400,856원)</option>
             </select>
           </div>
           <div class="calc-field">
-            <label for="sim-etc">톨패스(HEP) · 유류 · 주차 · 현지 식비/온천</label>
-            <select id="sim-etc" onchange="calcSim()">
-              <option value="1351700" selected>2+1 거점분리 기준 (HEP·유류·주차1박 14.2만 + 체류 121만)</option>
-              <option value="1305400">위성거점 3박 무료주차 기준 (HEP·유류 12.5만 + 체류 118만)</option>
-              <option value="1384200">삿포로 도심 3박 유료주차 기준 (HEP·유류·주차3박 17.4만 + 체류 121만)</option>
+            <label for="sim-drive">3. 기름값(360km) + 고속도로 톨비 + 주차비</label>
+            <select id="sim-drive" onchange="calcSim()">
+              <option value="115648" selected>2+1 분리 + 하이브리드 + HEP 무제한톨 + 도심주차1박 (115,648원)</option>
+              <option value="99348">위성거점 3박 무료주차 + 하이브리드 + HEP 무제한톨 (99,348원)</option>
+              <option value="77470">오타루 아사리 거점 + 하이브리드 + 실비 ETC톨 (77,470원)</option>
+              <option value="87100">경차 20% 톨할인(HEP 5.51만) + 가솔린 주유 + 무료주차 (87,100원)</option>
+              <option value="126348">7인승 가솔린 미니밴(기름 5.6만) + HEP 무제한톨 + 주차 (126,348원)</option>
+              <option value="148248">삿포로 도심 3박 유료주차 + 하이브리드 + HEP 무제한톨 (148,248원)</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="sim-meal">4. 현지 식비·온천 합산 여부 (선택)</label>
+            <select id="sim-meal" onchange="calcSim()">
+              <option value="0" selected>제외 — 식비 빼고 고정경비(숙소+렌트+기름+톨+주차)만 계산 (0원)</option>
+              <option value="800000">실속 식비 포함 (+800,000원 · 1인 1일 약 5만원)</option>
+              <option value="1180000">카이센동·징기스칸·대게·당일온천 풀코스 (+1,180,000원)</option>
             </select>
           </div>
         </div>
@@ -820,17 +916,17 @@
     <!-- PLAN 04: INTERACTIVE MAP -->
     <section class="sec" id="plan-map">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">04</span> 확정 동선 스폿 · 신치토세 렌터카 허브 · 후보 숙소 인터랙티브 지도</h2>
-        <span class="sec-caption">좌측 목록을 클릭하면 우측 지도에서 위치와 주행 소요시간·주차 팁을 확인할 수 있습니다</span>
+        <h2 class="sec-title"><span class="sec-idx">04</span> 확정 동선 스폿 · 신치토세 렌터카 허브 · 가성비~4.5성 후보 숙소 지도</h2>
+        <span class="sec-caption">좌측 목록을 클릭하면 우측 지도에서 위치와 고속도로 소요시간·주차 정보를 확인할 수 있습니다</span>
       </div>
       <div class="map-block">
         <div class="map-header">
-          <h3>신치토세 공항 · 도마코마이 거점 · 삿포로 눈축제 · 노보리베츠 · 오타루</h3>
+          <h3>신치토세 공항 · 도마코마이 거점 · 오타루 아사리 온천 · 삿포로 눈축제 · 노보리베츠</h3>
           <div class="tab-group" id="spk-tabs">
             <button class="tab-btn active" onclick="filterSapporo('all', this)">전체 동선</button>
-            <button class="tab-btn" onclick="filterSapporo('base', this)">후보 숙소 비교</button>
+            <button class="tab-btn" onclick="filterSapporo('base', this)">가성비·도심 숙소 비교</button>
             <button class="tab-btn" onclick="filterSapporo('downtown', this)">삿포로 도심·눈축제 확대</button>
-            <button class="tab-btn" onclick="filterSapporo('south', this)">1일차 남부 · 노보리베츠·도야</button>
+            <button class="tab-btn" onclick="filterSapporo('south', this)">1일차 남부 · 노보리베츠</button>
             <button class="tab-btn" onclick="filterSapporo('west', this)">2~3일차 서부 · 오타루·조잔케이</button>
           </div>
         </div>
@@ -844,483 +940,397 @@
   </div>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 2: RENTAL CAR VENDORS DEEP-DIVE (TABIRAI VS MYREALTRIP)    -->
+  <!-- TAB PANE 2: KEI CAR VS COMPACT 4WD VS SIENTA VS MINIVAN + GAS/TOLL  -->
   <!-- =================================================================== -->
   <div class="tab-pane" id="pane-rental">
 
     <section class="summary-strip">
       <div class="summary-box">
-        <div class="s-label">예약 시간 설정 필수 팁</div>
-        <div class="s-headline">반드시 <code>14:00 픽업 → 12:00 반납</code><br/>(69~70시간 = 딱 3일 요금)</div>
+        <div class="s-label">경차(660cc) 실측 진단</div>
+        <div class="s-headline">경차 4WD+NOC 20.4~21.4만 원<br/>소형 5인승 4WD+NOC 21.4~22.1만 원!</div>
         <p>
-          13:10 신치토세 도착 후 입국수속·셔틀 이동 시 실제 픽업은 14:00~14:30입니다. 픽업을 13:00, 반납을 13:30으로 넣으면 72시간을 넘겨 하루치 요금(약 1.5만 엔)이 더 붙으니 <strong>14:00 → 12:00</strong>로 맞추세요.
+          혼다 N-BOX 경차(26,200엔)와 타임즈 닛산 노트 1,300cc 5인승(26,200엔)이 <strong>1엔까지 동일한 요금</strong>입니다. 성인 4명이 타면 경차는 캐리어를 실을 공간이 없으므로 <strong>동일 가격인 소형 5인승 4WD 또는 6인승 시엔타</strong>가 압도적으로 유리합니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">4인 + 캐리어 4개 차급 결론</div>
-        <div class="s-headline">7~8인승 4WD 미니밴 필수<br/>(5인승 SUV는 28인치 4개 적재 불가)</div>
+        <div class="s-label">캐리어 크기별 최적 차급</div>
+        <div class="s-headline">기내형(20") 위주 → 소형/왜건 4WD(22~25만)<br/>24~26" 4개 → 시엔타 6인승 4WD(30.0만)</div>
         <p>
-          겨울 코트·부츠·면세 쇼핑백까지 감안하면 3열 시트를 접어 광활한 트렁크로 쓰는 <strong>Step Wagon · Voxy · Serena · Delica D:5 (4WD 지정)</strong>가 필수입니다. 24인치 이하 3~4개라면 Sienta 6인승도 가능합니다.
+          소형 해치백은 기내형 캐리어 3개+백팩 수준까지 적재되며, 스테이션 왜건(<code>Corolla Touring 25.4만</code>)은 24인치 3개+기내형 1개, <strong>6인승 시엔타 하이브리드(<code>30.0만</code>)는 3열 폴딩 시 24~26인치 4개</strong>가 거뜬히 들어갑니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">플랫폼 실측 비교 결과</div>
-        <div class="s-headline">메이저 직영 4WD+NOC 완전자차는<br/>타비라이(오릭스 40.1만)가 최저가</div>
+        <div class="s-label">기름값 + 고속도로 톨비 총합</div>
+        <div class="s-headline">하이브리드 기름값 약 3.2만 원(22L)<br/>+ HEP 4일 무제한 톨패스 6.73만 원</div>
         <p>
-          마이리얼트립의 27.5만 원 최저가(<code>IX Rental</code>)는 포함사항에 스노우타이어·4WD·NOC가 빠져 있고, 동일 <code>AVIS Delica 4WD</code> 기준 타비라이(NOC 포함 45.0만)가 마이리얼트립(기본보장 50.3만)보다 저렴합니다.
+          겨울철 히터 가동 실연비를 반영해도 하이브리드(<code>Fit HV</code> / <code>Aqua HV</code> / <code>Sienta HV</code>)는 360km 주행 시 약 22L(172엔/L 기준 약 3,800엔 = 3.1~3.4만 원)면 충분합니다.
         </p>
       </div>
     </section>
 
-    <section class="sec" id="rent-minivan">
+    <section class="sec" id="rent-small">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">01</span> [1순위 추천 차급] 7~8인승 미니밴 업체별 전수 비교 (2/6 14:00 ~ 2/9 12:00)</h2>
-        <span class="sec-caption">성인 4명 + 24~28인치 캐리어 4개 여유 적재 · 타비라이(엔화 현장/온라인결제) vs 마이리얼트립(원화 사전결제) 실측</span>
+        <h2 class="sec-title"><span class="sec-idx">01</span> 경차(660cc) vs 소형 4WD vs 왜건/소형SUV vs 6인승 시엔타 전수 비교 (70시간 실측)</h2>
+        <span class="sec-caption">2027.02.06 14:00 픽업 ~ 02.09 12:00 반납 (72시간 이내 3일 과금 · 100엔 = 816.34원 기준)</span>
       </div>
       <div class="tbl-scroll">
         <table>
           <thead>
             <tr>
-              <th>렌터카 업체 (플랫폼)</th>
-              <th>차종 · 정원</th>
-              <th>4WD · 스노우타이어 · 보험(NOC)</th>
-              <th>공항 접수 · 송영셔틀 · HEP패스</th>
-              <th class="r">70시간 최종 요금<br/><span style="font-weight:400;">(원화 환산)</span></th>
+              <th>차급 분류 · 업체 (플랫폼)</th>
+              <th>차종 · 배기량 · 정원</th>
+              <th>성인 4인 탑승 시 캐리어 적재력</th>
+              <th>4WD · 스노우타이어 · NOC 완전자차</th>
+              <th class="r">70시간 렌트비<br/><span style="font-weight:400;">(+기름·HEP톨 합산)</span></th>
               <th>예약 링크</th>
             </tr>
           </thead>
           <tbody>
+            <tr>
+              <td>
+                <span class="tag tag-warn">경차 최저가 · 짐 주의</span><br/>
+                <strong>MID / 버젯 렌터카</strong>
+                <span class="subtext">타비라이 · 마리트 N-BOX 16.8만</span>
+              </td>
+              <td>
+                <strong>Delica Mini / Wagon-R</strong>
+                <span class="subtext">660cc 경차 · 최대 4인승</span>
+              </td>
+              <td>
+                <strong style="color:var(--danger);">기내형(20") 2개 한계</strong>
+                <span class="subtext">4인 탑승 시 트렁크 깊이 28cm · 배낭 여행만 가능</span>
+              </td>
+              <td>
+                4WD 지정 · 스노우타이어<span class="subtext">기본면책(18,000~19,800엔) / 버젯 NOC포함 25,800엔</span>
+              </td>
+              <td class="r num">
+                <strong>146,941~210,616원</strong>
+                <span class="subtext">톨(경차할인)·기름 합산 ~30.5만</span>
+              </td>
+              <td><a class="ext-link muted" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=2&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 경차 ↗</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="tag tag-warn">경차 차종지정 · 완전자차</span><br/>
+                <strong>혼다 / 닛폰 렌터카</strong>
+                <span class="subtext">타비라이 신년 빅세일</span>
+              </td>
+              <td>
+                <strong>Honda N-WGN (25,000엔)<br/>Honda N-BOX (26,200엔)</strong>
+                <span class="subtext">660cc 경차 · 최대 4인승</span>
+              </td>
+              <td>
+                <strong style="color:var(--danger);">기내형(20") 2개 + 소프트백</strong>
+                <span class="subtext">실내 천장은 높으나 고속도로 4인 오르막 출력 부족</span>
+              </td>
+              <td>
+                <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
+                <span class="subtext">스노우타이어 + 세이프티팩 기본 포함</span>
+              </td>
+              <td class="r num">
+                <strong>204,085~213,881원</strong>
+                <span class="subtext">아래 5인승 소형과 가격 동일!</span>
+              </td>
+              <td><a class="ext-link muted" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=2&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 경차 ↗</a></td>
+            </tr>
             <tr class="row-recommended">
               <td>
-                <span class="tag tag-blue">가성비·안정성 1위</span><br/>
+                <span class="tag tag-ok">경차와 같은 값 5인승 ★</span><br/>
+                <strong>타임즈 / 닛폰 렌터카</strong>
+                <span class="subtext">타비라이 (버젯 Yaris 기본 15.9만)</span>
+              </td>
+              <td>
+                <strong>Nissan Note (26,200엔)<br/>Honda Fit / Corolla (26,400엔)</strong>
+                <span class="subtext">1,300~1,500cc 소형 · 5인승</span>
+              </td>
+              <td>
+                <strong>20" 기내형 3개 + 백팩</strong>
+                <span class="subtext">(또는 24" 2개 + 20" 1개 · 가운데 빈 좌석 활용 가능)</span>
+              </td>
+              <td>
+                <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
+                <span class="subtext">스노우타이어 + 완전자차 포함 · 도심 1.55m 주차 OK</span>
+              </td>
+              <td class="r num">
+                <span class="price-ok">213,881~215,514원</span>
+                <span class="subtext">기름·HEP톨 합산 <strong>32.1만</strong></span>
+              </td>
+              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 소형 ↗</a></td>
+            </tr>
+            <tr class="row-recommended">
+              <td>
+                <span class="tag tag-blue">소형 하이브리드·SUV ★1위</span><br/>
                 <strong>오릭스 렌터카 (Orix)</strong>
                 <span class="subtext">타비라이 신년 빅세일</span>
               </td>
               <td>
-                <strong>Step Wagon 동급</strong>
-                <span class="subtext">7인승 · 2,000cc (금연)</span>
+                <strong>Fit Hybrid (1,300cc HV)<br/>또는 Rocky 소형 SUV</strong>
+                <span class="subtext">5인승 (금연 · 동일 27,133엔)</span>
+              </td>
+              <td>
+                <strong>20~24" 캐리어 3개 + 소프트백</strong>
+                <span class="subtext">Rocky SUV는 최저지상고가 높아 눈길 주행 더 안정적</span>
               </td>
               <td>
                 <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
-                <span class="subtext">스노우타이어 기본 · NOC(1,320엔/일 상당) 기본 포함</span>
-              </td>
-              <td>
-                국내선 1층 카운터 → 무료셔틀 10~15분
-                <span class="subtext"><strong>ETC카드 렌탈 · HEP 4일권(7,700엔) 가능</strong></span>
+                <span class="subtext">하이브리드 겨울 연비 ~17km/L (주유비 단 3.2만!)</span>
               </td>
               <td class="r num">
-                <span class="price-main">49,104엔</span>
-                <span class="subtext">약 <strong>400,856원</strong> (현장결제)</span>
+                <span class="price-ok">221,498원</span>
+                <span class="subtext">(27,133엔 · 기름·HEP 합산 <strong>32.1만</strong>)</span>
               </td>
-              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 예약 ↗</a></td>
-            </tr>
-            <tr class="row-recommended">
-              <td>
-                <span class="tag tag-blue">한국인 선호도 최상</span><br/>
-                <strong>닛폰 렌터카 (Nippon)</strong>
-                <span class="subtext">타비라이 신년 빅세일</span>
-              </td>
-              <td>
-                <strong>Toyota Voxy / Nissan Serena</strong>
-                <span class="subtext">7~8인승 · 2,000cc (금연)</span>
-              </td>
-              <td>
-                <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
-                <span class="subtext">스노우타이어 기본 · 안심플랜(NOC 포함)</span>
-              </td>
-              <td>
-                공항 렌터카 카운터 → 무료셔틀 10분
-                <span class="subtext"><strong>다국어 내비 · ETC카드 · HEP 패스 우수</strong></span>
-              </td>
-              <td class="r num">
-                <span class="price-main">53,790엔</span>
-                <span class="subtext">약 <strong>439,109원</strong></span>
-              </td>
-              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 예약 ↗</a></td>
+              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">오릭스 22.1만 ↗</a></td>
             </tr>
             <tr>
               <td>
-                <span class="tag tag-ok">대기업 직영 · 잔여 5대</span><br/>
-                <strong>타임즈 카 렌탈 (Times)</strong>
-                <span class="subtext">타비라이 신년 빅세일</span>
-              </td>
-              <td>
-                <strong>Nissan Serena 동급</strong>
-                <span class="subtext">8인승 · 2,000cc (금연)</span>
-              </td>
-              <td>
-                <span class="tag tag-ok">4WD 지정 · 스노우타이어</span>
-                <span class="subtext">기본 면책 포함 / 안심보상(NOC·타이어) +3,300엔</span>
-              </td>
-              <td>
-                국내선 1층 카운터 → 무료셔틀 15분
-                <span class="subtext">ETC카드 · HEP 패스 가능 (반납 120분전 권고)</span>
-              </td>
-              <td class="r num">
-                <strong>50,600엔</strong>
-                <span class="subtext">NOC 추가 시 <strong>53,900엔 (44.0만)</strong></span>
-              </td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 예약 ↗</a></td>
-            </tr>
-            <tr class="row-recommended">
-              <td>
-                <span class="tag tag-ok">눈길 오프로더 · 국제선 접수</span><br/>
+                <span class="tag tag-ok">국제선 바로 접수 · 소형SUV</span><br/>
                 <strong>버젯 렌터카 (AVIS Budget)</strong>
-                <span class="subtext">타비라이 조기할인30 (vs 마리트)</span>
+                <span class="subtext">타비라이 세이프티팩</span>
               </td>
               <td>
-                <strong>Delica D:5 / Serena 동급</strong>
-                <span class="subtext">7인승 · 2,000cc · CarPlay</span>
+                <strong>Toyota Raize SUV (28,500엔)<br/>Aqua Hybrid (29,000엔)</strong>
+                <span class="subtext">1,000T / 1,500cc HV · 5인승</span>
+              </td>
+              <td>
+                <strong>Raize 트렁크 369L (동급 최대)</strong>
+                <span class="subtext">기내형 3~4개 세로 적재 우수 · 국제선 1층 접수</span>
               </td>
               <td>
                 <span class="tag tag-ok">4WD 지정 · 세이프티팩(NOC)</span>
-                <span class="subtext">스노우타이어 + NOC 완전자차 기본 포함</span>
-              </td>
-              <td>
-                <strong>국제선 1층 AVIS Budget 태블릿 바로 접수!</strong>
-                <span class="subtext">무료셔틀 이동 · ETC카드 · HEP 패스 가능</span>
+                <span class="subtext">기본면책 선택 시 Raize 22,500엔(18.4만)</span>
               </td>
               <td class="r num">
-                <span class="price-main">55,100엔</span>
-                <span class="subtext">약 <strong>449,803원</strong> (NOC 포함!)</span>
+                <strong>232,657~236,739원</strong>
+                <span class="subtext">기름·HEP 합산 약 33.8만</span>
               </td>
-              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이(45만) ↗</a></td>
+              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 버젯 ↗</a></td>
             </tr>
             <tr>
               <td>
-                <span class="tag">마이리얼트립 동일업체 비교</span><br/>
-                <strong>AVIS New Chitose</strong>
-                <span class="subtext">마이리얼트립 글로벌렌터카</span>
+                <span class="tag tag-ok">준중형 SUV · 스테이션 왜건</span><br/>
+                <strong>타임즈 / 닛폰 / 오릭스</strong>
+                <span class="subtext">타비라이 신년 빅세일</span>
               </td>
               <td>
-                <strong>4WD 델리카 D:5 등등도</strong>
-                <span class="subtext">7인승 · CarPlay</span>
+                <strong>타임즈 Prius / CX-30 (30,300엔)<br/>닛폰 Corolla Touring 왜건 (31,130엔)</strong>
               </td>
               <td>
-                <span class="tag tag-ok">4WD · 스노우타이어 명시</span>
-                <span class="subtext">기본 보장 플랜 (NOC 풀커버는 현장 별도)</span>
-              </td>
-              <td>
-                국제선 1층 AVIS 카운터 · 직선 2.4km
-                <span class="subtext">원화 결제 · <strong>출발 당일(2/6 13:59) 무료취소</strong></span>
-              </td>
-              <td class="r num">
-                <strong>502,800원</strong>
-                <span class="subtext">타비라이 대비 +5.3만 (NOC 별도)</span>
-              </td>
-              <td><a class="ext-link" href="https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global" target="_blank">마이리얼트립 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">마이리얼트립 4WD 명시</span><br/>
-                <strong>Nord / Snow Rental Car</strong>
-                <span class="subtext">마이리얼트립 중개</span>
-              </td>
-              <td>
-                <strong>Honda Step 8인승(42.5만)<br/>미쓰비시 델리카 8인승(41.3만)</strong>
-              </td>
-              <td>
-                <span class="tag tag-warn">기본 보장 (NOC 별도)</span>
-                <span class="subtext">Nord는 4WD 명시 (~1/30 취소) / Snow는 당일취소</span>
-              </td>
-              <td>
-                외곽 영업소(직선 5km) 송영셔틀
-                <span class="subtext">스노우타이어·HEP 가능 여부 바우처 확인 필수</span>
-              </td>
-              <td class="r num">
-                <strong>413,300~425,300원</strong>
-                <span class="subtext">NOC 현장 추가 시 약 46~48만</span>
-              </td>
-              <td><a class="ext-link" href="https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global" target="_blank">마이리얼트립 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag tag-warn">마이리얼트립 최저가 · 주의</span><br/>
-                <strong>IX Rental (아이엑스)</strong>
-                <span class="subtext">IX-NEW CHITOSE AIRPORT 3</span>
-              </td>
-              <td>
-                <strong>세레나 / 노아 / 복시 / 스텝</strong>
-                <span class="subtext">7~8인승 (알파드 2세대 34.7만)</span>
-              </td>
-              <td>
-                <span class="tag tag-danger">스노우타이어·4WD 미명시</span>
-                <span class="subtext">기본 보장만 포함 · 동절기 타이어·NOC 추가금 주의!</span>
-              </td>
-              <td>
-                공항 직선 1.1km 셔틀 (~2/4 13:59 무료취소)
-                <span class="subtext">중소 렌터카는 HEP 정액패스 미취급 다수</span>
-              </td>
-              <td class="r num">
-                <strong>274,900원~</strong>
-                <span class="subtext">현장 옵션 합산 시 역전 가능</span>
-              </td>
-              <td><a class="ext-link muted" href="https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global" target="_blank">마이리얼트립 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">차종 100% 지정 직영</span><br/>
-                <strong>닛산 렌터카 (Nissan)</strong>
-                <span class="subtext">타비라이 직영</span>
-              </td>
-              <td>
-                <strong>SERENA 8인승 차종지정</strong>
-                <span class="subtext">2,000cc (금연)</span>
-              </td>
-              <td>
-                <span class="tag tag-ok">4WD 지정 · 스노우타이어</span>
-                <span class="subtext">면책 기본 + NOC 옵션(+1,650엔/3일)</span>
-              </td>
-              <td>
-                공항 카운터 → 무료셔틀 · HEP 가능
-              </td>
-              <td class="r num">
-                <strong>69,190엔</strong>
-                <span class="subtext">NOC 포함 70,840엔 (약 57.8만)</span>
-              </td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag tag-warn">4WD 미지정 주의</span><br/>
-                <strong>토요타 렌터카 (Toyota)</strong>
-                <span class="subtext">포플러점 / 스즈란점</span>
-              </td>
-              <td>
-                <strong>노아/복시 8인승 (73,260엔)<br/>알파드/벨파이어 (90,530엔)</strong>
-              </td>
-              <td>
-                <span class="tag tag-warn">4WD 미지정 (2WD 혼재!)</span>
-                <span class="subtext">스노우타이어 · NOC 더블프로텍션 기본 포함</span>
-              </td>
-              <td>
-                공항 카운터 → 대형 셔틀 9분 · HEP 가능
-              </td>
-              <td class="r num">
-                <strong>73,260엔~</strong>
-                <span class="subtext">약 59.8만 ~ 73.9만원</span>
-              </td>
-              <td><a class="ext-link muted" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag tag-blue">VIP 프리미엄 · 잔여 3대</span><br/>
-                <strong>오릭스 렌터카 (Orix)</strong>
-                <span class="subtext">타비라이 차종지정</span>
-              </td>
-              <td>
-                <strong>ALPHARD HYBRID 지정</strong>
-                <span class="subtext">8인승 · 2,600cc 하이브리드</span>
+                <strong>24" 중형 3개 + 20" 1개</strong>
+                <span class="subtext">코롤라 투어링 왜건은 트렁크 길이가 길어 짐 수납 유리</span>
               </td>
               <td>
                 <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
-                <span class="subtext">토요타 공식(90,530엔 2WD혼재)보다 저렴하고 4WD 확정!</span>
-              </td>
-              <td>
-                국내선 1층 카운터 → 무료셔틀 10~15분 · HEP 가능
+                <span class="subtext">오릭스 Yaris Cross SUV도 30,492엔(24.9만)</span>
               </td>
               <td class="r num">
-                <span class="price-main">77,440엔</span>
-                <span class="subtext">약 <strong>632,174원</strong> (잔여 3대)</span>
+                <strong>247,351~254,127원</strong>
+                <span class="subtext">기름·HEP 합산 약 35.5만</span>
               </td>
-              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
+              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회 ↗</a></td>
+            </tr>
+            <tr class="row-recommended">
+              <td>
+                <span class="tag tag-blue">캐리어 4개 가성비 끝판왕 ★</span><br/>
+                <strong>오릭스 렌터카 (Orix)</strong>
+                <span class="subtext">6인승 콤팩트 미니밴</span>
+              </td>
+              <td>
+                <strong>Toyota Sienta Hybrid</strong>
+                <span class="subtext">1,700cc 하이브리드 · 6인승</span>
+              </td>
+              <td>
+                <strong style="color:var(--ok);">3열 폴딩 시 24~26" 캐리어 4개 완납!</strong>
+                <span class="subtext">양쪽 자동 슬라이딩 도어 · 전고 1.69m로 주차도 편리</span>
+              </td>
+              <td>
+                <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
+                <span class="subtext">하이브리드 연비 ~16km/L (주유비 약 3.4만 원!)</span>
+              </td>
+              <td class="r num">
+                <span class="price-accent">300,070원</span>
+                <span class="subtext">(36,758엔 · 기름·HEP 합산 <strong>40.1만</strong>)</span>
+              </td>
+              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">시엔타 30.0만 ↗</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="tag">28인치 대형짐 4개 여유</span><br/>
+                <strong>오릭스 / 닛폰 / 버젯</strong>
+                <span class="subtext">7~8인승 풀사이즈 미니밴</span>
+              </td>
+              <td>
+                <strong>오릭스 Step Wagon (49,104엔)<br/>버젯 Delica D:5 (55,100엔)</strong>
+              </td>
+              <td>
+                <strong>28" 특대형 4개 + 쇼핑백 여유</strong>
+                <span class="subtext">가장 쾌적한 2열 독립 캡틴시트 공간</span>
+              </td>
+              <td>
+                <span class="tag tag-ok">4WD 지정 · NOC 포함</span>
+                <span class="subtext">가솔린 연비 ~9.5km/L (주유비 약 5.6만 원)</span>
+              </td>
+              <td class="r num">
+                <strong>400,856~449,803원</strong>
+                <span class="subtext">기름·HEP 합산 <strong>52.4만~</strong></span>
+              </td>
+              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">미니밴 비교 ↗</a></td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section class="sec" id="rent-suv">
+    <section class="sec" id="rent-fuel-toll">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">02</span> [기내·중형 캐리어 위주 시 가성비 대안] 6인승 콤팩트밴 &amp; 5인승 4WD SUV 비교</h2>
-        <span class="sec-caption">28인치 대형 캐리어 4개는 5인승 SUV 트렁크에 실리지 않으므로, 24인치 이하 3~4개 또는 소프트백 조합일 때만 선택하세요</span>
+        <h2 class="sec-title"><span class="sec-idx">02</span> 3박 4일 실주행(약 350~370km) 기름값 · 고속도로 톨비 · 주차비 세부 산출표</h2>
+        <span class="sec-caption">홋카이도 레귤러 가솔린 평균 172엔/L(약 1,404원/L) · NEXCO 동일본 홋카이도 통행료 공식 요금 기준</span>
       </div>
-      <div class="tbl-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>렌터카 업체 (플랫폼)</th>
-              <th>차종 · 정원</th>
-              <th>적재 한계 · 구동 · 보험</th>
-              <th class="r">70시간 최종 요금</th>
-              <th>예약 링크</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="row-recommended">
-              <td><strong>오릭스 렌터카 (타비라이)</strong></td>
-              <td><strong>Toyota Sienta Hybrid 6인승</strong></td>
-              <td><strong>3열 폴딩 시 24인치 4개 적재 가능</strong> · <strong>4WD 지정 + 스노우타이어 + NOC 포함</strong></td>
-              <td class="r num"><span class="price-accent">36,758엔</span><span class="subtext">약 300,070원</span></td>
-              <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-            <tr>
-              <td><strong>타임즈 / 오릭스 (타비라이)</strong></td>
-              <td><strong>Mazda CX-5 중형 SUV (5인승)</strong></td>
-              <td>24인치 3개 한계 · <strong>4WD 지정 + 스노우타이어 + NOC 포함</strong> (타임즈 36,500엔 / 오릭스 36,758엔)</td>
-              <td class="r num"><strong>36,500~36,758엔</strong><span class="subtext">약 29.8만~30.0만원</span></td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=7&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-            <tr>
-              <td><strong>닛폰 렌터카 (타비라이)</strong></td>
-              <td><strong>Subaru Crosstrek / Impreza (5인승)</strong></td>
-              <td>기내형 3~4개 · <strong>스바루 대칭형 상시 4WD + 스노우타이어 + NOC 포함</strong> (코롤라 투어링 왜건 31,130엔)</td>
-              <td class="r num"><strong>35,860엔</strong><span class="subtext">약 292,740원</span></td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-            <tr>
-              <td><strong>SIXT 신치토세 (마이리얼트립)</strong></td>
-              <td><strong>혼다 베젤 eHEV X / 마쯔다 CX-5</strong></td>
-              <td>오릭스 제휴 지점 · <strong>고급 보장 플랜 + 스노우타이어 + 내비 포함</strong> (~2/4 무료취소 · 원화 결제)</td>
-              <td class="r num"><strong>384,200원</strong><span class="subtext">원화 사전결제</span></td>
-              <td><a class="ext-link" href="https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global" target="_blank">마이리얼트립 ↗</a></td>
-            </tr>
-            <tr>
-              <td><strong>혼다 렌터카 Hokkaido (타비라이)</strong></td>
-              <td><strong>Honda Vezel Hybrid 지정 (잔여 3대)</strong></td>
-              <td>차종 100% 확정 · <strong>4WD 지정 + 세이프티팩(NOC 포함) + 스노우타이어</strong> (온라인 결제 가능)</td>
-              <td class="r num"><strong>48,500엔</strong><span class="subtext">약 395,925원</span></td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=7&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 ↗</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="note-box accent">
-        <strong>홋카이도 겨울 렌터카 픽업 당일 필수 체크 3가지:</strong> ① 전원 여권 + 한국 운전면허증 + <strong>제네바 협약 국제운전면허증(유효기간 1년, 실물 지참 필수)</strong>, ② 픽업 카운터에서 <strong>ETC 카드 대여(330~550엔) + HEP(Hokkaido Expressway Pass 4일권 7,700엔)</strong> 함께 신청(노보리베츠·오타루·삿포로 고속도로 왕복 시 단독 톨비 약 11,000엔 대비 3,000엔 이상 절약), ③ 미니밴 전고(<strong>1.93m</strong>) 때문에 삿포로 시내 1.55m 기계식 주차장은 입고 불가하므로 반드시 평면 주차장 또는 높이 2.0m 이상 주차장(몬테레이 에델호프 2.1m, 게이오 플라자 2.29m)을 이용하세요.
+      <div class="grid-2">
+        <div class="card-plain">
+          <h4>① 고속도로 톨비: HEP 4일 정액권 vs 실비 ETC 비교</h4>
+          <ul class="clean-list">
+            <li><strong>HEP(Hokkaido Expressway Pass) 4일 무제한 정액권 (추천):</strong> 일반차 <code>7,700엔</code> + ETC 카드 대여 <code>550엔</code> = <strong><code>8,250엔(67,348원)</code></strong>. *(참고: 경차 660cc는 20% 할인되어 6,200엔+550엔 = 55,103원)*</li>
+            <li><strong>왜 4일권인가?</strong> HEP는 최소 2일권부터 판매되며 달력 일수(2/6, 2/7, 2/8, 2/9 = 4일간) 기준으로 가입합니다. 노보리베츠·도마코마이·삿포로·오타루·요이치 전 구간을 단독 톨비로 타면 약 <code>10,400~11,500엔</code>이 나오므로 HEP가 <strong>약 2.5만 원 더 저렴</strong>하고 요금소를 무정차 통과해 편리합니다.</li>
+            <li><strong>단거리 거점(Case V-4 아사리 클라스) 예외:</strong> 아사리↔삿포로·오타루만 오갈 때는 단독 톨비 총합이 약 <code>5,020엔</code>이므로 HEP 대신 <strong>ETC 카드만 대여(550엔)해 실비 정산(총 45,470원)</strong>하면 2.2만 원을 더 아낄 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="card-plain">
+          <h4>② 차급별 겨울철 실제 기름값 &amp; 주차비 절감 포인트</h4>
+          <ul class="clean-list">
+            <li><strong>소형/6인승 하이브리드 (Fit HV · Aqua HV · Sienta HV):</strong> 겨울 히터·눈길 실연비 <code>16~17.5km/L</code> → 360km 주행 시 약 <code>21~22.5L</code> 주유 = <strong><code>3,650~3,900엔(약 30,000 ~ 32,000원)</code></strong>!</li>
+            <li><strong>가솔린 경차·소형·준중형 SUV (N-BOX · Note · Raize · CX-30):</strong> 겨울 실연비 <code>12.5~14km/L</code> → 약 <code>27~28L</code> 주유 = <strong><code>4,700엔(약 38,500 ~ 41,000원)</code></strong>.</li>
+            <li><strong>소형차·시엔타만의 숨은 주차 이점:</strong> 대형 미니밴(전고 1.93m)은 삿포로 시내 저렴한 기계식 타워주차장(1.55m~1.75m 제한, 일일 최대 1,000~1,500엔)에 못 들어가지만, <strong>소형차(전고 ~1.53m)와 시엔타(1.69m)는 시내 주차장 제약이 거의 없어 주차비도 30~40% 절약</strong>됩니다.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
   </div>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 3: HOTELS COMPARISON (MYREALTRIP / HANATOUR / TRIP.COM)    -->
+  <!-- TAB PANE 3: VALUE 3.5~4.5 STAR HOTELS COMPARISON                    -->
   <!-- =================================================================== -->
   <div class="tab-pane" id="pane-hotels">
 
     <section class="summary-strip">
       <div class="summary-box">
-        <div class="s-label">필수 조건 100% 엄수 검증</div>
-        <div class="s-headline">트윈 침대(2베드) · 4인 조식 · 금연<br/>더블룸(1베드) 혼입 전량 배제</div>
+        <div class="s-label">마이리얼트립 신규 발굴 1</div>
+        <div class="s-headline">아사리 클라스 호텔 오타루 (온천리조트)<br/>27㎡ 금연트윈 2실 3박 1,890,150원!</div>
         <p>
-          마이리얼트립·트립닷컴 목록에서 저렴해 보이는 더블룸(침대 1개: 컴포트·도미인 도마코마이 등)이나 흡연 트윈룸은 모두 걸러내고, <strong>침대 2개(또는 독립 2침실 싱글 4개) + 4인 조식 + 금연</strong>이 확정된 요금만 수록했습니다.
+          삿포로 도심 고속도로 30분·오타루 운하 15분 거리의 숲속 노천온천·수영장 리조트입니다. <strong>싱글베드 2개 금연 트윈 × 2실 + 4인 조식 + 무료주차 + <code>~2/03</code> 무료취소</strong>가 189.0만 원으로 확인되었습니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">마이리얼트립 도심 4성 히든카드</div>
-        <div class="s-headline">홀리데이 인 &amp; 스위트 오도리 IHG<br/>3박 세금포함 294.8만 ~ 327.2만 원</div>
+        <div class="s-label">마이리얼트립 신규 발굴 2</div>
+        <div class="s-headline">샤터라즈 가토 킹덤 삿포로 (4성 스파리조트)<br/>금연트윈 2실 3박 2,197,104원!</div>
         <p>
-          오도리 눈축제 공원 바로 옆 전관 금연 IHG 4성(대욕장 보유)에서 <strong>65㎡ 2베드룸 복층 스위트(싱글침대 4개+조식, 294.8만)</strong> 또는 <strong>프리미엄 트윈×2실(조식, 327.2만)</strong>이 <code>2/4</code>까지 무료취소로 열려 있습니다.
+          9종 천연온천 노천탕·대형 스파와 삿포로역 무료 셔틀버스, 무료 대형 주차장을 갖춘 삿포로 시내 북부 4성급 가족 리조트입니다. 금연 스탠다드 트윈(조식·<code>~2/03</code> 무료취소) 1실 109.9만 원 × 2실입니다.
         </p>
       </div>
       <div class="summary-box">
-        <div class="s-label">2+1 거점분리 평일 1박(2/8~2/9) 특가</div>
-        <div class="s-headline">몬테레이 에델호프 4.5성 2실 100.4만<br/>(~2/03 무료취소 · 천연온천 스파)</div>
+        <div class="s-label">2+1 분리 평일 도심 4성 추가 발굴</div>
+        <div class="s-headline">2/8(월) 마이스테이스 아스펜 4성 89.1만<br/>삿포로 엑셀 도큐 금연트윈 99.2만!</div>
         <p>
-          주말 2박(2/6~8) 도마코마이 뉴오지(61.5만)와 월요일 1박(2/8~9) 도심 4.5성 몬테레이 에델호프(100.4만)를 결합하면 <strong>3박 총 161.9만 원</strong>으로 도심 연박 대비 150만 원 이상 아낄 수 있습니다.
+          몬테레이 에델호프 4.5성(100.4만) 외에도 삿포로역 도보 2분 <strong>아스펜 4성(2실 89.1만)</strong>이나 <strong>엑셀 도큐 금연트윈(2실 99.2만, ~2/03 무료취소)</strong>을 뉴오지 2박(61.5만)과 묶으면 숙소 총액이 <strong>150.6만~160.7만 원</strong>으로 내려갑니다.
         </p>
       </div>
     </section>
 
     <section class="sec" id="htl-table">
       <div class="sec-head">
-        <h2 class="sec-title"><span class="sec-idx">01</span> 2027.02.06(토) ~ 02.09(화) 3박 4일 숙소 플랫폼별 실결제 총액 비교표</h2>
-        <span class="sec-caption">성인 4명 · 2객실(또는 2침실 4싱글 스위트) · 트윈 침대 · 4인 조식 포함 · 금연 · 세금/봉사료 포함 기준</span>
+        <h2 class="sec-title"><span class="sec-idx">01</span> 가성비 시티호텔 · 온천 리조트 · 도심 4~4.5성 숙소 실결제 비교표 (2/6~2/9)</h2>
+        <span class="sec-caption">성인 4명 · 2객실(트윈 2베드 확정 · 더블 1베드 전량 제외) · 4인 조식 포함 · 금연 · 세금 포함</span>
       </div>
       <div class="tbl-scroll">
         <table>
           <thead>
             <tr>
-              <th>구분 · 호텔명 (주차 · 특징)</th>
-              <th>확인 플랫폼 · 확정 객실명</th>
+              <th>구분 · 호텔명 (위치 · 부대시설 · 주차)</th>
+              <th>플랫폼 · 확정 객실명</th>
               <th>취소 규정</th>
               <th class="r">1실 1박 환산</th>
               <th class="r">전 일정 2실 총액</th>
-              <th>플랫폼별 바로가기</th>
+              <th>예약 바로가기</th>
             </tr>
           </thead>
           <tbody>
             <tr class="row-recommended">
               <td>
-                <span class="tag tag-blue">2+1 거점분리 ★추천 조합</span><br/>
-                <strong>전반 2박 뉴오지 + 후반 1박 몬테레이 4.5성</strong>
-                <span class="subtext">2/6~8 도마코마이(무료주차) + 2/8~9 삿포로 도심(지하주차 2.1m·천연온천)</span>
+                <span class="tag tag-blue">2+1 분리 ★200만 이내 도심4.5성</span><br/>
+                <strong>뉴오지 2박 + 몬테레이 에델호프 삿포로 4.5성 1박</strong>
+                <span class="subtext">2/6~8 도마코마이(무료주차) + 2/8~9 삿포로역 6분(14층 천연온천 스파)</span>
               </td>
               <td>
-                하나투어 · <code>TWIN GRAND × 2실 (2박 61.5만)</code><br/>
-                + <code>SUPERIOR, TWIN BEDS × 2실 (1박 100.4만)</code>
-                <span class="subtext">4인 조식 포함 · 몬테레이 전 객실 금연</span>
+                하나투어 · <code>TWIN GRAND × 2실 (61.5만)</code><br/>
+                + <code>SUPERIOR, TWIN BEDS × 2실 (100.4만)</code>
+                <span class="subtext">4인 조식 · 몬테레이 전관 금연</span>
               </td>
               <td><span class="tag tag-ok">몬테레이 ~2/03 무료취소</span></td>
               <td class="r num"><strong style="color:var(--accent);">269,876원</strong></td>
-              <td class="r num"><span class="price-main">1,619,255원</span><span class="subtext">(게이오 1박 대체 시 174.2만)</span></td>
+              <td class="r num"><span class="price-ok">1,619,255원</span></td>
               <td>
-                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">전반 2박 뉴오지 ↗</a>
-                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">후반 1박 몬테레이 ↗</a>
+                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">뉴오지 2박 ↗</a>
+                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">몬테레이 1박 ↗</a>
+              </td>
+            </tr>
+            <tr class="row-recommended">
+              <td>
+                <span class="tag tag-ok">2+1 분리 · 도심 4성 최저가</span><br/>
+                <strong>뉴오지 2박 + 마이스테이스 삿포로 아스펜 4성 1박</strong>
+                <span class="subtext">후반 1박 삿포로역 북구 도보 2분 4성 호텔 (*엑셀 도큐 금연 99.2만도 가능)</span>
+              </td>
+              <td>
+                하나투어 · <code>TWIN GRAND × 2실 (61.5만)</code><br/>
+                + <code>STANDARD, TWIN BEDS × 2실 (89.1만)</code>
+                <span class="subtext">4인 조식 포함</span>
+              </td>
+              <td><span class="tag tag-ok">아스펜 ~1/07 · 엑셀 ~2/03</span></td>
+              <td class="r num"><strong style="color:var(--ok);">250,981원</strong></td>
+              <td class="r num"><span class="price-ok">1,505,885원</span><span class="subtext">(엑셀도큐 조합 160.7만)</span></td>
+              <td>
+                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H28719&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">아스펜 1박(89.1만) ↗</a>
+                <a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H05710&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">엑셀도큐 1박(99.2만) ↗</a>
               </td>
             </tr>
             <tr>
               <td>
-                <span class="tag tag-ok">10만원대 위성거점 1위</span><br/>
+                <span class="tag tag-ok">10만원대 초가성비 1위</span><br/>
                 <strong>그랜드 호텔 뉴 오지 (도마코마이)</strong>
-                <span class="subtext">공항 25분 · 노보리베츠 40분 · 삿포로 55분 · 평면 무료주차</span>
+                <span class="subtext">정통 시티호텔 · 공항 25분 · 노보리베츠 40분 · 삿포로 55분 · 무료주차</span>
               </td>
               <td>
                 하나투어 · <code>TWIN GRAND WITH VIEWS × 2실</code>
-                <span class="subtext">트윈(2베드) · 4인 조식 뷔페 포함</span>
+                <span class="subtext">트윈 2베드 · 4인 조식 뷔페 포함 (*코코 도마코마이 91.3만)</span>
               </td>
               <td><span class="tag">플랜 약관 확인</span></td>
               <td class="r num"><strong style="color:var(--ok);">150,919원</strong></td>
-              <td class="r num"><span class="price-accent">905,516원</span><span class="subtext">(3박 2실 총액)</span></td>
-              <td>
-                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 3박 ↗</a>
-                <a class="ext-link muted" href="https://www.booking.com/searchresults.ko.html?ss=Grand%20Hotel%20New%20Oji%20Tomakomai&checkin=2027-02-06&checkout=2027-02-09&group_adults=4&no_rooms=2" target="_blank">부킹닷컴 ↗</a>
-              </td>
+              <td class="r num"><span class="price-ok">905,516원</span></td>
+              <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 3박 ↗</a></td>
             </tr>
-            <tr>
+            <tr class="row-recommended">
               <td>
-                <span class="tag tag-ok">10만원대 위성거점 2위</span><br/>
-                <strong>코코 호텔 도마코마이</strong>
-                <span class="subtext">3.0성급 · 도마코마이역 인접</span>
-              </td>
-              <td>
-                하나투어 · <code>TWIN STANDARD × 2실</code>
-                <span class="subtext">트윈(2베드) · 4인 조식 포함 *(마리트 21.9만은 1실 더블 기준 주의)</span>
-              </td>
-              <td><span class="tag">플랜 약관 확인</span></td>
-              <td class="r num"><strong style="color:var(--ok);">152,190원</strong></td>
-              <td class="r num"><strong>913,143원</strong></td>
-              <td>
-                <a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 ↗</a>
-                <a class="ext-link muted" href="https://accommodation.myrealtrip.com/union/products?keyword=%EB%8F%84%EB%A7%88%EC%BD%94%EB%A7%88%EC%9D%B4&checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false&selected=meal%3AINCLUDE_BREAKFAST" target="_blank">마이리얼트립 ↗</a>
-              </td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">위성거점 · 대욕장 온천</span><br/>
+                <span class="tag tag-ok">온천 대욕장 보유 · 무료취소</span><br/>
                 <strong>뉴 도마코마이 프린스 호텔 나고미</strong>
-                <span class="subtext">인공온천 대욕장 보유 · 무료 주차</span>
+                <span class="subtext">인공온천 대욕장 무료 · 향토 조식 뷔페 우수 · 무료주차</span>
               </td>
               <td>
                 하나투어 · <code>Deluxe Twin Room × 2실</code>
-                <span class="subtext">트윈(2베드) · 4인 조식 뷔페 포함 *(마리트 잔여 1실 42.2만)</span>
+                <span class="subtext">트윈 2베드 · 4인 조식 뷔페 포함</span>
               </td>
               <td><span class="tag tag-ok">무료취소 ~1/27</span></td>
               <td class="r num"><strong>235,630원</strong></td>
-              <td class="r num"><strong>1,413,780원</strong></td>
-              <td>
-                <a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 ↗</a>
-                <a class="ext-link muted" href="https://accommodation.myrealtrip.com/union/products?keyword=%EB%8F%84%EB%A7%88%EC%BD%94%EB%A7%88%EC%9D%B4&checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false&selected=meal%3AINCLUDE_BREAKFAST" target="_blank">마이리얼트립 ↗</a>
-              </td>
+              <td class="r num"><span class="price-ok">1,413,780원</span></td>
+              <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 3박 ↗</a></td>
             </tr>
             <tr>
               <td>
-                <span class="tag">공항 7분 준근교</span><br/>
+                <span class="tag">공항 7분 · 34㎡ 광폭 객실</span><br/>
                 <strong>코코 호텔 치토세</strong>
                 <span class="subtext">신치토세 공항 7분 · 삿포로 45분</span>
               </td>
               <td>
                 하나투어 · <code>Japanese style twin 34.22㎡ × 2실</code>
-                <span class="subtext"><strong>금연 명시</strong> · 넓은 34㎡ 트윈 · 4인 조식 포함</span>
+                <span class="subtext"><strong>금연 명시</strong> · 34㎡ 넓은 트윈 · 4인 조식</span>
               </td>
               <td><span class="tag tag-ok">무료취소 ~1/22</span></td>
               <td class="r num"><strong>300,473원</strong></td>
@@ -1329,82 +1339,63 @@
             </tr>
             <tr class="row-recommended">
               <td>
-                <span class="tag tag-blue">마이리얼트립 · 오도리 눈축제장 옆</span><br/>
-                <strong>홀리데이 인 &amp; 스위트 삿포로 오도리 공원 by IHG</strong>
-                <span class="subtext">4.0성급 · 오도리 공원 도보 3분 · 전관 금연 · 대욕장 보유</span>
+                <span class="tag tag-blue">마이리얼트립 신규발굴 · 노천온천</span><br/>
+                <strong>아사리 클라스 호텔 오타루 (3.5~4성 리조트)</strong>
+                <span class="subtext">삿포로 30분 · 오타루 운하 15분 · 숲속 천연 노천온천 · 수영장 · 무료주차</span>
               </td>
               <td>
-                마이리얼트립 · ① <code>Premium Twin Room × 2실 (3,272,242원)</code><br/>
-                ② <code>65㎡ 2 Bedroom Duplex Suite (독립 2침실 · 싱글침대 4개, 2,948,452원)</code>
-                <span class="subtext">4인 조식 포함 · IHG 글로벌 체인</span>
+                마이리얼트립 · <code>스탠다드 트윈룸 (금연) 27㎡ × 2실</code>
+                <span class="subtext"><strong>싱글베드 2개 · 금연 확정</strong> · 4인 조식 포함 (1실 945,075원 × 2)</span>
               </td>
-              <td><span class="tag tag-ok">무료취소 ~2/04</span></td>
-              <td class="r num"><strong>491,409~545,374원</strong></td>
-              <td class="r num"><span class="price-main">2,948,452~3,272,242원</span></td>
-              <td>
-                <a class="ext-link primary" href="https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마리트(트윈 2실) ↗</a>
-                <a class="ext-link muted" href="https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=4&childCount=0&isDomestic=false" target="_blank">마리트(4인 스위트) ↗</a>
-              </td>
+              <td><span class="tag tag-ok">무료취소 ~2/03</span></td>
+              <td class="r num"><strong>315,025원</strong></td>
+              <td class="r num"><span class="price-accent">1,890,150원</span></td>
+              <td><a class="ext-link primary" href="https://accommodation.myrealtrip.com/union/products/1742813?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립 ↗</a></td>
             </tr>
             <tr>
               <td>
-                <span class="tag tag-blue">트립닷컴 · 도심 4성 2실 최저</span><br/>
+                <span class="tag tag-blue">마이리얼트립 · 삿포로 4성 스파리조트</span><br/>
+                <strong>샤터라즈 가토 킹덤 삿포로 호텔 앤드 스파</strong>
+                <span class="subtext">4.0성급 · 9종 천연온천 대형 스파 · 삿포로역 무료셔틀 · 무료 대형주차장</span>
+              </td>
+              <td>
+                마이리얼트립 · <code>스탠다드 트윈 (금연) 25㎡ × 2실</code>
+                <span class="subtext"><strong>싱글베드 2개 · 금연 확정</strong> · 4인 조식 포함 (1실 1,098,552원 × 2)</span>
+              </td>
+              <td><span class="tag tag-ok">무료취소 ~2/03</span></td>
+              <td class="r num"><strong>366,184원</strong></td>
+              <td class="r num"><strong>2,197,104원</strong></td>
+              <td><a class="ext-link primary" href="https://accommodation.myrealtrip.com/union/products/1714284?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립 ↗</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="tag">오도리 눈축제장 도보 3분 · IHG 4성</span><br/>
+                <strong>홀리데이 인 &amp; 스위트 삿포로 오도리 공원 IHG</strong>
+                <span class="subtext">4.0성급 · 전관 금연 · 관내 대욕장 보유</span>
+              </td>
+              <td>
+                마이리얼트립 · ① <code>65㎡ 2침실 복층스위트 싱글4개 (294.8만)</code><br/>
+                ② <code>Premium Twin Room × 2실 (327.2만)</code> · 4인 조식
+              </td>
+              <td><span class="tag tag-ok">무료취소 ~2/04</span></td>
+              <td class="r num"><strong>491,409~545,374원</strong></td>
+              <td class="r num"><strong>2,948,452~3,272,242원</strong></td>
+              <td><a class="ext-link" href="https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립 ↗</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="tag">트립닷컴 · 도심 4성 트윈 2실</span><br/>
                 <strong>삿포로 엑셀 호텔 도큐</strong>
                 <span class="subtext">4.0성급 · 나카지마공원역 3분 · 스스키노 도보 8분</span>
               </td>
               <td>
                 트립닷컴 · <code>2 × 스탠다드 뷰 트윈룸 (금연)</code>
-                <span class="subtext"><strong>싱글 침대 2개 · 금연 확정</strong> · 4인 조식 포함</span>
+                <span class="subtext">싱글 2개 · 금연 확정 · 4인 조식</span>
               </td>
               <td><span class="tag tag-ok">무료취소</span></td>
               <td class="r num"><strong>519,056원</strong></td>
-              <td class="r num"><span class="price-main">3,114,338원</span></td>
-              <td><a class="ext-link primary" href="https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR" target="_blank">트립닷컴 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">트립닷컴 · 스스키노 노천온천 4성</span><br/>
-                <strong>스스키노 그랑벨 호텔</strong>
-                <span class="subtext">4.0성급 · 스스키노역 3분 · 17층 루프탑 대욕장</span>
-              </td>
-              <td>
-                트립닷컴 · <code>2 × 트윈룸 (금연)</code>
-                <span class="subtext"><strong>싱글 침대 2개 · 금연 확정</strong> · 4인 조식 포함</span>
-              </td>
-              <td><span class="tag tag-ok">무료취소</span></td>
-              <td class="r num"><strong>592,644원</strong></td>
-              <td class="r num"><strong>3,555,864원</strong></td>
-              <td><a class="ext-link" href="https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Susukino%20Granbell%20Hotel&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR" target="_blank">트립닷컴 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">도심 4.5성 · 미니밴 주차 1위</span><br/>
-                <strong>게이오 플라자 호텔 삿포로</strong>
-                <span class="subtext">삿포로역 도보 5분 · 자체 주차 높이 2.29m(2,000엔/박)</span>
-              </td>
-              <td>
-                하나투어 · <code>TWIN COMFORT × 2실</code> (트립닷컴 618.9만 대비 -196만 저렴)
-                <span class="subtext">*2/8~9 평일 1박만 이용 시 환불가능 플랜 1,126,972원</span>
-              </td>
-              <td><span class="tag tag-danger">3박 연박은 환불불가</span></td>
-              <td class="r num"><strong>704,921원</strong></td>
-              <td class="r num"><strong>4,229,526원</strong></td>
-              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H00211&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 ↗</a></td>
-            </tr>
-            <tr>
-              <td>
-                <span class="tag">오도리 눈축제장 0분</span><br/>
-                <strong>더 로열 파크 캔버스 삿포로 오도리</strong>
-                <span class="subtext">4.0성급 · 오도리 1초메 앞 · 전관 금연</span>
-              </td>
-              <td>
-                하나투어 · <code>Cabin Floor Standard Twin Room, Breakfast × 2실</code>
-                <span class="subtext">전관 금연 · 4인 조식 포함</span>
-              </td>
-              <td><span class="tag tag-ok">무료취소 ~1/29</span></td>
-              <td class="r num"><strong>767,347원</strong></td>
-              <td class="r num"><strong>4,604,083원</strong></td>
-              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000303031&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어 ↗</a></td>
+              <td class="r num"><strong>3,114,338원</strong></td>
+              <td><a class="ext-link" href="https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR" target="_blank">트립닷컴 ↗</a></td>
             </tr>
           </tbody>
         </table>
@@ -1414,21 +1405,21 @@
     <section class="sec" id="htl-notes">
       <div class="sec-head">
         <h2 class="sec-title"><span class="sec-idx">02</span> 설 연휴 · 제77회 삿포로 눈축제(2/4~2/11) 출발 전 최종 체크리스트</h2>
-        <span class="sec-caption">단체좌석 항공권 수하물 · 환불 규정 · 겨울 방한 준비</span>
+        <span class="sec-caption">단체좌석 수하물 조합 팁 · 소형/시엔타 적재 팁 · 방한 준비</span>
       </div>
       <div class="grid-2">
         <div class="card-plain">
-          <h4>확정 항공권(트리니티/티웨이 단체좌석) 체크사항</h4>
+          <h4>소형 4WD / 시엔타 선택 시 캐리어 구성 꿀팁</h4>
           <ul class="clean-list">
-            <li><strong>위탁수하물 규정 사전 확인:</strong> 하나투어 예약 상세에서 기본 위탁수하물(통상 15kg × 4인 = 60kg) 포함 여부를 확인하세요. 겨울 외투·기념품으로 증량이 필요하면 출발 3~7일 전 이티켓(항공권 번호) 발권 직후 항공사에서 1~2인만 온라인 사전 수하물(+5kg)을 추가하는 것이 현장 구매보다 저렴합니다.</li>
-            <li><strong>신치토세 귀국 카운터 오픈 시각:</strong> `2/9(화) 14:40` 국제선 출발 기준 12:10~12:20 공항 도착이 가장 이상적입니다. 오릭스·닛폰·버젯 등 공항 인근 렌터카 지점에 **11:30~11:50까지 반납**하면 주유 확인 후 무료 셔틀로 여유 있게 도착합니다.</li>
+            <li><strong>소형 5인승 4WD(22.1만) 선택 시:</strong> 딱딱한 28인치 하드캐리어 4개 대신 <strong>20~22인치 기내형 캐리어 3개 + 접이식 보스턴백/백팩</strong>으로 꾸리면 트렁크와 2열 가운데 공간에 깔끔하게 수납되어 렌터카 비용을 18만 원 아낄 수 있습니다.</li>
+            <li><strong>중형(24~26인치) 캐리어 4개 지참 시:</strong> 주저 없이 <strong>오릭스 Sienta Hybrid 6인승 4WD(30.0만 원)</strong>를 선택하세요. 3열 시트가 2열 밑으로 완전히 수납되는 다이브인 구조라 중형 캐리어 4개가 세워서 들어갑니다.</li>
           </ul>
         </div>
         <div class="card-plain">
-          <h4>눈축제 도심 보행 · 식당 예약 팁</h4>
+          <h4>확정 항공권 &amp; 겨울 주행 필수 준비물</h4>
           <ul class="clean-list">
-            <li><strong>난방 지하보행공간(치카호) 적극 활용:</strong> 삿포로역~오도리 공원~스스키노까지 1.9km 전 구간이 따뜻한 지하도로 연결되어 있어 눈보라나 빙판길을 피해 이동할 수 있습니다. 지상 눈조각 관람 시에는 신발 탈부착용 **아이젠**을 꼭 챙기세요.</li>
-            <li><strong>저녁 식당 사전 예약:</strong> 눈축제 기간 스스키노의 유명 징기스칸(다루마는 현장 대기 전용이므로 예약 가능한 시로쿠마·마츠오 징기스칸 권장)과 대게 전문점(카니혼케·효세츠노몬)은 1월 중순 전에 구글맵/타베로그로 저녁 좌석을 예약해 두세요.</li>
+            <li><strong>제네바 협약 국제운전면허증 + 한국 면허증 실물 + 여권:</strong> 일본 렌터카 픽업 시 모바일 면허증은 인정되지 않으므로 반드시 플라스틱 실물 면허증과 국제운전면허증을 함께 지참하세요.</li>
+            <li><strong>난방 지하보도(치카호) &amp; 탈부착 아이젠:</strong> 삿포로역~오도리~스스키노 1.9km 구간은 따뜻한 지하도로 연결됩니다. 지상 눈조각 관람을 위해 다이소/등산용 신발 아이젠 4개를 미리 챙기시면 부모님·가족 낙상 사고를 완벽히 예방할 수 있습니다.</li>
           </ul>
         </div>
       </div>
@@ -1441,18 +1432,18 @@
 <script>
 const TAB_ANCHORS = {
   plan: [
-    { href: '#plan-summary', label: '01. 4대 코스·예산 비교' },
-    { href: '#plan-planner', label: '02. 케이스별 예약·S자 로드맵·비용' },
-    { href: '#plan-calc', label: '03. 총예산 계산기' },
+    { href: '#plan-summary', label: '01. 200만 이내 조합 비교' },
+    { href: '#plan-planner', label: '02. 포토 일정·예약·비용' },
+    { href: '#plan-calc', label: '03. 맞춤 예산 시뮬레이터' },
     { href: '#plan-map', label: '04. 동선 지도' }
   ],
   rental: [
-    { href: '#rent-minivan', label: '01. 7~8인승 미니밴 10개사 비교' },
-    { href: '#rent-suv', label: '02. 6인승·5인승 4WD SUV 비교' }
+    { href: '#rent-small', label: '01. 경차 vs 소형 4WD vs 시엔타' },
+    { href: '#rent-fuel-toll', label: '02. 기름값·HEP 톨비·주차 산출' }
   ],
   hotels: [
-    { href: '#htl-table', label: '01. 숙소 플랫폼별 실결제가 비교' },
-    { href: '#htl-notes', label: '02. 출발 전 필수 체크리스트' }
+    { href: '#htl-table', label: '01. 가성비~4.5성 숙소 비교' },
+    { href: '#htl-notes', label: '02. 캐리어·출발 체크리스트' }
   ]
 };
 
@@ -1486,17 +1477,21 @@ function switchTab(tab, scrollToTop) {
 }
 
 function calcSim() {
-  const paidAir = Math.max(0, Number(document.getElementById('sim-paid-air').value || 0));
   const htl = Number(document.getElementById('sim-htl').value);
   const car = Number(document.getElementById('sim-car').value);
-  const etc = Number(document.getElementById('sim-etc').value);
-  const addTotal = htl + car + etc;
-  const grandTotal = paidAir + addTotal;
+  const drive = Number(document.getElementById('sim-drive').value);
+  const meal = Number(document.getElementById('sim-meal').value);
+  const fixedTotal = htl + car + drive;
+  const grandTotal = fixedTotal + meal;
   const per = Math.round(grandTotal / 4);
-  const airText = paidAir > 0 ? `기결제 항공 ${paidAir.toLocaleString()}원 + ` : `(기결제 항공 제외 추가경비) `;
+  const badge = meal === 0
+    ? (fixedTotal <= 2000000 ? ' [★식비 제외 200만 원 이내 달성!]' : ' [식비 제외 고정경비]')
+    : ' [식비 포함 총액]';
   document.getElementById('sim-desc').textContent =
-    `${airText}숙소(2실) ${htl.toLocaleString()}원 + 렌터카 ${car.toLocaleString()}원 + 톨·유류·주차·식비·온천 ${etc.toLocaleString()}원`;
+    `숙소(2실) ${htl.toLocaleString()}원 + 렌터카 ${car.toLocaleString()}원 + 기름·톨비·주차 ${drive.toLocaleString()}원` +
+    (meal > 0 ? ` + 현지 식비·온천 ${meal.toLocaleString()}원` : '') + badge;
   document.getElementById('sim-total').textContent = grandTotal.toLocaleString() + '원';
+  document.getElementById('sim-total').style.color = (meal === 0 && fixedTotal <= 2000000) ? '#15803d' : '#111827';
   document.getElementById('sim-per').textContent = `1인당 ${per.toLocaleString()}원`;
 }
 
@@ -1511,20 +1506,20 @@ function createPin(color, label, size = 25) {
 }
 
 const SPK_SPOTS = [
-  { cat: 'apt', code: 'CTS', color: '#111827', lat: 42.77520, lng: 141.69230, name: '신치토세 국제공항 & 렌터카 허브', meta: '2/6 13:10 도착(14:00 픽업) · 2/9 12:00 반납(14:40 출발)', desc: '오릭스·닛폰·버젯(국제선1층)·타임즈·SIXT 무료 송영셔틀 9~15분' },
-  { cat: 'base', sub: 'htl', code: '거점1', color: '#15803d', lat: 42.63770, lng: 141.59944, name: '그랜드 호텔 뉴 오지 (도마코마이)', meta: '1실 1박 15.1만원 · 3박 90.6만 / 2박 61.5만 · 무료주차', desc: '공항 25분 · 노보리베츠 40분 · 삿포로 고속도로 55분 (Case P-1 전반 2박 & P-2 3박 거점)' },
-  { cat: 'base', sub: 'htl', code: '거점2', color: '#15803d', lat: 42.63210, lng: 141.59780, name: '뉴 도마코마이 프린스 호텔 나고미', meta: '1실 1박 23.6만원 · 3박 141.4만 · 인공온천 대욕장', desc: '~1/27 무료취소 · 트윈+4인 조식 뷔페 (Case P-3 거점)' },
-  { cat: 'downtown', sub: 'htl', code: '도심1', color: '#1d4ed8', lat: 43.06380, lng: 141.35650, name: '호텔 몬테레이 에델호프 삿포로 (4.5성)', meta: '2/8(월) 평일 1박 2실 100.4만 (~2/03 무료취소)', desc: '14층 천연온천 스파 · 지하주차 높이 2.1m · 오도리 눈축제장 도보 6분 (Case P-1 후반 1박)' },
-  { cat: 'downtown', sub: 'htl', code: '도심2', color: '#1d4ed8', lat: 43.05880, lng: 141.35120, name: '홀리데이 인 & 스위트 오도리 공원 IHG (4성)', meta: '마이리얼트립 3박 294.8만(4싱글 스위트) ~ 327.2만(트윈2실)', desc: '오도리 공원 도보 3분 · 전관 금연 · 대욕장 · ~2/04 무료취소' },
-  { cat: 'downtown', sub: 'htl', code: '도심3', color: '#1d4ed8', lat: 43.04780, lng: 141.35560, name: '삿포로 엑셀 호텔 도큐 (4성)', meta: '트립닷컴 금연트윈 2실 3박 311.4만 (무료취소)', desc: '나카지마공원역 3분 · 스스키노 도보 8분 (Case P-4 거점)' },
-  { cat: 'downtown', sub: 'htl', code: '도심4', color: '#1d4ed8', lat: 43.06640, lng: 141.34500, name: '게이오 플라자 호텔 삿포로 (4.5성)', meta: '3박 423.0만 / 2/8 평일 1박 112.7만 · 주차 높이 2.29m', desc: '미니밴 자체 주차 여건 도심 1위 · 삿포로역 도보 5분' },
+  { cat: 'apt', code: 'CTS', color: '#111827', lat: 42.77520, lng: 141.69230, name: '신치토세 국제공항 & 렌터카 허브', meta: '2/6 13:10 도착(14:00 픽업) · 2/9 11:30~12:00 반납(14:40 출발)', desc: '오릭스·타임즈·닛폰·버젯(국제선1층) 무료 송영셔틀 9~15분 · 딱 70시간(3일 과금)' },
+  { cat: 'base', sub: 'htl', code: '거점1', color: '#15803d', lat: 42.63770, lng: 141.59944, name: '그랜드 호텔 뉴 오지 (도마코마이)', meta: '3박 90.6만 / 2박 61.5만 · 평면 무료주차', desc: '공항 25분 · 노보리베츠 40분 · 삿포로 55분 (Case V-1 전반 2박 & V-2 3박 거점)' },
+  { cat: 'base', sub: 'htl', code: '거점2', color: '#15803d', lat: 42.63210, lng: 141.59780, name: '뉴 도마코마이 프린스 호텔 나고미', meta: '3박 141.4만 (~1/27 무료취소) · 인공온천 대욕장', desc: '트윈 2실 + 4인 향토 조식 뷔페 (Case V-3 거점)' },
+  { cat: 'west', sub: 'htl', code: '온천R', color: '#15803d', lat: 43.14890, lng: 141.04560, name: '아사리 클라스 호텔 오타루 (노천온천 리조트)', meta: '마이리얼트립 금연트윈 27㎡ 2실 3박 189.0만 (~2/03 무료취소)', desc: '삿포로 도심 고속도로 30분 · 오타루 운하 15분 · 무료주차 (Case V-4 거점)' },
+  { cat: 'downtown', sub: 'htl', code: '리조트', color: '#15803d', lat: 43.16040, lng: 141.34780, name: '샤터라즈 가토 킹덤 삿포로 (4성 스파리조트)', meta: '마이리얼트립 금연트윈 2실 3박 219.7만 (~2/03 무료취소)', desc: '9종 천연온천 대형 스파 · 삿포로역 무료셔틀 · 무료 주차장' },
+  { cat: 'downtown', sub: 'htl', code: '도심1', color: '#1d4ed8', lat: 43.06380, lng: 141.35650, name: '호텔 몬테레이 에델호프 삿포로 (4.5성)', meta: '2/8(월) 1박 2실 100.4만 (~2/03 무료취소)', desc: '14층 천연온천 스파 · 전관 금연 · 오도리 눈축제장 도보 6분 (Case V-1 후반 1박)' },
+  { cat: 'downtown', sub: 'htl', code: '도심2', color: '#1d4ed8', lat: 43.07080, lng: 141.34960, name: '마이스테이스 삿포로 아스펜 (4성)', meta: '2/8(월) 1박 2실 89.1만 · 삿포로역 북구 도보 2분', desc: '뉴오지 2박과 결합 시 식비 제외 총액 184.3만 원 달성!' },
+  { cat: 'downtown', sub: 'htl', code: '도심3', color: '#1d4ed8', lat: 43.05880, lng: 141.35120, name: '홀리데이 인 & 스위트 오도리 공원 IHG (4성)', meta: '마이리얼트립 3박 294.8만(4싱글 스위트) ~ 327.2만(트윈2실)', desc: '오도리 공원 도보 3분 · 전관 금연 · 대욕장 · ~2/04 무료취소 (Case V-5)' },
   { cat: 'downtown', sub: 'fest', code: '눈1', color: '#b91c1c', lat: 43.06000, lng: 141.34800, name: '오도리 공원 눈축제 메인 행사장', meta: '2027.02.04~02.11 · 대설상 & 야간 라이트업(~22:00)', desc: '치카호 난방 지하도로 삿포로역~오도리~스스키노 도보 연결' },
-  { cat: 'downtown', sub: 'fest', code: '눈2', color: '#b91c1c', lat: 43.05530, lng: 141.35330, name: '스스키노 얼음축제 & 미식 거리', meta: '얼음조각 거리 · 대게/징기스칸 레스토랑 밀집', desc: '야간 차량 통제 구간이므로 도보 이동 필수' },
-  { cat: 'south', code: 'S1', color: '#b45309', lat: 42.49750, lng: 141.14760, name: '노보리베츠 지옥계곡 & 다키모토칸 온천', meta: '1일차 오후 코스 · 공항 55분 / 도마코마이 40분', desc: '13:10 공항 도착 직후 방문하기 가장 좋은 유황 노천온천 명소' },
-  { cat: 'south', code: 'S2', color: '#b45309', lat: 42.56460, lng: 140.82660, name: '도야호 온천 & 사이로 전망대', meta: '남부 연장 코스 · 노보리베츠에서 55분', desc: '화산 칼데라 호수 설경 파노라마' },
-  { cat: 'west', code: 'W1', color: '#0284c7', lat: 43.19990, lng: 141.00180, name: '오타루 운하 · 삼각시장 · 오르골당', meta: '2일차 핵심 코스 · 삿포로 45분 / 도마코마이 85분', desc: '카이센동·초밥 점심 및 사카이마치 유리공예·르타오 디저트 거리' },
-  { cat: 'west', code: 'W2', color: '#0284c7', lat: 43.18740, lng: 140.79130, name: '요이치 닛카 위스키 증류소', meta: '서부 연장 · 오타루에서 고속도로 30분', desc: '설경 증류소 산책 (동절기 샤코탄 곶은 강풍 통제가 잦아 요이치까지만 권장)' },
-  { cat: 'west', code: 'W3', color: '#0284c7', lat: 42.96600, lng: 141.16650, name: '조잔케이 호헤이쿄 설경 노천온천', meta: '삿포로 도심에서 국도 50분', desc: '눈 덮인 계곡을 마주 보는 대형 원천 노천탕 당일 입욕 명소' }
+  { cat: 'downtown', sub: 'fest', code: '눈2', color: '#b91c1c', lat: 43.05530, lng: 141.35330, name: '스스키노 얼음축제 & 니카상 거리', meta: '얼음조각 거리 · 야간 보행자 천국', desc: '야간 차량 통제 구간이므로 도보 이동 필수' },
+  { cat: 'south', code: 'S1', color: '#b45309', lat: 42.49750, lng: 141.14760, name: '노보리베츠 지옥계곡 (지고쿠다니)', meta: '1일차 오후 코스 · 공항 55분 / 도마코마이 40분', desc: '13:10 공항 도착 직후 방문하기 가장 좋은 화산 유황계곡 설경 명소' },
+  { cat: 'west', code: 'W1', color: '#0284c7', lat: 43.19990, lng: 141.00180, name: '오타루 운하 · 오르골당 · 사카이마치', meta: '2일차 핵심 코스 · 아사리 15분 / 삿포로 45분 / 도마코마이 85분', desc: '석조창고 운하 설경 및 유리공예 거리' },
+  { cat: 'west', code: 'W2', color: '#0284c7', lat: 43.18740, lng: 140.79130, name: '요이치 닛카 위스키 증류소', meta: '서부 연장 · 오타루에서 고속도로 30분', desc: '스코틀랜드풍 석조 증류소 설경 산책' },
+  { cat: 'west', code: 'W3', color: '#0284c7', lat: 42.96600, lng: 141.16650, name: '조잔케이 온천 설경 계곡', meta: '삿포로 도심에서 국도 50분', desc: '눈 덮인 계곡과 온천 증기가 어우러진 겨울 명소' }
 ];
 
 function initSapporoMapIfNeeded() {
@@ -1583,7 +1578,7 @@ function renderSapporo(cat) {
     L.polyline([[42.7752, 141.6923], [42.4975, 141.1476], [42.6377, 141.5994]], { color: '#b45309', weight: 3, opacity: 0.8 }).addTo(spkLayerGroup);
   }
   if (cat === 'all' || cat === 'west') {
-    L.polyline([[42.6377, 141.5994], [43.0638, 141.3565], [43.1999, 141.0018], [43.1874, 140.7913]], { color: '#0284c7', weight: 3, opacity: 0.8 }).addTo(spkLayerGroup);
+    L.polyline([[42.6377, 141.5994], [43.0638, 141.3565], [43.1489, 141.0456], [43.1999, 141.0018], [43.1874, 140.7913]], { color: '#0284c7', weight: 3, opacity: 0.8 }).addTo(spkLayerGroup);
   }
   if (cat === 'downtown') {
     L.polyline([[43.0686, 141.3508], [43.0605, 141.3515], [43.0555, 141.3533]], { color: '#15803d', weight: 5, opacity: 0.7 })
@@ -1592,7 +1587,7 @@ function renderSapporo(cat) {
   }
 
   if (bounds.length > 0) {
-    spkMap.fitBounds(bounds, { padding: [36, 36], maxZoom: cat === 'downtown' ? 15 : 11 });
+    spkMap.fitBounds(bounds, { padding: [36, 36], maxZoom: cat === 'downtown' ? 14 : 11 });
   }
 }
 
@@ -1602,8 +1597,8 @@ function filterSapporo(cat, btn) {
   renderSapporo(cat);
 }
 
-const CASES_DATA = [{"id": "P-1", "badge": "밸런스 1위 강력 추천", "badge_cls": "tag-blue", "title": "Case P-1 · [2+1 거점분리] 주말 2박 도마코마이 뉴오지 + 월요일 1박 삿포로 도심 4.5성 온천호텔", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 3박 4일 (항공 기결제 외 추가경비)", "total": 3371755, "per_person": 842939, "summary": "삿포로 눈축제 주말 폭등 요금(토·일 1박 60~80만원)을 피해 첫 2박(2/6~8)은 공항 25분·노보리베츠 40분 거리인 도마코마이 뉴 오지(1박 15.4만, 무료주차)에서 남부 온천·도야호·오타루를 돌고, 요금이 절반으로 내려가는 월요일 마지막 밤(2/8~9)에 삿포로 도심 4.5성 몬테레이 에델호프(14층 천연온천 스파 보유, ~2/3 무료취소)에 투숙해 운전 걱정 없이 밤 눈축제와 대게 만찬을 도보로 즐기는 최적 동선입니다.", "bookings": [{"step": "예약 1 · 4WD 미니밴 렌터카 (70시간 = 딱 3일 요금)", "item": "오릭스 Step Wagon 7인승 4WD + 스노우타이어 + NOC 완전자차", "spec": "2/6(토) 14:00 픽업 ~ 2/9(화) 12:00 반납 (72시간 이내 3일 과금 · 49,104엔 현장결제 + HEP 4일권·ETC 8,250엔 권장)", "cost": "렌트 40.1만 (+톨·유류·주차 14.2만)", "links": [{"label": "타비라이 오릭스 70시간 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "마이리얼트립 렌터카 비교 ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 2-A · 전반 2박 숙소 (2/6 토 ~ 2/8 월 · 위성거점)", "item": "그랜드 호텔 뉴 오지 도마코마이 (2실 · 트윈 · 4인 조식)", "spec": "TWIN GRAND WITH VIEWS × 2실 · 성인 4인 조식 뷔페 · 야외 평면 무료주차 (1실 1박 153,768원 · 금연 요청)", "cost": "615,070원 (2실 2박)", "links": [{"label": "하나투어 2박(61.5만) 예약 ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "부킹닷컴 비교 ↗", "url": "https://www.booking.com/searchresults.ko.html?ss=Grand%20Hotel%20New%20Oji%20Tomakomai&checkin=2027-02-06&checkout=2027-02-08&group_adults=4&no_rooms=2"}]}, {"step": "예약 2-B · 후반 1박 숙소 (2/8 월 ~ 2/9 화 · 도심 4.5성)", "item": "호텔 몬테레이 에델호프 삿포로 (삿포로역·오도리 도보 6분)", "spec": "SUPERIOR, TWIN BEDS × 2실 · 전 객실 금연 · 4인 조식 · 천연온천 스파 · ~2/03 16:00 무료취소 (*게이오 플라자 112.7만 / 머큐어 105.4만 선택 가능)", "cost": "1,004,185원 (2실 1박)", "links": [{"label": "몬테레이 1박(100.4만) 예약 ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "게이오플라자 1박(112.7만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H00211&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}, {"label": "머큐어 1박(105.4만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H27990&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "예약 3 · 식당 · 투어 사전 예약 체크", "item": "스스키노 대게/징기스칸 저녁 예약 · 다키모토칸 당일온천", "spec": "눈축제 주간 월요일 저녁(2/8) 삿포로 도심 식당은 3~4주 전 예약 필수 · 다키모토칸 당일 유황온천은 현장 발권(09:00~21:00)", "cost": "현지 체류비 반영", "links": [{"label": "다키모토칸 당일온천 안내 ↗", "url": "https://takimotokan.co.jp/ko/day_trip/", "primary": true}, {"label": "삿포로 맥주박물관 예약 ↗", "url": "https://www.sapporobeer.jp/brewery/s_museum/"}]}], "roadmap": [{"day": "1일차 · 2/6(토 · 13:10 도착)", "spend": "693,200원 (렌트·HEP 결제 포함)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 트리니티(TW)", "type": "start", "dist": "셔틀·인수 14:15"}, {"name": "오릭스 4WD 미니밴", "sub": "Step Wagon + HEP 4일권", "type": "spot", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 산책 & 유황온천 입욕", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 해물 석식", "sub": "북방조개·사시미 이자카야", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 뉴오지 (1박)", "sub": "15.4만/박 · 무료주차", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 오타루·요이치)", "spend": "370,000원", "stops": [{"name": "뉴 오지 조식 출발", "sub": "08:30 호텔 조식 뷔페", "type": "spot", "dist": "고속도로 85분 (95km)"}, {"name": "오타루 운하 · 삼각시장", "sub": "카이센동·스시 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "사카이마치 디저트 산책", "type": "spot", "dist": "35분 (또는 도야호)"}, {"name": "요이치 · 해안 설경", "sub": "증류소 외관·기념품", "type": "spot", "dist": "고속도로 90분"}, {"name": "그랜드 뉴오지 (2박)", "sub": "샤브샤브/초밥 석식", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 삿포로 입성·눈축제)", "spend": "516,300원", "stops": [{"name": "뉴 오지 체크아웃", "sub": "08:30 조식 후 북상", "type": "spot", "dist": "고속도로 55분"}, {"name": "삿포로 맥주박물관", "sub": "스프카레 중식 & 시음", "type": "spot", "dist": "차량 12분"}, {"name": "몬테레이 에델호프 입고", "sub": "도심 4.5성 체크인·주차", "type": "spot", "dist": "치카호 도보 6분"}, {"name": "오도리·스스키노 눈축제", "sub": "야간 라이트업 & 대게·징기스칸", "type": "spot", "dist": "도보 복귀"}, {"name": "몬테레이 삿포로 (3박)", "sub": "14층 천연온천 스파 휴식", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "173,000원", "stops": [{"name": "호텔 조식 · 아침 산책", "sub": "오도리/시계탑 오전 산책", "type": "spot", "dist": "10:10 출발 (45분)"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 (70시간 이내!)", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 국내·국제선", "sub": "로이스·옥수수빵·라멘 중식", "type": "spot", "dist": "14:40 출발"}, {"name": "인천공항 도착", "sub": "18:00경 도착 · 해산", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (항공권 HA2638714658 결제완료 · 숙소 2+1 분리 확정)", "items": [{"time": "기결제 완료", "title": "[확정] 트리니티(티웨이) 인천↔삿포로 직항 4인 (2/6 10:20 출발 / 2/9 14:40 귀국)", "detail": "하나투어 예약번호 HA2638714658 구매확정 결제완료 (아래 맞춤 계산기에서 항공 결제액 합산 가능)", "cost": 0}, {"time": "사전 예약 1", "title": "전반 2박(2/6~8) 그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND × 2실)", "detail": "트윈 침대 2개 · 성인 4인 조식 포함 · 평면 무료주차", "cost": 615070}, {"time": "사전 예약 2", "title": "후반 1박(2/8~9) 호텔 몬테레이 에델호프 삿포로 4.5성 (SUPERIOR TWIN × 2실)", "detail": "전 객실 금연 · 4인 조식 · 천연온천 스파 (~2/03 16:00 무료취소)", "cost": 1004185}]}, {"group": "1일차 · 2027.02.06(토) — 13:10 도착 후 남부 유황온천 힐링", "items": [{"time": "14:15", "title": "오릭스 신치토세점 Step Wagon 4WD+NOC(49,104엔) + HEP 4일권·ETC(8,250엔)", "detail": "14:00~2/9 12:00(70시간) 3일 요금 현장 카드결제", "cost": 468200}, {"time": "15:30", "title": "노보리베츠 지옥계곡 설경 산책 & 다이이치 다키모토칸 당일 유황온천 (성인 4인)", "detail": "낮 13:10 도착 덕분에 첫날 오후 노보리베츠 온천 여유 관람", "cost": 85000}, {"time": "19:00", "title": "도마코마이 그랜드 호텔 뉴 오지 체크인(주차 0원) & 해산물 이자카야 석식", "detail": "북방조개·회·구이 4인 가족 저녁 만찬", "cost": 140000}]}, {"group": "2일차 · 2027.02.07(일) — 오타루 운하 · 오르골당 · 서부 설경 일주", "items": [{"time": "08:00", "title": "그랜드 호텔 뉴 오지 조식 뷔페 (성인 4인)", "detail": "숙박비 포함 (HEP 패스로 고속도로 통행료 추가 0원)", "cost": 0}, {"time": "11:00", "title": "오타루 주차 + 운하 산책 + 삼각시장/스시거리 카이센동·초밥 점심 (4인)", "detail": "주차비 및 4인 해산물 특식", "cost": 165000}, {"time": "14:30", "title": "오타루 오르골당 · 키타이치 가라스관 · 르타오 치즈케이크 카페 & 요이치 드라이브", "detail": "디저트·커피·기념 간식", "cost": 60000}, {"time": "18:30", "title": "도마코마이 복귀 후 홋카이도 샤브샤브/로컬 정식 석식 (4인)", "detail": "호텔 인근 레스토랑", "cost": 145000}]}, {"group": "3일차 · 2027.02.08(월) — 삿포로 도심 입성 & 눈축제 야간 도보 만끽", "items": [{"time": "11:30", "title": "조식(0원)·체크아웃 → 삿포로 스프카레 중식 & 삿포로 맥주박물관 시음 (4인)", "detail": "점심 식사 및 테이스팅 세트", "cost": 135000}, {"time": "15:00", "title": "호텔 몬테레이 에델호프 삿포로 4.5성 체크인 & 지하주차장 입고(1박 2,000엔)", "detail": "주차 높이 2.1m 제한 통과 (Step Wagon 1.93m 입고 가능)", "cost": 16300}, {"time": "17:30", "title": "치카호 도보 오도리 눈축제 대설상 & 스스키노 얼음축제 관람 + 대게/징기스칸 만찬", "detail": "운전 부담 없이 맥주·사케 곁들인 마지막 밤 특식 후 온천 스파", "cost": 365000}]}, {"group": "4일차 · 2027.02.09(화) — 여유로운 오전 & 14:40 직항 귀국", "items": [{"time": "11:15", "title": "몬테레이 조식(0원) → 10:10 공항행 출발 → 렌터카 반납 직전 풀주유 (약 35L)", "detail": "11:30 오릭스 반납 완료 (HEP 패스로 공항 고속도로 톨비 0원)", "cost": 58000}, {"time": "12:15", "title": "신치토세 공항 라멘 도장 점심 식사 & 로이스·롯카테이·북해도의 선물 쇼핑", "detail": "14:40 트리니티(TW) 직항 출발 → 18:00경 인천 도착", "cost": 115000}]}]}, {"id": "P-2", "badge": "10만원대 초가성비 연박", "badge_cls": "tag-ok", "title": "Case P-2 · 도마코마이 그랜드 호텔 뉴 오지 3박 연박 + 4WD 미니밴 (짐 이동 0회)", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 3박 4일 (항공 기결제 외 추가경비)", "total": 2611716, "per_person": 652929, "summary": "트윈 2베드 · 4인 조식 · 금연 조건을 100% 지키면서 1실 1박 15.1만 원(3박 2실 총 90.6만 원, 평면 주차 전면 무료)에 해결하는 실속 플랜입니다. 짐을 다시 쌀 필요 없이 고속도로로 노보리베츠(40분)·삿포로 눈축제(55분)·오타루(85분)를 당일치기로 편안하게 다녀오며 항공 외 추가경비를 1인 65만 원대로 낮춥니다.", "bookings": [{"step": "예약 1 · 4WD 미니밴 렌터카 (70시간 = 3일 요금)", "item": "오릭스 Step Wagon 7인승 4WD + 스노우타이어 + NOC 포함", "spec": "2/6 14:00 ~ 2/9 12:00 (49,104엔 + HEP 4일 무제한 고속도로 패스·ETC 8,250엔 = 합계 57,354엔 현장결제)", "cost": "렌트·HEP 46.8만 (+유류 5.8만)", "links": [{"label": "타비라이 오릭스 예약 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "마이리얼트립 렌터카 비교 ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 2 · 10만원대 거점 숙소 3박 연박 (2실·트윈·4인조식)", "item": "그랜드 호텔 뉴 오지 도마코마이 (공항 25분 · 평면 무료주차)", "spec": "TWIN GRAND WITH VIEWS × 2실 · 3박 총액 905,516원 (1실 1박 150,919원) *코코 호텔 도마코마이 913,143원 대체 가능", "cost": "905,516원 (2실 3박)", "links": [{"label": "하나투어 뉴 오지 3박 예약 ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 도마코마이(91.3만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}, {"label": "마이리얼트립 도마코마이 ↗", "url": "https://accommodation.myrealtrip.com/union/products?keyword=%EB%8F%84%EB%A7%88%EC%BD%94%EB%A7%88%EC%9D%B4&checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false&selected=meal%3AINCLUDE_BREAKFAST"}]}, {"step": "예약 3 · 눈축제 당일 도심 주차장 사전 북마크", "item": "삿포로역 북구/소엔 평면·대형 주차장 (높이 2.1m 이상)", "spec": "2일차 삿포로 눈축제 방문 시 스스키노 통제구역 밖 대형 주차장에 세우고 난방 지하보도(치카호)로 이동", "cost": "일일 최대 약 2,000~2,500엔", "links": [{"label": "삿포로 눈축제 공식 안내 ↗", "url": "https://www.snowfes.com/", "primary": true}]}, {"step": "예약 4 · 남부 온천 & 증류소 안내", "item": "노보리베츠 다이이치 다키모토칸 당일온천 · 요이치 증류소", "spec": "첫날 오후 노보리베츠 온천, 3일차 오타루·요이치 해안 설경 투어", "cost": "체류비 포함", "links": [{"label": "다키모토칸 당일온천 ↗", "url": "https://takimotokan.co.jp/ko/day_trip/", "primary": true}, {"label": "닛카 요이치 증류소 ↗", "url": "https://www.nikka.com/distilleries/yoichi/"}]}], "roadmap": [{"day": "1일차 · 2/6(토 · 13:10 도착)", "spend": "693,200원 (렌트·HEP 포함)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 14:15 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 설경 & 당일 유황온천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 체크인", "sub": "뉴 오지 무료주차 · 석식", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 뉴오지 (1박)", "sub": "15.1만/박 · 트윈 2실", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 삿포로 눈축제)", "spend": "425,000원", "stops": [{"name": "뉴 오지 조식 출발", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "55분 (65km)"}, {"name": "삿포로역 주차 · 치카호", "sub": "스프카레 중식 & 지하이동", "type": "spot", "dist": "도보 8분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 & 맥주박물관", "type": "spot", "dist": "도보 7분"}, {"name": "스스키노 얼음축제", "sub": "징기스칸 석식 & 야경", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 뉴오지 (2박)", "sub": "무료주차 복귀", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 오타루·도야/요이치)", "spend": "355,000원", "stops": [{"name": "뉴 오지 조식 출발", "sub": "08:30 서부 고속도로", "type": "spot", "dist": "85분 (95km)"}, {"name": "오타루 운하 · 초밥", "sub": "운하 설경 & 카이센동", "type": "spot", "dist": "도보 8분"}, {"name": "오르골당 · 르타오", "sub": "유리공예 & 치즈케이크", "type": "spot", "dist": "35분 이동"}, {"name": "요이치 · 해안 드라이브", "sub": "설경 투어 후 복귀", "type": "spot", "dist": "고속도로 90분"}, {"name": "그랜드 뉴오지 (3박)", "sub": "마지막 밤 해산물 특식", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "233,000원", "stops": [{"name": "조식 · 플랫마켓/이온몰", "sub": "도마코마이 항구·쇼핑몰", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:40 여유 반납", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 공항 면세·식사", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3h15m"}, {"name": "인천공항 도착", "sub": "18:00경 도착 · 해산", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (항공권 기결제 · 10만원대 거점 3박 연박)", "items": [{"time": "기결제 완료", "title": "[확정] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "사전 예약", "title": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실 · 3박)", "detail": "트윈 2베드 · 4인 조식 포함 · 무료 평면주차 (1실 1박 150,919원)", "cost": 905516}]}, {"group": "1일차 ~ 4일차 시간순 현지 지출 (렌터카·HEP·유류·식비·온천 모두 포함)", "items": [{"time": "1일차 14:15", "title": "오릭스 Step Wagon 4WD+NOC(49,104엔) + HEP 4일 무제한 고속도로 패스·ETC(8,250엔)", "detail": "신치토세 공항점 현장 카드결제", "cost": 468200}, {"time": "1일차 오후", "title": "노보리베츠 지옥계곡·다키모토칸 당일 유황온천(8.5만) + 도마코마이 해물 석식(14만)", "detail": "체크인 및 무료주차", "cost": 225000}, {"time": "2일차 종일", "title": "조식(0원) + 삿포로 일일주차(2만) + 스프카레·맥주박물관(13.5만) + 눈축제·징기스칸 만찬(27만)", "detail": "HEP 패스로 왕복 고속도로 톨비 추가 0원", "cost": 425000}, {"time": "3일차 종일", "title": "조식(0원) + 오타루 주차·카이센동 중식·오르골당·르타오(20만) + 도마코마이 마지막 밤 석식(15.5만)", "detail": "오타루·요이치 서부 설경 일주", "cost": 355000}, {"time": "4일차 오전", "title": "조식(0원) + 이온몰 도마코마이 드럭스토어·마트 쇼핑(6만) + 풀주유(5.8만) + 공항 점심·로이스(11.5만)", "detail": "호텔에서 렌터카 반납점까지 25분 거리라 귀국일 오전까지 알차게 활용", "cost": 233000}]}]}, {"id": "P-3", "badge": "대욕장 온천 휴양형", "badge_cls": "", "title": "Case P-3 · 프린스 호텔 나고미(대욕장) 3박 연박 + 노보리베츠·도야·조잔케이 명탕 투어", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 3박 4일 (항공 기결제 외 추가경비)", "total": 3189980, "per_person": 797495, "summary": "매일 밤 여행 피로를 풀 수 있도록 인공온천 대욕장을 갖춘 '뉴 도마코마이 프린스 호텔 나고미(Deluxe Twin 2실 · 조식 뷔페 · ~1/27 무료취소)'에서 3박 연박하면서, 낮에는 노보리베츠 유황온천·도야호 설경·삿포로 눈축제·오타루를 여유롭게 즐기는 부모님 효도·가족 힐링 특화 코스입니다.", "bookings": [{"step": "예약 1 · 4WD 미니밴 렌터카 (눈길 최강 버젯 Delica 또는 오릭스)", "item": "오릭스 Step Wagon 4WD (40.1만) 또는 버젯 Delica D:5 4WD (45.0만)", "spec": "2/6 14:00 ~ 2/9 12:00 · 4WD 지정 + 스노우타이어 + NOC 완전자차 포함 + HEP 4일권 권장", "cost": "렌트·HEP 46.8만 (+유류 5.8만)", "links": [{"label": "타비라이 4WD 미니밴 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "마이리얼트립 AVIS Delica ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 2 · 온천 대욕장 숙소 3박 연박 (2실·트윈·4인조식)", "item": "뉴 도마코마이 프린스 호텔 나고미 (대욕장 보유 · ~1/27 무료취소)", "spec": "Deluxe Twin Room × 2실 · 4인 조식 뷔페 포함 (1실 1박 235,630원) *1일차 노보리베츠 그랜드 호텔 1박(마이리얼트립 75.6만) 분리 조합도 가능", "cost": "1,413,780원 (2실 3박)", "links": [{"label": "하나투어 나고미 3박 예약 ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "마이리얼트립 노보리베츠 1박 ↗", "url": "https://accommodation.myrealtrip.com/union/products?keyword=%EB%85%B8%EB%B3%B4%EB%A6%AC%EB%B2%A0%EC%B8%A0&checkIn=2027-02-06&checkOut=2027-02-07&adultCount=4&childCount=0&isDomestic=false&selected=meal%3AINCLUDE_BREAKFAST"}]}, {"step": "예약 3 · 2대 명탕 당일 입욕 체크", "item": "노보리베츠 다이이치 다키모토칸 + 조잔케이 호헤이쿄 노천탕", "spec": "화산 유황천(노보리베츠)과 눈꽃 계곡 100% 원천 노천탕(호헤이쿄) 두 곳을 모두 경험", "cost": "체류비 포함 (약 15만원)", "links": [{"label": "다키모토칸 안내 ↗", "url": "https://takimotokan.co.jp/ko/day_trip/", "primary": true}, {"label": "호헤이쿄 온천 공식 ↗", "url": "https://hoheikyo.co.jp/"}]}, {"step": "예약 4 · 삿포로 대게 전문점 예약", "item": "2일차 저녁 삿포로 스스키노 대게 가이세키", "spec": "카니혼케 / 효세츠노몬 등 4인 가족석 사전 온라인 예약 권장", "cost": "체류비 포함", "links": [{"label": "삿포로 눈축제 공식 ↗", "url": "https://www.snowfes.com/", "primary": true}]}], "roadmap": [{"day": "1일차 · 2/6(토 · 노보리베츠·도야)", "spend": "703,200원 (렌트·HEP 포함)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 14:15 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "다키모토칸 유황 노천탕", "type": "spot", "dist": "고속도로 40분"}, {"name": "프린스 나고미 체크인", "sub": "북방조개·초밥 석식", "type": "spot", "dist": "관내 이동"}, {"name": "프린스 나고미 (1박)", "sub": "호텔 대욕장 야간 온천", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 눈축제·대게만찬)", "spend": "475,000원", "stops": [{"name": "나고미 조식 출발", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "55분 (65km)"}, {"name": "오도리 공원 눈축제", "sub": "치카호 이동 & 중식", "type": "spot", "dist": "도보 10분"}, {"name": "스스키노 대게 만찬", "sub": "사전예약 대게 & 얼음축제", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 나고미 (2박)", "sub": "대욕장 휴식", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 오타루·조잔케이)", "spend": "365,000원", "stops": [{"name": "오타루 운하 · 오르골당", "sub": "카이센동 중식 & 르타오", "type": "spot", "dist": "70분 이동"}, {"name": "조잔케이 호헤이쿄 온천", "sub": "설경 계곡 대형 노천탕", "type": "spot", "dist": "국도 75분"}, {"name": "도마코마이 양고기/석식", "sub": "로컬 그릴 만찬", "type": "spot", "dist": "차량 5분"}, {"name": "프린스 나고미 (3박)", "sub": "대욕장 마무리", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 도야호/쇼핑·귀국)", "spend": "233,000원", "stops": [{"name": "나고미 조식 · 쇼핑", "sub": "이온몰 기념품·드럭스토어", "type": "spot", "dist": "25분 이동"}, {"name": "풀주유 · 렌터카 반납", "sub": "11:40 반납 · 공항 중식", "type": "spot", "dist": "14:40 출발"}, {"name": "인천공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (항공권 기결제 · 대욕장 호텔 3박 확정)", "items": [{"time": "기결제 완료", "title": "[확정] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "사전 예약", "title": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실 · 3박 · 4인 조식)", "detail": "인공온천 대욕장 보유 · ~2027.01.27 16:00 무료취소", "cost": 1413780}]}, {"group": "1일차 ~ 4일차 시간순 현지 지출", "items": [{"time": "1일차 14:15", "title": "오릭스 Step Wagon 4WD+NOC + HEP 4일 고속도로 패스·ETC 현장결제", "detail": "70시간(3일 요금) 적용", "cost": 468200}, {"time": "1일차 오후", "title": "노보리베츠 지옥계곡·다키모토칸 유황온천(8.5만) + 석식(15만)", "detail": "밤에는 호텔 대욕장 무료 이용", "cost": 235000}, {"time": "2일차 종일", "title": "조식(0원) + 삿포로 주차·중식·눈축제(16만) + 스스키노 대게 가이세키 만찬(31.5만)", "detail": "오도리·스스키노 눈축제 집중 관람", "cost": 475000}, {"time": "3일차 종일", "title": "조식(0원) + 오타루 카이센동·오르골당(18.5만) + 조잔케이 호헤이쿄 설경 노천탕·석식(18만)", "detail": "홋카이도 대표 눈꽃 노천온천 체험", "cost": 365000}, {"time": "4일차 오전", "title": "조식(0원) + 이온몰 기념품(6만) + 풀주유(5.8만) + 신치토세 점심·면세(11.5만)", "detail": "14:40 출발 → 18:00경 인천 도착", "cost": 233000}]}]}, {"id": "P-4", "badge": "삿포로 도심 4성 연박", "badge_cls": "", "title": "Case P-4 · 삿포로 도심 4성급 금연트윈 3박 연박 (엑셀 호텔 도큐 / 홀리데이 인 오도리 IHG)", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 3박 4일 (항공 기결제 외 추가경비)", "total": 4899338, "per_person": 1224835, "summary": "첫날부터 마지막 날까지 삿포로 시내 중심 4성급 호텔에서 3박 연박하며 언제든 걸어서 눈축제장과 스스키노 맛집을 오가는 도심 프리미엄 플랜입니다. 트립닷컴 실측 최저가인 삿포로 엑셀 호텔 도큐(금연 트윈 2실·4인 조식·무료취소 311.4만) 또는 마이리얼트립 홀리데이 인 오도리 IHG(2실 트윈 327.2만 / 65㎡ 독립 2침실 4싱글베드 복층스위트 294.8만)를 선택할 수 있습니다.", "bookings": [{"step": "예약 1 · 도심 4성급 3박 연박 (2실·금연트윈·4인조식·무료취소)", "item": "삿포로 엑셀 호텔 도큐 (311.4만) 또는 홀리데이 인 오도리 IHG (327.2만)", "spec": "엑셀 도큐: 스탠다드 뷰 트윈(금연)×2실·조식·무료취소 / 홀리데이 인 IHG: Premium Twin×2실(327.2만) 또는 65㎡ 2베드룸 복층스위트 싱글4개(294.8만, ~2/4 무료취소)", "cost": "3,114,338원 (2실 3박)", "links": [{"label": "트립닷컴 엑셀도큐(311.4만) ↗", "url": "https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR", "primary": true}, {"label": "마이리얼트립 홀리데이인 IHG ↗", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}, {"label": "하나투어 게이오플라자(423만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H00211&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "예약 2 · 4WD 미니밴 렌터카 (전일정 70시간 또는 교외 1~2일만)", "item": "오릭스 Step Wagon 4WD (49,104엔) + 도심 주차 3박", "spec": "오타루·노보리베츠·비에이를 자유롭게 돌려면 전일정 대여(57.5만), 도심 위주+버스투어 1일 조합 시 렌터카 생략 가능(-30만원 절감)", "cost": "렌트·HEP·유류·주차3박 57.5만", "links": [{"label": "타비라이 70시간 미니밴 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "마이리얼트립 렌터카 ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 3 · 스스키노 대게 · 징기스칸 저녁 예약", "item": "스스키노 도보권 인기 레스토랑 사전 예약", "spec": "도심 연박의 최대 장점인 '운전 없는 저녁 만찬'을 위해 1~2곳은 사전 온라인 예약 필수", "cost": "체류비 포함", "links": [{"label": "삿포로 맥주박물관 시음 ↗", "url": "https://www.sapporobeer.jp/brewery/s_museum/", "primary": true}]}, {"step": "대안 4 · 눈길 운전 생략 시 비에이/오타루 버스투어", "item": "한국인 가이드 1일 버스투어 (1인 약 6~8만원)", "spec": "도심 연박 시 렌터카 대신 JR 공항쾌속 에어포트(37분, 1,150엔) + 1일 버스투어로 전환 가능", "cost": "선택 대안", "links": [{"label": "클룩 삿포로 일일투어 ↗", "url": "https://www.klook.com/ko/city/49-sapporo-things-to-do/", "primary": true}]}], "roadmap": [{"day": "1일차 · 2/6(토 · 도심 입성·얼음축제)", "spend": "624,500원 (렌트·HEP 포함)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 14:15 인수", "type": "start", "dist": "고속도로 50분"}, {"name": "엑셀 호텔 도큐 체크인", "sub": "금연 트윈 2실 · 주차", "type": "spot", "dist": "도보 8분"}, {"name": "스스키노 얼음축제", "sub": "징기스칸 석식 & 야경", "type": "spot", "dist": "도보 8분"}, {"name": "엑셀 호텔 도큐 (1박)", "sub": "삿포로 도심 4성", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 오타루·눈축제)", "spend": "426,300원", "stops": [{"name": "호텔 조식 · 서부 출발", "sub": "08:30 삿포로IC 출발", "type": "spot", "dist": "고속도로 45분"}, {"name": "오타루 운하 · 오르골당", "sub": "카이센동 중식 & 르타오", "type": "spot", "dist": "고속도로 45분"}, {"name": "오도리 공원 눈축제", "sub": "치카호 이동 · 대설상", "type": "spot", "dist": "도보/전차 15분"}, {"name": "삿포로 맥주원/라멘", "sub": "저녁 식사 & 야경", "type": "spot", "dist": "도보 복귀"}, {"name": "엑셀 호텔 도큐 (2박)", "sub": "삿포로 도심 연박", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 노보리베츠·대게만찬)", "spend": "561,200원", "stops": [{"name": "호텔 조식 · 남부 출발", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "고속도로 75분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 유황온천", "type": "spot", "dist": "55분 (도야호 경유)"}, {"name": "도야호 사이로 전망대", "sub": "호반 중식 & 디저트", "type": "spot", "dist": "95분 도심 복귀"}, {"name": "스스키노 대게 만찬", "sub": "마지막 밤 대게 가이세키", "type": "spot", "dist": "도보 8분"}, {"name": "엑셀 호텔 도큐 (3박)", "sub": "삿포로 도심 연박", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "173,000원", "stops": [{"name": "조식 · 니조시장/산책", "sub": "오전 도심 여유 시간", "type": "spot", "dist": "10:10 공항행 (45분)"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 면세 · 점심", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3h15m"}, {"name": "인천공항 도착", "sub": "18:00경 도착 · 해산", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (항공권 기결제 · 도심 4성 금연트윈 3박 연박)", "items": [{"time": "기결제 완료", "title": "[확정] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "사전 예약", "title": "삿포로 엑셀 호텔 도큐 4성 (스탠다드 뷰 트윈 금연 × 2실 · 3박 · 4인 조식)", "detail": "트립닷컴 무료취소 (*마이리얼트립 홀리데이 인 오도리 IHG 2베드룸 복층스위트 선택 시 2,948,452원)", "cost": 3114338}]}, {"group": "1일차 ~ 4일차 시간순 현지 지출", "items": [{"time": "1일차 14:15", "title": "오릭스 Step Wagon 4WD+NOC + HEP 4일권·ETC(46.82만) + 주차1박(1.63만) + 징기스칸 석식(14만)", "detail": "스스키노 얼음축제 도보 관람", "cost": 624500}, {"time": "2일차 종일", "title": "조식(0원) + 오타루 주차·카이센동·오르골당·르타오(21만) + 눈축제·석식(20만) + 주차2박(1.63만)", "detail": "삿포로↔오타루는 고속도로 편도 45분 거리", "cost": 426300}, {"time": "3일차 종일", "title": "조식(0원) + 노보리베츠 온천·도야호 중식(23만) + 스스키노 대게 가이세키 만찬(31.5만) + 주차3박(1.62만)", "detail": "남부 온천 드라이브 후 도심 복귀", "cost": 561200}, {"time": "4일차 오전", "title": "조식(0원) + 공항 풀주유(5.8만) + 신치토세 라멘 점심·로이스 쇼핑(11.5만)", "detail": "11:30 반납 → 14:40 출발 → 18:00경 인천 도착", "cost": 173000}]}]}];
-let activeCaseId = 'P-1';
+const CASES_DATA = [{"id": "V-1", "badge": "200만 이내 최고퀄리티 ★추천", "badge_cls": "tag-blue", "title": "Case V-1 · [2+1 거점분리 · 195.6만] 주말 2박 뉴오지 + 월 1박 삿포로 도심 4.5성 온천호텔 + 소형 하이브리드/SUV 4WD", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 식비 제외 고정경비(숙소2실+렌트+기름값+톨비+주차 모두 포함)", "total": 1956401, "per_person": 489100, "alt_note": "마이스테이스 삿포로 아스펜 4성(89.1만) 대체 시 1,843,031원 · 6인승 시엔타 하이브리드 업그레이드 시 2,034,973원(아스펜 조합 시 1,921,603원)", "summary": "식비를 제외하고 숙소(2실·트윈·4인조식·금연) + 4WD 완전자차 렌터카 + 기름값 + 무제한 고속도로 톨비(HEP) + 주차비까지 전부 합쳐 정확히 195.6만 원(200만 원 이내!)에 들어오는 최고 퀄리티 플랜입니다. 눈축제 주말 폭등 요금을 피해 토·일 2박은 도마코마이 뉴오지(61.5만, 무료주차)에 묵고, 월요일 마지막 1박(2/8)은 삿포로 도심 4.5성 몬테레이 에델호프(100.4만, 14층 천연온천 스파·전관 금연·~2/3 무료취소)에 투숙합니다. *도심 1박을 마이스테이스 아스펜 4성(89.1만)으로 바꾸면 총액 184.3만 원까지 내려갑니다.", "bookings": [{"step": "예약 1 · 소형 하이브리드/소형SUV 4WD+NOC (70시간=3일 요금)", "item": "오릭스 Fit Hybrid 또는 Rocky 소형SUV 4WD (27,133엔 = 22.15만)", "spec": "2/6 14:00 ~ 2/9 12:00 · 4WD 지정 + 스노우타이어 + NOC 완전자차 포함! (*기내캐리어 3~4개 적합 / 24인치 4개면 +7.86만 더해 시엔타 6인승 30.0만 추천)", "cost": "렌트 22.15만 (+HEP톨 6.73만·기름 3.2만)", "links": [{"label": "타비라이 소형·SUV 4WD ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "6인승 시엔타(30.0만) ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}, {"label": "마이리얼트립 소형차 ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 2-A · 전반 2박 숙소 (2/6 토 ~ 2/8 월 · 무료주차 거점)", "item": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND × 2실 · 4인 조식)", "spec": "1실 1박 153,768원 · 트윈 2베드 · 성인 4인 조식 뷔페 · 야외 평면 무료주차 (공항 25분 · 노보리베츠 40분)", "cost": "615,070원 (2실 2박)", "links": [{"label": "하나투어 뉴오지 2박(61.5만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 도마코마이 2박(62.1만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "예약 2-B · 후반 1박 도심 4~4.5성 (2/8 월 ~ 2/9 화 · 눈축제 도보)", "item": "몬테레이 에델호프 4.5성(100.4만) 또는 아스펜 4성(89.1만)", "spec": "전 객실 금연 트윈 2실 · 4인 조식 · 몬테레이 14층 천연온천 스파(~2/3 무료취소) · 엑셀 도큐 금연트윈 1박(99.2만)도 선택 가능", "cost": "1,004,185원 (아스펜 시 89.1만)", "links": [{"label": "몬테레이 4.5성(100.4만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "아스펜 4성(89.1만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H28719&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}, {"label": "엑셀도큐 금연(99.2만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H05710&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "현장 정산 · 톨비(HEP) + 기름값 + 주차비 실측 합계", "item": "HEP 4일 무제한 톨패스·ETC(8,250엔) + 주유(22L) + 도심주차 1박", "spec": "총 약 360km 주행 · Fit Hybrid 겨울 실연비 16.5km/L 기준 약 22L(172엔/L = 3.2만 원) · 도심 호텔 지하주차 1박 2,000엔(1.63만 원)", "cost": "합계 115,648원 (톨+기름+주차)", "links": [{"label": "HEP 고속도로 패스 안내 ↗", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}], "day_cards": [{"day": "1일차 · 2/6(토)", "title": "신치토세 13:10 도착 → 소형 4WD 픽업 → 노보리베츠 지옥계곡 설경", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡(지고쿠다니) 유황 증기 설경 · 공항에서 도오 고속도로 55분", "route": "인천(10:20) → 신치토세(13:10) → 오릭스 14:00 픽업 → 노보리베츠 온천 → 도마코마이 뉴오지(무료주차)", "fixed_spend": "렌트·HEP톨 288,846원 (숙소 사전결제)", "highlights": ["14:00 오릭스 신치토세점에서 4WD+NOC 차량 인수 및 HEP 4일 무제한 고속도로 패스(7,700엔)+ETC카드(550엔) 장착", "낮 13:10 도착 덕분에 해 지기 전 노보리베츠 지옥계곡 설경 산책 & 당일 유황온천 여유 입욕", "도마코마이 그랜드 호텔 뉴 오지 체크인 (야외 평면 주차장 전면 무료 · 트윈 2실)"]}, {"day": "2일차 · 2/7(일)", "title": "오타루 운하 · 오르골당 · 사카이마치 & 요이치 증류소 설경 드라이브", "photo": "images/otaru_canal.jpg", "caption": "오타루 운하 석조창고와 가스등 야경 · HEP 패스로 왕복 고속도로 통행료 추가 0원", "route": "뉴오지 조식(08:30) → 오타루 운하·삼각시장 → 오르골당·르타오 → 요이치 증류소 → 도마코마이(2박)", "fixed_spend": "오타루 코인주차 약 8,000원 (톨비 0원)", "highlights": ["4인 호텔 조식 뷔페 후 도오·삿포로타루 고속도로 주행 (HEP 무제한 패스로 왕복 톨비 추가 부담 0원)", "오타루 운하 설경 산책, 오르골당 본관·키타이치 유리공방 거리 감상", "고속도로 30분 연장해 닛카 요이치 위스키 증류소 석조 건물 설경 관람 후 뉴오지 복귀"]}, {"day": "3일차 · 2/8(월)", "title": "삿포로 도심 4.5성 입성 → 오도리 눈축제 대설상 & 스스키노 얼음축제 도보", "photo": "images/snow_festival.jpg", "caption": "제77회 삿포로 눈축제 오도리 공원 메인 행사장 · 호텔에서 치카호 지하보도 도보 6분", "route": "뉴오지 조식·체크아웃 → 삿포로 맥주박물관 → 몬테레이 에델호프 체크인·주차 → 오도리·스스키노 눈축제", "fixed_spend": "몬테레이 지하주차 1박 16,300원", "highlights": ["주말 폭등이 끝난 월요일 오후, 삿포로 도심 4.5성 몬테레이 에델호프 체크인 및 지하주차장 입고(높이 2.1m)", "운전·주차 걱정 없이 따뜻한 지하보행공간(치카호)으로 오도리 대설상 야간 라이트업(~22:00)과 스스키노 얼음축제 관람", "밤 산책 후 호텔 14층 카를로비 바리 천연온천 스파에서 피로 해소"]}, {"day": "4일차 · 2/9(화)", "title": "삿포로 시계탑 아침 산책 → 공항 풀주유·11:30 반납 → 14:40 직항 귀국", "photo": "images/clock_tower.jpg", "caption": "몬테레이 호텔 도보 4분 거리 삿포로 시계탑 설경 · 반납까지 딱 69.5시간(3일 요금)", "route": "몬테레이 4인 조식 → 시계탑 오전 산책 → 10:10 공항행 출발 → 풀주유(22L)·11:30 반납 → 14:40 출국", "fixed_spend": "반납 직전 풀주유 약 24,000원 (3일 누적 주유 3.2만)", "highlights": ["호텔 조식 뷔페 후 도보 4분 거리 삿포로 시계탑·오도리 공원 아침 설경 기념 촬영", "11:15 치토세 IC 인근 주유소 풀주유(하이브리드 약 22L ≈ 3.2만 원) 후 11:30 오릭스 반납 (70시간 이내 3일 과금 완성)", "무료 셔틀로 신치토세 국제선 이동 → 14:40 트리니티(TW) 직항 탑승 → 18:00경 인천 도착"]}], "roadmap": [{"day": "1일차 · 2/6(토 · 13:10 도착)", "spend": "고정비 288,846원 (렌트·HEP)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 트리니티(TW)", "type": "start", "dist": "셔틀·인수 14:00"}, {"name": "오릭스 소형 4WD+NOC", "sub": "Fit HV/Rocky + HEP패스", "type": "spot", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 설경 산책", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 도착", "sub": "야외 평면 무료주차", "type": "spot", "dist": "관내 체크인"}, {"name": "그랜드 뉴오지 (1박)", "sub": "트윈 2실 · 15.4만/박", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 오타루·요이치)", "spend": "고정비 8,000원 (오타루 주차)", "stops": [{"name": "뉴 오지 4인 조식", "sub": "08:30 무료톨비 출발", "type": "spot", "dist": "고속도로 85분"}, {"name": "오타루 운하 · 시장", "sub": "석조창고 설경 산책", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 사카이마치", "sub": "유리공방 거리", "type": "spot", "dist": "고속도로 30분"}, {"name": "요이치 증류소 외관", "sub": "해안 설경 드라이브", "type": "spot", "dist": "고속도로 90분"}, {"name": "그랜드 뉴오지 (2박)", "sub": "무료주차 복귀", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 도심 4.5성·눈축제)", "spend": "고정비 16,300원 (도심 주차1박)", "stops": [{"name": "뉴 오지 조식·퇴실", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "고속도로 55분"}, {"name": "삿포로 맥주박물관", "sub": "붉은벽돌 양조장 관람", "type": "spot", "dist": "차량 12분"}, {"name": "몬테레이 에델호프 입고", "sub": "도심 4.5성 체크인", "type": "spot", "dist": "치카호 도보 6분"}, {"name": "오도리·스스키노 눈축제", "sub": "대설상 라이트업 도보", "type": "spot", "dist": "도보 복귀"}, {"name": "몬테레이 삿포로 (3박)", "sub": "14층 천연온천 스파", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "고정비 24,000원 (풀주유 정산)", "stops": [{"name": "몬테레이 조식·시계탑", "sub": "오전 도심 설경 산책", "type": "spot", "dist": "10:10 출발 (45분)"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 (3일 요금!)", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 공항 수속", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3h15m"}, {"name": "인천공항 도착", "sub": "18:00경 도착 · 해산", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (숙소 2실 · 트윈 2베드 · 4인 조식 · 금연 확정)", "items": [{"time": "항공 확정", "title": "[기결제 완료] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6(토) 10:20 출발 ~ 2/9(화) 14:40 귀국 (맞춤 계산기에서 항공권 결제액 합산 가능)", "cost": 0}, {"time": "숙소 예약 1", "title": "전반 2박(2/6~8) 그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND × 2실)", "detail": "트윈 2베드 · 성인 4인 조식 뷔페 포함 · 평면 무료주차", "cost": 615070}, {"time": "숙소 예약 2", "title": "후반 1박(2/8~9) 호텔 몬테레이 에델호프 삿포로 4.5성 (SUPERIOR TWIN × 2실)", "detail": "전관 금연 · 4인 조식 · 천연온천 스파 (~2/03 무료취소) *아스펜 4성 선택 시 890,815원(-11.3만)", "cost": 1004185}]}, {"group": "1일차 ~ 4일차 렌터카 · 고속도로 톨비 · 기름값 · 주차비 전액 (식비 제외)", "items": [{"time": "1일차 14:00", "title": "오릭스 신치토세점 Fit Hybrid / Rocky 소형SUV (4WD 지정 + 스노우타이어 + NOC 완전자차)", "detail": "2/6 14:00 ~ 2/9 12:00 (70시간 = 딱 3일 요금 · 27,133엔 현장 카드결제)", "cost": 221498}, {"time": "1일차 14:10", "title": "홋카이도 고속도로 4일 무제한 정액패스(HEP 7,700엔) + ETC 카드 대여(550엔)", "detail": "총 8,250엔 · 노보리베츠·오타루·삿포로·공항 전 구간 무제한 통행 (구간 실비 대비 약 3천 엔 절약)", "cost": 67348}, {"time": "2일차 11:00", "title": "오타루 운하 인근 코인주차장 당일 주차비 (약 1,000엔)", "detail": "1~2박차 도마코마이 뉴오지 호텔 주차비는 0원", "cost": 8000}, {"time": "3일차 15:00", "title": "호텔 몬테레이 에델호프 삿포로 지하주차장 1박 (2,000엔)", "detail": "입고 후 체크아웃까지 도보(치카호)로 눈축제 관람", "cost": 16300}, {"time": "4일차 11:15", "title": "공항 반납 직전 풀주유 정산 (총 약 360km 주행 · 하이브리드 약 17.5L~20L, 172엔/L)", "detail": "오타루 주차비 외 주유 실비 약 24,000원 (전체 유류+주간주차 합산 3.2만 원)", "cost": 24000}]}]}, {"id": "V-2", "badge": "초가성비 122만 원", "badge_cls": "tag-ok", "title": "Case V-2 · [122.6만 · 예산 77만 여유] 그랜드 호텔 뉴 오지 3박 연박 + 소형 하이브리드 4WD (기름·톨·주차 전부 포함)", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 식비 제외 고정경비(숙소2실+렌트+기름값+톨비+주차 모두 포함)", "total": 1226362, "per_person": 306591, "alt_note": "6인승 시엔타 하이브리드 4WD(캐리어 4개 여유 수납)로 업그레이드해도 총액 1,306,934원(1인 32.7만 원)!", "summary": "트윈 침대 2개 · 성인 4인 조식 뷔페 · 금연 객실 조건을 하나도 포기하지 않고도 [숙소 2실 3박(90.6만) + 4WD 완전자차 렌터카(22.1만) + 무제한 고속도로 톨비(6.7만) + 기름값·주간주차(3.2만)]를 전부 합쳐 122.6만 원(1인당 30.7만 원!)에 끝내는 압도적 가성비 플랜입니다. 200만 원 예산에서 77만 원이나 남기 때문에 현지 식비까지 합쳐도 200만 원 초반에 4인 가족 여행이 완성됩니다.", "bookings": [{"step": "예약 1 · 소형 하이브리드 4WD 또는 6인승 시엔타 4WD", "item": "오릭스 Fit Hybrid 4WD+NOC (22.15만) / 시엔타 6인승 (30.0만)", "spec": "타임즈 Note 4WD+NOC(26,200엔=21.39만) · 닛폰 Fit/Corolla 4WD+NOC(21.55만)도 동일 가격대! 경차 N-BOX(21.39만)와 같은 값에 5~6인승 4WD 탑승", "cost": "렌트 22.15만 (시엔타 시 30.0만)", "links": [{"label": "타비라이 소형 4WD(21.4만~) ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "오릭스 시엔타 6인승(30.0만) ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}, {"label": "마이리얼트립 소형차(14.0만~) ↗", "url": "https://www.myrealtrip.com/rentalcars/search?dest=%EC%8B%A0%EC%B9%98%ED%86%A0%EC%84%B8+%EA%B3%B5%ED%95%AD&pickupLocId=22&pickupDate=2027-02-06&pickupTime=14%3A00&returnDate=2027-02-09&returnTime=12%3A00&driverAge=30&category=global"}]}, {"step": "예약 2 · 정통 시티호텔 3박 연박 (1실 1박 15.1만 · 무료주차)", "item": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실)", "spec": "3박 2실 세금포함 905,516원 · 4인 조식 뷔페 · 3박 내내 평면 주차 무료 (*코코 호텔 도마코마이 트윈 2실 913,143원 대체 가능)", "cost": "905,516원 (2실 3박)", "links": [{"label": "하나투어 뉴오지 3박(90.6만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 도마코마이(91.3만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "현장 정산 1 · 고속도로 무제한 톨패스(HEP)", "item": "HEP 4일권(7,700엔) + ETC 카드 대여(550엔)", "spec": "도마코마이 거점에서 노보리베츠(40분)·삿포로(55분)·오타루(85분) 고속도로를 횟수 제한 없이 왕복해도 추가 통행료 0원", "cost": "67,348원 (8,250엔)", "links": [{"label": "HEP 공식 요금표 ↗", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}, {"step": "현장 정산 2 · 3박 4일 기름값 + 도심 당일 주차비", "item": "하이브리드 주유(약 22~24L) + 삿포로/오타루 당일 주차", "spec": "소형 차체는 전고 1.55m 이하라 삿포로 도심 저렴한 기계식 주차장(일일 최대 1,200~1,500엔)까지 제약 없이 입고 가능!", "cost": "합계 52,000원 (주유 3.4만+주차 1.8만)", "links": [{"label": "삿포로 눈축제 공식 안내 ↗", "url": "https://www.snowfes.com/", "primary": true}]}], "day_cards": [{"day": "1일차 · 2/6(토)", "title": "신치토세 13:10 도착 → 4WD 픽업 → 노보리베츠 지옥계곡 & 도마코마이 입성", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡 설경 · 첫날 오후 고속도로 55분 직행", "route": "신치토세(13:10) → 14:00 렌터카·HEP 인수 → 노보리베츠 지옥계곡 → 그랜드 호텔 뉴 오지(1박·무료주차)", "fixed_spend": "렌트·HEP톨 288,846원 (숙박 주차 0원)", "highlights": ["14:00 소형 하이브리드 4WD(또는 시엔타 6인승 4WD) 픽업 및 HEP 4일 무제한 톨패스 수령", "노보리베츠 지옥계곡 화산 설경 산책 후 고속도로 40분 거리 도마코마이 이동", "그랜드 호텔 뉴 오지 3박 연박 체크인 (짐 다시 쌀 필요 없음 · 호텔 평면주차 3박 내내 무료)"]}, {"day": "2일차 · 2/7(일)", "title": "삿포로 오도리 공원 눈축제 대설상 · 맥주박물관 · 스스키노 야경 당일 투어", "photo": "images/snow_festival.jpg", "caption": "오도리 공원 눈축제 대설상 · 소형차는 도심 기계식 주차장(1.55m)도 입고 가능!", "route": "뉴오지 조식(08:30) → 도오 고속도로 55분 → 삿포로역 주차·치카호 → 오도리 눈축제·스스키노 → 뉴오지(2박)", "fixed_spend": "삿포로 일일 최대요금 주차 12,000원 (왕복 톨비 0원)", "highlights": ["HEP 패스로 왕복 통행료 추가 0원 · 삿포로역 북구 일일 최대요금 주차장 입고 후 따뜻한 치카호 지하보도 이동", "오도리 공원 1~11초메 대설상과 삿포로 맥주박물관, 스스키노 니카상 얼음조각 야경까지 당일 집중 관람", "야간 제설이 완벽한 도오 고속도로(55분)로 도마코마이 호텔 복귀"]}, {"day": "3일차 · 2/8(월)", "title": "오타루 운하 · 오르골당 · 요이치 위스키 증류소 서부 설경 일주", "photo": "images/yoichi.jpg", "caption": "닛카 요이치 위스키 증류소 석조 정문과 오타루 운하 서부 코스", "route": "뉴오지 조식(08:30) → 오타루 운하·사카이마치 → 요이치 증류소 → 도마코마이 뉴오지(3박)", "fixed_spend": "오타루 코인주차 6,000원 (왕복 톨비 0원)", "highlights": ["고속도로 무제한 패스를 활용해 오타루 운하와 사카이마치 오르골당·유리공방 거리 여유 산책", "오타루에서 고속도로 30분 거리 요이치 증류소 스코틀랜드풍 설경 산책 및 무료 박물관 관람", "도마코마이 항구 도시 복귀 후 편안한 마지막 밤 휴식"]}, {"day": "4일차 · 2/9(화)", "title": "도마코마이 여유로운 오전 · 공항 25분 거리 풀주유 반납 & 14:40 귀국", "photo": "images/beer_museum.jpg", "caption": "공항까지 단 25분 거리 이점 · 오전 이온몰 쇼핑 후 11:40 여유 반납", "route": "뉴오지 4인 조식 → 이온몰 도마코마이 → 국도 25분 → 풀주유·11:40 오릭스 반납 → 14:40 직항 귀국", "fixed_spend": "반납 직전 풀주유 정산 14,000원 (전체 유류+주차 3.2만)", "highlights": ["호텔에서 신치토세 렌터카 반납점까지 국도로 단 25분 거리라 귀국일 오전 동선이 가장 여유로움", "반납 직전 풀주유 후 11:40 반납 완료 (70시간 이내 3일 요금 · 무료 셔틀로 국제선 이동)", "14:40 트리니티(TW) 직항 출발 → 18:00경 인천국제공항 도착"]}], "roadmap": [{"day": "1일차 · 2/6(토 · 13:10 도착)", "spend": "고정비 288,846원 (렌트·HEP)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 14:00 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 유황계곡 설경", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 도착", "sub": "평면 주차 3박 무료", "type": "spot", "dist": "관내 이동"}, {"name": "그랜드 뉴오지 (1박)", "sub": "15.1만/박 · 트윈 2실", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 삿포로 눈축제)", "spend": "고정비 12,000원 (도심 주차)", "stops": [{"name": "뉴 오지 4인 조식", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "55분 (톨비 0원)"}, {"name": "삿포로역 주차 · 치카호", "sub": "난방 지하보도 연결", "type": "spot", "dist": "도보 8분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 & 맥주박물관", "type": "spot", "dist": "도보 7분"}, {"name": "스스키노 얼음축제", "sub": "야간 라이트업 관람", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 뉴오지 (2박)", "sub": "무료주차 복귀", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 오타루·요이치)", "spend": "고정비 6,000원 (오타루 주차)", "stops": [{"name": "뉴 오지 4인 조식", "sub": "08:30 서부 고속도로", "type": "spot", "dist": "85분 (톨비 0원)"}, {"name": "오타루 운하 · 오르골당", "sub": "운하 설경 산책", "type": "spot", "dist": "고속도로 30분"}, {"name": "요이치 위스키 증류소", "sub": "석조 증류소 설경", "type": "spot", "dist": "고속도로 90분"}, {"name": "그랜드 뉴오지 (3박)", "sub": "짐 정리 · 무료주차", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "고정비 14,000원 (주유 정산)", "stops": [{"name": "뉴 오지 조식 · 이온몰", "sub": "공항 25분 최단거리", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:40 여유 반납", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 국제선 출국", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3h15m"}, {"name": "인천공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (10만원대 정통 시티호텔 3박 연박 · 트윈 2실 · 4인 조식)", "items": [{"time": "항공 확정", "title": "[기결제 완료] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "숙소 예약", "title": "그랜드 호텔 뉴 오지 도마코마이 3박 연박 (TWIN GRAND WITH VIEWS × 2실)", "detail": "트윈 2베드 · 성인 4인 조식 포함 · 3박 평면 무료주차 (1실 1박 150,919원)", "cost": 905516}]}, {"group": "1일차 ~ 4일차 렌터카 · HEP 무제한 톨비 · 기름값 · 주차비 전액 (식비 제외)", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC 완전자차 (27,133엔)", "detail": "70시간(3일 요금) · *6인승 시엔타 하이브리드 4WD 선택 시 +78,572원(총액 130.7만 원)", "cost": 221498}, {"time": "1일차 14:10", "title": "HEP 홋카이도 고속도로 4일 무제한 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "노보리베츠·삿포로·오타루·요이치 왕복 통행료 무제한 포함", "cost": 67348}, {"time": "2~3일차", "title": "삿포로 일일 주차(1.2만) + 오타루 주차(0.6만)", "detail": "호텔 3박 주차비는 0원 · 소형 차체라 도심 주차장 선택 폭 넓음", "cost": 18000}, {"time": "4일차 11:30", "title": "반납 직전 하이브리드 풀주유 정산 (약 380km 주행 · 전체 유류비 3.4만 중 잔여분)", "detail": "참고: 주유비 총 3.2~3.4만 원 기준 합산", "cost": 14000}]}]}, {"id": "V-3", "badge": "대욕장+6인승밴 181만", "badge_cls": "tag-blue", "title": "Case V-3 · [181.5만 · 온천대욕장+캐리어4개] 프린스 호텔 나고미(대욕장) 3박 + 6인승 시엔타 하이브리드 4WD", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 식비 제외 고정경비(숙소2실+6인승렌트+기름값+톨비+주차 포함)", "total": 1815198, "per_person": 453800, "alt_note": "소형 하이브리드 4WD(22.15만) 선택 시 1,734,626원(1인 43.4만 원)!", "summary": "매일 밤 여행 피로를 풀 수 있는 인공온천 대욕장 보유 '뉴 도마코마이 프린스 호텔 나고미(Deluxe Twin 2실 · 4인 조식 뷔페 · ~1/27 무료취소, 141.4만)'에 묵으면서, 차량도 24~26인치 캐리어 4개가 넉넉히 실리는 '오릭스 Sienta Hybrid 6인승 콤팩트 미니밴(4WD+NOC 완전자차 30.0만)'까지 넣고 기름값·무제한 톨비 모두 포함해 181.5만 원(200만 원 이내!)으로 맞춘 가족 힐링 플랜입니다.", "bookings": [{"step": "예약 1 · 캐리어 4개 수납 + 연비 17km/L 6인승 하이브리드 4WD", "item": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 + NOC 완전자차)", "spec": "36,758엔(300,070원) · 3열 시트 바닥 폴딩 시 24~26인치 캐리어 4개 여유 적재! (*짐이 적으면 소형 4WD 22.15만 선택해 -7.9만 추가 절감)", "cost": "300,070원 (70시간 3일 요금)", "links": [{"label": "타비라이 시엔타 6인승 4WD ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "소형 4WD(22.1만) 비교 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "예약 2 · 온천 대욕장 보유 시티호텔 3박 연박 (~1/27 무료취소)", "item": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실 · 4인 조식)", "spec": "1실 1박 235,630원 · 인공온천 대욕장 무료 이용 · 홋카이도 향토 조식 뷔페 인기 · 평면 주차 지원", "cost": "1,413,780원 (2실 3박)", "links": [{"label": "하나투어 나고미 3박(141.4만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 치토세 34㎡금연(180.3만) ↗", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=K86111&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "현장 정산 · HEP 무제한 톨패스 + 하이브리드 주유 + 관광지 주차", "item": "HEP 4일권·ETC(8,250엔=6.73만) + 주유·관광주차(3.4만)", "spec": "시엔타 하이브리드는 미니밴임에도 소형차급 연비(겨울 약 16km/L)가 나와 360km 주행 시 기름값이 약 3.2~3.4만 원에 불과합니다.", "cost": "합계 101,348원", "links": [{"label": "HEP 고속도로 패스 ↗", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}, {"step": "선택 즐길거리 · 홋카이도 2대 설경 노천온천", "item": "노보리베츠 지옥계곡 + 조잔케이 온천 계곡 설경", "spec": "호텔 대욕장은 투숙객 무료이며, 낮 드라이브 중 노보리베츠·조잔케이 당일 노천탕(1인 1,000~2,250엔)을 취향껏 추가 가능", "cost": "당일 입욕은 현장 선택", "links": [{"label": "다키모토칸 당일온천 안내 ↗", "url": "https://takimotokan.co.jp/ko/day_trip/", "primary": true}, {"label": "호헤이쿄 노천탕 공식 ↗", "url": "https://hoheikyo.co.jp/"}]}], "day_cards": [{"day": "1일차 · 2/6(토)", "title": "6인승 시엔타 하이브리드 4WD 픽업 → 노보리베츠 지옥계곡 → 호텔 대욕장", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡 설경 산책 후 밤에는 프린스 나고미 대욕장 휴식", "route": "신치토세(13:10) → 14:00 시엔타 4WD 인수 → 노보리베츠 지옥계곡 → 프린스 호텔 나고미(1박·대욕장)", "fixed_spend": "렌트(30.0만) + HEP톨(6.73만) = 367,418원", "highlights": ["3열 폴딩 시엔타 하이브리드 4WD에 성인 4명 캐리어 4개를 여유 있게 싣고 출발", "노보리베츠 지옥계곡 유황 화산 설경 산책 후 도마코마이 프린스 호텔 나고미 체크인", "저녁 식사 후 호텔 내 인공온천 대욕장에서 첫날 비행·운전 피로 해소"]}, {"day": "2일차 · 2/7(일)", "title": "삿포로 오도리 공원 눈축제 & 스스키노 얼음조각 야경 나들이", "photo": "images/susukino.jpg", "caption": "스스키노 니카상 야경과 얼음축제 거리 · 오도리 눈축제장과 치카호 지하 연결", "route": "나고미 조식 뷔페 → 도오 고속도로 55분 → 삿포로 눈축제(오도리·스스키노) → 프린스 나고미(2박·대욕장)", "fixed_spend": "삿포로 평면 주차 약 12,000원 (왕복 톨비 0원)", "highlights": ["평이 뛰어난 프린스 나고미 향토 조식 뷔페(4인 포함) 식사 후 고속도로로 삿포로 진입", "오도리 공원 대설상과 스스키노 얼음축제 라이트업 관람 (전고 1.69m라 1.8m 주차장도 여유 입고)", "복귀 후 따뜻한 호텔 대욕장 온천욕으로 체온 회복"]}, {"day": "3일차 · 2/8(월)", "title": "오타루 운하 감성 산책 & 조잔케이 눈꽃 온천 계곡 드라이브", "photo": "images/jozankei.jpg", "caption": "하얀 눈과 온천 증기가 어우러진 조잔케이 온천 계곡 겨울 풍경", "route": "나고미 조식 → 오타루 운하·오르골당 → 조잔케이 온천 계곡 설경 → 프린스 나고미(3박·대욕장)", "fixed_spend": "오타루 주차 약 6,000원", "highlights": ["오전~점심 오타루 운하와 사카이마치 오르골당·유리공예 거리 투어", "오후에는 눈 덮인 협곡 설경이 절경인 조잔케이 온천 마을 드라이브 & 족욕/노천탕 체험", "도마코마이 복귀 후 마지막 밤 대욕장 마무리"]}, {"day": "4일차 · 2/9(화)", "title": "여유로운 조식 · 공항 25분 풀주유 반납(11:40) → 14:40 직항 귀국", "photo": "images/otaru_canal.jpg", "caption": "70시간 이내(딱 3일 요금) 반납 완료 후 신치토세 국제선 여유 탑승", "route": "나고미 조식 → 이온몰 도마코마이 → 풀주유(22L)·11:40 오릭스 반납 → 14:40 인천행 출발", "fixed_spend": "풀주유 정산 약 16,000원 (전체 유류+주차 3.4만)", "highlights": ["호텔 조식 후 인근 대형 쇼핑몰에서 기념품 정리, 국도 25분 주행으로 공항 반납점 도착", "시엔타 하이브리드 풀주유 후 11:40 반납 완료 → 무료 셔틀로 신치토세 국제선 이동", "14:40 트리니티(TW) 직항 탑승 → 18:00경 인천 도착"]}], "roadmap": [{"day": "1일차 · 2/6(토 · 노보리베츠)", "spend": "고정비 367,418원 (시엔타·HEP)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 시엔타 4WD", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 설경 산책", "type": "spot", "dist": "고속도로 40분"}, {"name": "프린스 나고미 체크인", "sub": "Deluxe Twin × 2실", "type": "spot", "dist": "관내 이동"}, {"name": "프린스 나고미 (1박)", "sub": "호텔 대욕장 온천", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 삿포로 눈축제)", "spend": "고정비 12,000원 (도심 주차)", "stops": [{"name": "나고미 4인 조식", "sub": "08:30 도오 고속도로", "type": "spot", "dist": "55분 (톨비 0원)"}, {"name": "오도리 공원 눈축제", "sub": "치카호 이동 · 대설상", "type": "spot", "dist": "도보 10분"}, {"name": "스스키노 얼음축제", "sub": "야간 라이트업 산책", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 나고미 (2박)", "sub": "대욕장 휴식", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 오타루·조잔케이)", "spend": "고정비 6,000원 (오타루 주차)", "stops": [{"name": "오타루 운하 · 오르골당", "sub": "운하 설경 산책", "type": "spot", "dist": "70분 이동"}, {"name": "조잔케이 온천 계곡", "sub": "설경 협곡 드라이브", "type": "spot", "dist": "국도 75분"}, {"name": "도마코마이 복귀", "sub": "짐 정리", "type": "spot", "dist": "관내 이동"}, {"name": "프린스 나고미 (3박)", "sub": "대욕장 마무리", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "고정비 16,000원 (주유 정산)", "stops": [{"name": "나고미 조식 · 이온몰", "sub": "공항 25분 거리", "type": "spot", "dist": "25분 이동"}, {"name": "풀주유 · 시엔타 반납", "sub": "11:40 반납 완료", "type": "spot", "dist": "14:40 출발"}, {"name": "인천공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (대욕장 시티호텔 3박 · ~1/27 무료취소 · 트윈 2실 · 4인 조식)", "items": [{"time": "항공 확정", "title": "[기결제 완료] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "숙소 예약", "title": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실 · 3박 · 4인 조식 뷔페)", "detail": "인공온천 대욕장 보유 · ~2027.01.27 16:00 무료취소", "cost": 1413780}]}, {"group": "1일차 ~ 4일차 6인승 하이브리드 4WD · HEP 톨비 · 기름값 · 주차비 전액 (식비 제외)", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 + 스노우타이어 + NOC 완전자차)", "detail": "36,758엔 · 캐리어 4개 적재 가능 (*소형 4WD 221,498원 선택 시 총액 173.5만 원으로 인하)", "cost": 300070}, {"time": "1일차 14:10", "title": "HEP 4일 무제한 고속도로 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "전 일정 고속도로 통행료 무제한", "cost": 67348}, {"time": "2~3일차", "title": "삿포로·오타루 주간 관광지 주차비", "detail": "호텔 숙박 주차 무료", "cost": 18000}, {"time": "4일차 11:30", "title": "반납 직전 시엔타 하이브리드 풀주유 정산 (전체 유류+주차 3.4만 기준 잔액)", "detail": "하이브리드 실연비 ~16km/L 적용", "cost": 16000}]}]}, {"id": "V-4", "badge": "노천온천 리조트 218.9만", "badge_cls": "", "title": "Case V-4 · [218.9만 · 마이리얼트립 발굴] 오타루 아사리 클라스 노천온천 리조트 3박 + 소형 하이브리드 4WD", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 식비 제외 고정경비(삿포로 30분·오타루 15분 숲속 온천리조트)", "total": 2189118, "per_person": 547280, "alt_note": "삿포로 북부 4성 대형 스파리조트 '샤터라즈 가토 킹덤 삿포로(금연트윈 2실 219.7만)' 선택 시 2,496,072원!", "summary": "200만 원에서 딱 18.9만 원만 더하면 도심 비즈니스호텔 대신 숲속 천연 노천온천·실내수영장을 갖춘 정통 리조트 '아사리 클라스 호텔 오타루(27㎡ 금연 스탠다드 트윈 × 2실 · 4인 조식 · ~2/03 무료취소 · 무료주차, 189.0만)'에서 3박 연박할 수 있습니다. 삿포로 도심까지 고속도로 30분, 오타루 운하까지 15분 거리라 동선이 짧고 실비 ETC 톨비(약 4.55만 원)만 내면 되어 주행 피로도 가장 적습니다.", "bookings": [{"step": "예약 1 · 마이리얼트립 숲속 천연 노천온천 리조트 3박 (무료취소)", "item": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실 · 조식)", "spec": "마이리얼트립 1실 945,075원 × 2실 = 1,890,150원 (~2/03 무료취소 · 야외 무료주차) *가토 킹덤 삿포로 4성 스파리조트(1실 109.9만 × 2 = 219.7만)도 가능", "cost": "1,890,150원 (2실 3박)", "links": [{"label": "마리트 아사리클라스(94.5만/실) ↗", "url": "https://accommodation.myrealtrip.com/union/products/1742813?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false", "primary": true}, {"label": "가토킹덤 4성(109.9만/실) ↗", "url": "https://accommodation.myrealtrip.com/union/products/1714284?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}]}, {"step": "예약 2 · 소형 하이브리드/왜건 4WD+NOC (70시간 = 3일 요금)", "item": "오릭스 Fit Hybrid / Rocky 4WD (22.15만) 또는 코롤라 왜건 (25.4만)", "spec": "아사리 온천 언덕길 주행을 위해 반드시 4WD 지정 + 스노우타이어 + NOC 완전자차 포함 플랜 선택", "cost": "221,498원 (27,133엔)", "links": [{"label": "타비라이 4WD 소형·왜건 ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "시엔타 6인승(30.0만) ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "현장 정산 · 구간 실비 ETC 통행료 (HEP보다 저렴!) + 주유비", "item": "ETC 카드만 대여(550엔) + 실비 통행료(약 5,020엔) + 주유·주차", "spec": "아사리↔삿포로·오타루는 단거리 구간이라 7,700엔짜리 HEP 정액권 대신 ETC 실비 정산(합계 약 5,570엔 = 4.55만 원)이 2.2만 원 더 저렴합니다!", "cost": "톨비 4.55만 + 기름·주차 3.2만", "links": [{"label": "홋카이도 도로교통 정보 ↗", "url": "https://info-road.hdb.hkd.mlit.go.jp/RoadInfo/index.htm", "primary": true}]}], "day_cards": [{"day": "1일차 · 2/6(토)", "title": "신치토세 13:10 도착 → 삿포로 맥주박물관 경유 → 아사리 숲속 노천온천", "photo": "images/beer_museum.jpg", "caption": "삿포로 맥주박물관 붉은 벽돌 양조장 경유 후 오타루 아사리 온천 리조트 체크인", "route": "신치토세(13:10) → 14:00 4WD 픽업(ETC카드만 대여) → 삿포로 맥주박물관 → 아사리 클라스 리조트(1박)", "fixed_spend": "렌트 221,498원 + ETC·첫날톨비 22,470원", "highlights": ["신치토세 공항에서 아사리 온천 리조트까지 고속도로 직통 약 65분 거리", "넓은 27㎡ 금연 트윈룸 2실 체크인(무료 평면주차) 후 눈 내리는 숲속 천연 노천온천 입욕"]}, {"day": "2일차 · 2/7(일)", "title": "리조트에서 15분! 오타루 운하 · 오르골당 · 요이치 해안 여유 일주", "photo": "images/otaru_canal.jpg", "caption": "리조트에서 차로 단 15분 거리인 오타루 운하와 사카이마치 거리", "route": "리조트 조식 → 오타루 운하·오르골당(15분) → 요이치 증류소(30분) → 아사리 노천온천(2박)", "fixed_spend": "오타루 주차 및 구간 톨비 약 11,000원", "highlights": ["장거리 운전 없이 15분 만에 오타루 운하 도착, 낮과 저녁 가스등 야경까지 여유롭게 감상", "요이치 위스키 증류소 설경 산책 후 리조트 복귀해 노천온천 힐링"]}, {"day": "3일차 · 2/8(월)", "title": "고속도로 30분 삿포로 도심 진입 → 오도리 눈축제 & 스스키노 얼음축제", "photo": "images/snow_festival.jpg", "caption": "아사리IC에서 삿포로 북IC까지 고속도로 30분 · 눈축제 전 구간 관람", "route": "리조트 조식 → 고속도로 30분 → 삿포로역 주차·치카호 → 오도리 눈축제·스스키노 → 아사리 리조트(3박)", "fixed_spend": "삿포로 주차 및 왕복 톨비 약 24,000원", "highlights": ["아사리IC에서 삿포로 시내까지 고속도로 30분이면 진입 가능해 도심 숙소 못지않게 편리한 동선", "오도리 대설상과 스스키노 얼음축제를 충분히 즐긴 뒤 리조트 노천온천에서 마지막 밤 휴식"]}, {"day": "4일차 · 2/9(화)", "title": "리조트 조식 → 공항 직통 65분 주행 · 풀주유 반납(11:30) → 14:40 귀국", "photo": "images/clock_tower.jpg", "caption": "총 주행거리 약 260km 단거리 알짜 동선 · 기름값 약 2.4만 원으로 최소!", "route": "리조트 조식(08:00) → 09:40 공항행 고속도로 출발 → 11:15 풀주유·반납 → 14:40 직항 귀국", "fixed_spend": "귀국 톨비·풀주유 약 20,000원", "highlights": ["3박 4일 총 주행거리가 약 260km로 짧아 하이브리드 주유비가 약 17L(2.4만 원)밖에 들지 않음", "11:30 반납 후 14:40 트리니티(TW) 직항으로 18:00경 인천 도착"]}], "roadmap": [{"day": "1일차 · 2/6(토 · 리조트 입성)", "spend": "고정비 243,968원 (렌트·톨)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 4WD 인수", "type": "start", "dist": "고속도로 45분"}, {"name": "삿포로 맥주박물관", "sub": "붉은벽돌 양조장", "type": "spot", "dist": "고속도로 30분"}, {"name": "아사리 온천 도착", "sub": "27㎡ 금연트윈 2실", "type": "spot", "dist": "관내 이동"}, {"name": "아사리 클라스 (1박)", "sub": "숲속 천연 노천온천", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 오타루 15분)", "spend": "고정비 11,000원 (주차·톨)", "stops": [{"name": "리조트 4인 조식", "sub": "여유로운 출발", "type": "spot", "dist": "차량 15분"}, {"name": "오타루 운하 · 오르골당", "sub": "석조창고 & 유리공방", "type": "spot", "dist": "고속도로 30분"}, {"name": "요이치 증류소", "sub": "설경 산책", "type": "spot", "dist": "35분 복귀"}, {"name": "아사리 클라스 (2박)", "sub": "노천온천 · 무료주차", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 눈축제 30분)", "spend": "고정비 24,000원 (도심주차·톨)", "stops": [{"name": "리조트 4인 조식", "sub": "아사리IC 출발", "type": "spot", "dist": "고속도로 30분"}, {"name": "오도리 공원 눈축제", "sub": "치카호 · 대설상 관람", "type": "spot", "dist": "도보 8분"}, {"name": "스스키노 얼음축제", "sub": "야간 라이트업", "type": "spot", "dist": "고속도로 30분"}, {"name": "아사리 클라스 (3박)", "sub": "노천온천 마무리", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "고정비 20,000원 (톨·풀주유)", "stops": [{"name": "리조트 조식·퇴실", "sub": "09:40 공항행 출발", "type": "spot", "dist": "고속도로 65분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "14:40 출발"}, {"name": "인천공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (마이리얼트립 숲속 천연온천 리조트 3박 · ~2/03 무료취소)", "items": [{"time": "항공 확정", "title": "[기결제 완료] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "숙소 예약", "title": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실 · 3박 · 4인 조식)", "detail": "마이리얼트립 1실 945,075원 × 2실 · 천연 노천온천 · 무료주차 · ~2/03 무료취소", "cost": 1890150}]}, {"group": "1일차 ~ 4일차 4WD 렌터카 · 실비 ETC 톨비 · 기름값 · 주차비 전액 (식비 제외)", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC 완전자차 (27,133엔)", "detail": "70시간(3일 요금)", "cost": 221498}, {"time": "전 일정 톨비", "title": "ETC 카드 대여(550엔) + 공항↔아사리·삿포로·오타루 구간 실비 통행료(약 5,020엔)", "detail": "단거리 위주라 HEP(8,250엔) 대신 ETC 실비 정산으로 2.2만 원 절약", "cost": 45470}, {"time": "2~4일차", "title": "오타루·삿포로 주간 주차비(1.4만) + 반납 풀주유(약 260km 주행 · 1.8만)", "detail": "리조트 3박 숙박 주차 무료", "cost": 32000}]}]}, {"id": "V-5", "badge": "비교기준 · 도심 3박 연박", "badge_cls": "", "title": "Case V-5 · [331.8만 ~ 348.4만] 삿포로 도심 4성급(홀리데이인 오도리 IHG / 엑셀 도큐) 3박 연박 + 4WD 렌터카", "dates": "2027.02.06(토) 10:20 출국 ~ 02.09(화) 14:40 귀국 · 식비 제외 고정경비(도심 한복판 3박 연박 비교 기준선)", "total": 3318198, "per_person": 829550, "alt_note": "엑셀 호텔 도큐 금연트윈 2실(311.4만) 선택 시 3,484,084원 · 도심 연박 시 렌터카 생략(JR 공항쾌속 이용)하면 약 309만 원", "summary": "삿포로 눈축제 주말(2/6~7)이 포함된 도심 중심가 4성급 3박 연박 시의 식비 제외 최저 기준선입니다. 마이리얼트립 홀리데이 인 & 스위트 오도리 IHG(65㎡ 독립 2침실 싱글베드 4개 복층스위트 294.8만 / 트윈 2실 327.2만, ~2/4 무료취소) 또는 트립닷컴 엑셀 호텔 도큐 금연트윈 2실(311.4만)이 도심 최저가이며, 왜 V-1(2+1 거점분리, 195.6만)이 136만 원 이상 아껴주는지 비교할 수 있습니다.", "bookings": [{"step": "예약 1 · 삿포로 도심 4성급 3박 연박 (무료취소)", "item": "홀리데이 인 오도리 IHG (294.8~327.2만) / 엑셀 도큐 (311.4만)", "spec": "오도리 공원 도보 3분 전관 금연 IHG 4성(대욕장 보유) · 4인 조식 포함 · ~2/04 무료취소", "cost": "2,948,452원~ (3박 세금포함)", "links": [{"label": "마리트 홀리데이인(4싱글 스위트) ↗", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=4&childCount=0&isDomestic=false", "primary": true}, {"label": "마리트 홀리데이인(트윈 2실) ↗", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}, {"label": "트립닷컴 엑셀도큐(311.4만) ↗", "url": "https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR"}]}, {"step": "예약 2 · 소형 하이브리드 4WD + 도심 3박 유료주차 (또는 JR 전철 대체)", "item": "오릭스 Fit Hybrid 4WD+NOC (22.15만) + HEP·주유·도심주차 3박", "spec": "도심 호텔 3박 주차비(약 4.9만) 포함 총 교통비 36.97만 원 (*운전 대신 JR 쾌속 에어포트 왕복+1일 버스투어로 대체 가능)", "cost": "교통 총합 369,746원", "links": [{"label": "타비라이 소형 4WD ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "7인승 미니밴(40.1만) ↗", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}], "day_cards": [{"day": "1일차 · 2/6(토)", "title": "신치토세 도착 → 삿포로 도심 4성 체크인 → 스스키노 얼음축제 도보", "photo": "images/susukino.jpg", "caption": "호텔에서 도보 5분 거리 스스키노 니카상 야경과 얼음조각 거리", "route": "신치토세(13:10) → 14:00 픽업 → 홀리데이 인 오도리 IHG 체크인 → 스스키노 얼음축제 도보", "fixed_spend": "렌트·HEP(28.88만) + 도심주차 1박(1.63만)", "highlights": ["첫날부터 오도리 공원 바로 옆 도심 4성 체크인 후 걸어서 스스키노 야경 관람"]}, {"day": "2일차 · 2/7(일)", "title": "오타루 운하 · 오르골당 반일 드라이브 & 오도리 공원 눈축제 야간 관람", "photo": "images/otaru_canal.jpg", "caption": "삿포로 도심에서 고속도로 편도 45분 거리인 오타루 운하", "route": "호텔 조식 → 오타루 운하·사카이마치(왕복 90분) → 도심 복귀 → 오도리 눈축제 야간 관람", "fixed_spend": "오타루 주차 + 도심주차 2박(2.23만)", "highlights": ["오전~오후 오타루 운하 산책 후 저녁에는 호텔 앞 오도리 눈축제 도보 관람"]}, {"day": "3일차 · 2/8(월)", "title": "노보리베츠 지옥계곡 남부 설경 당일 왕복 & 도심 마지막 밤", "photo": "images/noboribetsu.jpg", "caption": "도오 고속도로(HEP 무제한)로 다녀오는 노보리베츠 지옥계곡", "route": "호텔 조식 → 노보리베츠 지옥계곡 왕복 → 도심 복귀 및 호텔 대욕장 휴식", "fixed_spend": "도심주차 3박(1.63만 · 왕복 톨비 0원)", "highlights": ["HEP 패스로 통행료 부담 없이 남부 화산 온천지 당일 왕복"]}, {"day": "4일차 · 2/9(화)", "title": "오도리·시계탑 아침 산책 → 공항 풀주유 반납(11:30) → 14:40 귀국", "photo": "images/snow_festival.jpg", "caption": "아침 산책으로 한산한 오도리 대설상을 감상한 뒤 공항 이동", "route": "호텔 조식·산책 → 10:10 출발 → 11:30 풀주유·반납 → 14:40 직항 귀국", "fixed_spend": "반납 풀주유 약 26,000원", "highlights": ["11:30 오릭스 반납(70시간 이내 3일 요금) 후 14:40 귀국"]}], "roadmap": [{"day": "1일차 · 2/6(토 · 도심 입성)", "spend": "고정비 305,146원 (렌트·HEP·주차1박)", "stops": [{"name": "인천 10:20 → 신치토세", "sub": "13:10 도착 · 4WD 인수", "type": "start", "dist": "고속도로 50분"}, {"name": "홀리데이인 오도리 IHG", "sub": "도심 4성 체크인·주차", "type": "spot", "dist": "도보 5분"}, {"name": "스스키노 얼음축제", "sub": "야간 도보 관람", "type": "spot", "dist": "도보 5분"}, {"name": "홀리데이인 IHG (1박)", "sub": "대욕장 · 오도리 3분", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일 · 오타루·눈축제)", "spend": "고정비 22,300원 (오타루·호텔주차)", "stops": [{"name": "호텔 4인 조식", "sub": "08:30 삿포로북IC", "type": "spot", "dist": "고속도로 45분"}, {"name": "오타루 운하 · 오르골당", "sub": "운하 설경 산책", "type": "spot", "dist": "고속도로 45분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 도보 관람", "type": "spot", "dist": "도보 3분"}, {"name": "홀리데이인 IHG (2박)", "sub": "도심 연박", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월 · 노보리베츠)", "spend": "고정비 16,300원 (호텔주차 3박)", "stops": [{"name": "호텔 4인 조식", "sub": "08:30 남부 출발", "type": "spot", "dist": "고속도로 75분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 설경", "type": "spot", "dist": "고속도로 75분"}, {"name": "삿포로 도심 복귀", "sub": "치카호 저녁 산책", "type": "spot", "dist": "도보 복귀"}, {"name": "홀리데이인 IHG (3박)", "sub": "도심 연박", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화 · 14:40 귀국)", "spend": "고정비 26,000원 (풀주유)", "stops": [{"name": "조식 · 오도리 산책", "sub": "10:10 공항행 출발", "type": "spot", "dist": "고속도로 45분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "14:40 출발"}, {"name": "인천공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "출발 전 사전 예약 (삿포로 도심 4성급 3박 연박 · ~2/04 무료취소)", "items": [{"time": "항공 확정", "title": "[기결제 완료] 트리니티(티웨이) 인천↔삿포로 직항 4인 (HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국", "cost": 0}, {"time": "숙소 예약", "title": "홀리데이 인 & 스위트 삿포로 오도리 공원 IHG (65㎡ 2베드룸 4싱글 복층스위트 · 4인 조식)", "detail": "마이리얼트립 무료취소(~2/04) · *독립 트윈 2실 선택 시 3,272,242원 / 엑셀 도큐 금연트윈 2실 3,114,338원", "cost": 2948452}]}, {"group": "1일차 ~ 4일차 4WD 렌터카 · HEP 톨비 · 기름값 · 도심 3박 주차비 (식비 제외)", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC 완전자차 + HEP 4일권·ETC", "detail": "27,133엔(221,498원) + 8,250엔(67,348원)", "cost": 288846}, {"time": "1~3일차", "title": "삿포로 도심 호텔 주차 3박(48,900원) + 오타루 주차(6,000원)", "detail": "1박 약 2,000엔 기준", "cost": 54900}, {"time": "4일차 11:15", "title": "반납 직전 풀주유 정산 (약 350km 주행)", "detail": "하이브리드 주유 실비", "cost": 26000}]}]}];
+let activeCaseId = 'V-1';
 
 function escSvg(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -1632,7 +1627,7 @@ function buildSerpentineSvg(days) {
     const dirArrow = isEven ? '진행 방향 →' : '← 진행 방향';
     nodesSvg += `
       <text x="${hdrX}" y="${y - 46}" text-anchor="${hdrAnchor}" font-size="12.5" font-weight="800" fill="#111827">
-        [${escSvg(dayObj.day)}] ${(isEven ? dirArrow + ' · 현지 지출 ' + escSvg(dayObj.spend) : '현지 지출 ' + escSvg(dayObj.spend) + ' · ' + dirArrow)}
+        [${escSvg(dayObj.day)}] ${(isEven ? dirArrow + ' · ' + escSvg(dayObj.spend) : escSvg(dayObj.spend) + ' · ' + dirArrow)}
       </text>
     `;
 
@@ -1682,17 +1677,20 @@ function buildSerpentineSvg(days) {
 
 function renderPlanner() {
   const selected = CASES_DATA.find(c => c.id === activeCaseId) || CASES_DATA[0];
-  document.getElementById('spk-case-nav').innerHTML = CASES_DATA.map(c => `
-    <button class="case-btn ${c.id === selected.id ? 'active' : ''}" onclick="selectCase('${c.id}', false)">
-      <div class="cb-top">
-        <span class="cb-id">${c.id}</span>
-        <span class="tag ${c.badge_cls}">${c.badge}</span>
-      </div>
-      <div class="cb-title">${c.title.replace(/^Case\s+\S+\s*·\s*/, '')}</div>
-      <div class="cb-price">항공 외 ${c.total.toLocaleString()}원 <span style="font-size:12px;font-weight:600;color:#6b7280;">(1인 ${c.per_person.toLocaleString()}원)</span></div>
-      <div class="cb-dates">2027.02.06(토) ~ 02.09(화) · 3박 4일</div>
-    </button>
-  `).join('');
+  document.getElementById('spk-case-nav').innerHTML = CASES_DATA.map(c => {
+    const under2m = c.total <= 2000000;
+    return `
+      <button class="case-btn ${c.id === selected.id ? 'active' : ''}" onclick="selectCase('${c.id}', false)">
+        <div class="cb-top">
+          <span class="cb-id">${c.id}</span>
+          <span class="tag ${c.badge_cls}">${c.badge}</span>
+        </div>
+        <div class="cb-title">${c.title.replace(/^Case\s+\S+\s*·\s*/, '')}</div>
+        <div class="cb-price" style="color:${under2m ? '#15803d' : '#1d4ed8'};">식비 제외 ${c.total.toLocaleString()}원</div>
+        <div class="cb-dates">1인 ${c.per_person.toLocaleString()}원 · 숙소2실+렌트+기름+톨+주차</div>
+      </button>
+    `;
+  }).join('');
 
   const bookingsHtml = selected.bookings.map(b => `
     <div class="bk-card">
@@ -1708,6 +1706,24 @@ function renderPlanner() {
     </div>
   `).join('');
 
+  const dayPhotosHtml = (selected.day_cards || []).map(dc => `
+    <article class="day-card">
+      <div class="day-thumb-wrap">
+        <img src="${dc.photo}" alt="${dc.title}" />
+        <span class="day-chip">${dc.day}</span>
+        <span class="day-spend-chip num">${dc.fixed_spend}</span>
+        <div class="day-photo-cap">${dc.caption}</div>
+      </div>
+      <div class="day-body">
+        <h4 class="day-title">${dc.title}</h4>
+        <div class="day-route">${dc.route}</div>
+        <ul class="day-ul">
+          ${(dc.highlights || []).map(h => `<li>${h}</li>`).join('')}
+        </ul>
+      </div>
+    </article>
+  `).join('');
+
   let running = 0;
   const timelineRows = selected.timeline.map(blk => {
     const grpTotal = blk.items.reduce((acc, it) => acc + it.cost, 0);
@@ -1717,7 +1733,7 @@ function renderPlanner() {
         <tr>
           <td class="num" style="white-space:nowrap;font-weight:600;color:#374151;">${it.time}</td>
           <td><strong>${it.title}</strong><span class="subtext">${it.detail}</span></td>
-          <td class="r num">${it.cost === 0 ? '<span style="color:#15803d;font-weight:600;">기결제/포함</span>' : it.cost.toLocaleString() + '원'}</td>
+          <td class="r num">${it.cost === 0 ? '<span style="color:#15803d;font-weight:600;">기결제 완료</span>' : it.cost.toLocaleString() + '원'}</td>
           <td class="r num" style="font-weight:700;color:#111827;">${running.toLocaleString()}원</td>
         </tr>
       `;
@@ -1732,53 +1748,61 @@ function renderPlanner() {
     `;
   }).join('');
 
+  const priceColor = selected.total <= 2000000 ? '#15803d' : '#111827';
   document.getElementById('spk-case-detail').innerHTML = `
     <div class="cd-head">
       <div>
         <span class="tag ${selected.badge_cls}">${selected.badge}</span>
-        <span class="tag" style="margin-left:4px;">트윈 2베드 2실 · 4인 조식 · 금연 · 70시간 4WD 미니밴</span>
+        <span class="tag" style="margin-left:4px;">트윈 2베드 2실 · 4인 조식 · 금연 · 기름값+톨비 포함</span>
         <h3>${selected.title}</h3>
         <div class="cd-dates">${selected.dates}</div>
       </div>
       <div class="cd-price-box">
-        <div class="big">항공 외 ${selected.total.toLocaleString()}원</div>
-        <div class="small">1인당 추가 ${selected.per_person.toLocaleString()}원</div>
+        <div class="big" style="color:${priceColor};">식비 제외 ${selected.total.toLocaleString()}원</div>
+        <div class="small">1인당 ${selected.per_person.toLocaleString()}원 (숙소+렌트+기름+톨+주차)</div>
       </div>
     </div>
     <p class="cd-summary">${selected.summary}</p>
+    <div class="cd-alt-strip">💡 가성비 조정 옵션: ${selected.alt_note}</div>
 
     <div class="cd-block-title">
-      <span>1. 이 코스에서 실제 예약해야 하는 링크 &amp; 준비 순서</span>
-      <span class="sec-caption">확정 일정(2/6 14:00 ~ 2/9 12:00 · 객실 2개 · 성인 4명) 조건이 자동 입력된 바로가기입니다</span>
+      <span>1. 이 코스에서 실제 예약해야 하는 링크 &amp; 기름값·톨비 구성</span>
+      <span class="sec-caption">확정 일정(2/6 14:00 ~ 2/9 12:00 · 객실 2개 · 성인 4명) 조건이 입력된 바로가기입니다</span>
     </div>
     <div class="booking-grid">${bookingsHtml}</div>
 
     <div class="cd-block-title">
-      <span>2. 일자별 S자 코스 로드맵 (13:10 도착 → 숙박 → 14:40 귀국 동선)</span>
+      <span>2. 일차별 현장 포토 하이라이트 &amp; 세부 일정 (1~4일차 대표 사진)</span>
+      <span class="sec-caption">확정 항공 스케줄(13:10 도착 / 14:40 귀국)에 맞춘 일차별 핵심 스폿과 당일 교통·주차 고정비입니다</span>
+    </div>
+    <div class="day-photo-grid">${dayPhotosHtml}</div>
+
+    <div class="cd-block-title">
+      <span>3. 일자별 S자 코스 로드맵 (주행 소요시간 &amp; 연속 동선도)</span>
       <span class="sec-caption">홀수 일차는 좌→우(→), 짝수 일차는 우→좌(←)로 이어지는 연속 여정입니다</span>
     </div>
     <div class="sroad-box">${buildSerpentineSvg(selected.roadmap)}</div>
 
     <div class="cd-block-title">
-      <span>3. 시간 순서별 예상 지출 및 누적 비용 타임라인 (성인 4인 합계 · 항공 기결제 제외)</span>
-      <span class="sec-caption">사전 숙소 결제부터 귀국 공항 반납까지 시간 흐름에 따른 누적 금액입니다</span>
+      <span>4. 식비 제외 고정경비 시간순 누적 타임라인 (숙소 2실 + 4WD 렌터카 + 톨비 + 기름값 + 주차비 전액)</span>
+      <span class="sec-caption">현지 식비·쇼핑만 제외한 모든 필수 여행 경비 합계입니다</span>
     </div>
     <div class="tbl-scroll">
       <table>
         <thead>
           <tr>
             <th>시각 / 단계</th>
-            <th>시간순 이동 · 예약 · 지출 내역</th>
+            <th>시간순 예약 · 렌트 · 톨비 · 주유 · 주차 내역</th>
             <th class="r">해당 지출 (4인)</th>
-            <th class="r">누적 추가비용</th>
+            <th class="r">누적 고정경비</th>
           </tr>
         </thead>
         <tbody>
           ${timelineRows}
           <tr class="tl-total-row">
-            <td colspan="2">4인 가족 항공 외 최종 추가 총액 (${selected.id} 기준)</td>
+            <td colspan="2">4인 가족 식비 제외 최종 총액 (${selected.id} · 숙소2실+렌트+기름값+톨비+주차 모두 포함)</td>
             <td class="r num">1인 ${selected.per_person.toLocaleString()}원</td>
-            <td class="r num" style="color:var(--accent);">${selected.total.toLocaleString()}원</td>
+            <td class="r num" style="color:${priceColor};">${selected.total.toLocaleString()}원</td>
           </tr>
         </tbody>
       </table>
