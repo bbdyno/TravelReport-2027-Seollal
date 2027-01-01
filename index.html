@@ -18,12 +18,13 @@
       --line: #e4e4e7;
       --line-strong: #27272a;
       --navy: #1e3a5f;
-      /* Stacked Bar Colors (Blue / Orange / Gray / Gold) */
+      /* 5-Segment Stacked Bar Colors */
       --seg-htl: #3665c5;
       --seg-car: #df7527;
+      --seg-tour: #2b7a78;
       --seg-drv: #8e96a3;
       --seg-buf: #eab308;
-      --seg-meal: #3d8b6e;
+      --seg-meal: #52796f;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -39,7 +40,6 @@
     }
     .num { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
 
-    /* Clean Editorial Header & Underline Navigation */
     .topbar {
       position: sticky;
       top: 0;
@@ -67,7 +67,8 @@
     }
     .nav-tabs {
       display: flex;
-      gap: 24px;
+      gap: 22px;
+      flex-wrap: wrap;
     }
     .nav-tab {
       border: none;
@@ -108,12 +109,12 @@
       margin: 0;
       font-size: 14.8px;
       color: var(--body);
-      max-width: 920px;
+      max-width: 940px;
     }
     .info-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px 28px;
+      gap: 10px 26px;
       margin-top: 16px;
       padding-top: 14px;
       border-top: 1px solid var(--line);
@@ -171,8 +172,8 @@
     .hbar-legend {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-      font-size: 12.8px;
+      gap: 15px;
+      font-size: 12.6px;
       font-weight: 500;
       color: var(--body);
     }
@@ -182,7 +183,7 @@
 
     .hbar-axis-head {
       display: grid;
-      grid-template-columns: 225px 1fr 150px;
+      grid-template-columns: 230px 1fr 150px;
       gap: 16px;
       align-items: end;
       margin-bottom: 6px;
@@ -207,7 +208,7 @@
     .hbar-rows { display: flex; flex-direction: column; gap: 11px; }
     .hbar-row {
       display: grid;
-      grid-template-columns: 225px 1fr 150px;
+      grid-template-columns: 230px 1fr 150px;
       gap: 16px;
       align-items: center;
       padding: 9px 10px;
@@ -219,7 +220,7 @@
     .hbar-row:hover { background: var(--paper); border-color: var(--line); }
     .hbar-row.active { background: #f4f6fa; border-color: #cbd5e1; }
     @media (max-width: 860px) { .hbar-row { grid-template-columns: 1fr; gap: 7px; } }
-    .hbar-label .hl-title { font-size: 13.6px; font-weight: 700; color: var(--ink); line-height: 1.3; }
+    .hbar-label .hl-title { font-size: 13.5px; font-weight: 700; color: var(--ink); line-height: 1.3; }
     .hbar-label .hl-sub { font-size: 11.8px; color: var(--muted); margin-top: 2px; }
     .hbar-track-wrap { position: relative; padding: 4px 0; }
     .hbar-gridlines { position: absolute; inset: 0; pointer-events: none; }
@@ -249,9 +250,9 @@
     .hbar-breakdown-line {
       display: flex;
       flex-wrap: wrap;
-      gap: 11px;
+      gap: 10px;
       margin-top: 5px;
-      font-size: 11.7px;
+      font-size: 11.6px;
       color: var(--muted);
       font-variant-numeric: tabular-nums;
     }
@@ -261,7 +262,6 @@
     .hbar-sum .hs-total { font-size: 15px; font-weight: 700; color: var(--ink); }
     .hbar-sum .hs-sub { font-size: 11.8px; color: var(--muted); margin-top: 2px; }
 
-    /* Selected Course Proportion Box */
     .case-prop-box {
       border: 1px solid var(--line);
       border-radius: 6px;
@@ -288,22 +288,21 @@
     }
     .case-prop-items {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 8px;
       margin-top: 10px;
-      font-size: 12.2px;
+      font-size: 12px;
     }
-    @media (max-width: 760px) { .case-prop-items { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 860px) { .case-prop-items { grid-template-columns: repeat(2, 1fr); } }
     .cpi {
       background: #ffffff;
       border: 1px solid var(--line);
       border-radius: 5px;
-      padding: 7px 10px;
+      padding: 7px 9px;
     }
-    .cpi .cpi-k { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 11.5px; margin-bottom: 2px; }
-    .cpi .cpi-v { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; font-size: 13.3px; }
+    .cpi .cpi-k { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 11.3px; margin-bottom: 2px; }
+    .cpi .cpi-v { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; font-size: 13px; }
 
-    /* Experience Matrix (Festivals / Gourmet / Shopping) */
     .exp-box {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -331,26 +330,25 @@
       line-height: 1.55;
     }
 
-    /* Tables */
     .tbl-scroll {
       width: 100%;
       overflow-x: auto;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
-    table { width: 100%; border-collapse: collapse; font-size: 13.7px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.6px; background: #fff; }
     thead th {
       background: var(--paper);
       color: var(--body);
       font-weight: 600;
-      font-size: 12.5px;
+      font-size: 12.4px;
       text-align: left;
-      padding: 11px 14px;
+      padding: 11px 13px;
       border-bottom: 1px solid var(--line);
       white-space: nowrap;
     }
     tbody td {
-      padding: 13px 14px;
+      padding: 13px 13px;
       border-bottom: 1px solid var(--line);
       vertical-align: top;
       color: var(--body);
@@ -358,8 +356,8 @@
     tbody tr:last-child td { border-bottom: none; }
     tbody tr:hover td { background: #fafafa; }
     th.r, td.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .price-main { font-size: 14.8px; font-weight: 700; color: var(--ink); }
-    .subtext { display: block; font-size: 12.2px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
+    .price-main { font-size: 14.6px; font-weight: 700; color: var(--ink); }
+    .subtext { display: block; font-size: 12.1px; color: var(--muted); margin-top: 3px; line-height: 1.45; }
 
     .ext-link {
       display: inline-block;
@@ -381,7 +379,6 @@
     .ext-link.primary { background: var(--ink); color: #ffffff; border-color: var(--ink); }
     .ext-link.primary:hover { background: var(--navy); border-color: var(--navy); }
 
-    /* Master-Detail Planner */
     .planner-wrap {
       display: grid;
       grid-template-columns: 270px 1fr;
@@ -440,10 +437,7 @@
     }
     .cd-head h3 { margin: 0 0 5px; font-size: 18px; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
     .cd-dates { font-size: 12.8px; color: var(--muted); }
-    .cd-price-box {
-      text-align: right;
-      min-width: 210px;
-    }
+    .cd-price-box { text-align: right; min-width: 210px; }
     .cd-price-box .big { font-size: 20px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
     .cd-price-box .small { font-size: 12.2px; color: var(--muted); font-variant-numeric: tabular-nums; margin-top: 2px; }
     .cd-summary { margin: 0 0 14px; font-size: 14px; color: var(--body); line-height: 1.65; }
@@ -469,7 +463,6 @@
       gap: 8px;
     }
 
-    /* S-Curve Boxes */
     .sroad-box {
       background: #fafaf9;
       border: 1px solid var(--line);
@@ -480,7 +473,6 @@
     }
     .sroad-svg { width: 100%; min-width: 680px; height: auto; display: block; }
 
-    /* Per-Date Detailed Block (Photo + Schedule + Per-Date S-Curve) */
     .day-stack { display: flex; flex-direction: column; gap: 18px; margin-bottom: 24px; }
     .day-panel {
       border: 1px solid var(--line);
@@ -557,7 +549,6 @@
     .tl-group-row td { background: var(--paper) !important; font-weight: 700; font-size: 12.7px; color: var(--ink); padding: 9px 14px; }
     .tl-total-row td { background: var(--paper) !important; border-top: 1.5px solid var(--line-strong); font-weight: 700; color: var(--ink); font-size: 14.3px; }
 
-    /* Calculator */
     .calc-panel {
       border: 1px solid var(--line);
       border-radius: 6px;
@@ -566,11 +557,10 @@
     }
     .calc-grid {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 11px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
     }
-    @media (max-width: 1020px) { .calc-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .calc-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 860px) { .calc-grid { grid-template-columns: 1fr; } }
     .calc-field label {
       display: block;
       font-size: 12px;
@@ -605,7 +595,7 @@
     .calc-total { font-size: 21px; font-weight: 800; color: var(--ink); }
     .calc-per { font-size: 13.8px; font-weight: 600; color: var(--body); margin-left: 8px; }
 
-    /* Map */
+    /* Clean Google Maps Block (Non-overlapping markers) */
     .map-block { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; }
     .map-header {
       padding: 13px 16px;
@@ -614,11 +604,12 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       background: var(--paper);
     }
-    .map-header h3 { margin: 0; font-size: 14.8px; font-weight: 700; color: var(--ink); }
-    .tab-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .map-header-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .map-header h3 { margin: 0; font-size: 14.6px; font-weight: 700; color: var(--ink); }
+    .tab-group { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
     .tab-btn {
       padding: 5px 10px;
       border: 1px solid #d4d4d8;
@@ -626,51 +617,53 @@
       color: var(--body);
       border-radius: 4px;
       font-family: inherit;
-      font-size: 12.3px;
+      font-size: 12.2px;
       font-weight: 600;
       cursor: pointer;
     }
     .tab-btn.active { background: var(--ink); color: #fff; border-color: var(--ink); }
     .map-split { display: grid; grid-template-columns: 320px 1fr; }
     @media (max-width: 900px) { .map-split { grid-template-columns: 1fr; } }
-    .spot-sidebar { border-right: 1px solid var(--line); height: 490px; overflow-y: auto; background: #fff; }
+    .spot-sidebar { border-right: 1px solid var(--line); height: 560px; overflow-y: auto; background: #fff; }
     @media (max-width: 900px) { .spot-sidebar { height: 240px; border-right: none; border-bottom: 1px solid var(--line); } }
-    .spot-item { padding: 10px 14px; border-bottom: 1px solid #f4f4f5; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
+    .spot-item { padding: 11px 14px; border-bottom: 1px solid #f4f4f5; cursor: pointer; display: flex; gap: 10px; align-items: flex-start; }
     .spot-item:hover { background: var(--paper); }
     .spot-badge {
-      min-width: 28px;
-      height: 21px;
+      min-width: 24px;
+      height: 24px;
       padding: 0 5px;
-      border-radius: 3px;
-      font-size: 11px;
+      border-radius: 50%;
+      font-size: 11.5px;
       font-weight: 700;
       color: #fff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      margin-top: 2px;
+      margin-top: 1px;
     }
-    .spot-info .s-name { font-size: 13.4px; font-weight: 600; color: var(--ink); line-height: 1.35; }
-    .spot-info .s-meta { font-size: 11.9px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
-    .map-view { width: 100%; height: 490px; z-index: 1; }
-    .map-pin {
+    .spot-info .s-name { font-size: 13.3px; font-weight: 600; color: var(--ink); line-height: 1.35; }
+    .spot-info .s-meta { font-size: 11.8px; color: var(--muted); margin-top: 2px; line-height: 1.4; }
+    .map-view { width: 100%; height: 560px; z-index: 1; }
+    .gmap-pin {
       display: flex;
       align-items: center;
       justify-content: center;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       color: #fff;
       font-weight: 700;
-      font-size: 10.8px;
-      border: 2px solid #fff;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      font-size: 12px;
+      border: 2.5px solid #fff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.32);
     }
 
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
     @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
     .card-plain { border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; background: #fff; }
     .card-plain h4 { margin: 0 0 10px; font-size: 15px; font-weight: 700; color: var(--ink); padding-bottom: 9px; border-bottom: 1px solid var(--line); }
-    .clean-list { margin: 0; padding-left: 18px; font-size: 13.6px; color: var(--body); }
-    .clean-list li { margin-bottom: 8px; }
+    .clean-list { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--body); }
+    .clean-list li { margin-bottom: 8px; line-height: 1.58; }
   </style>
 </head>
 <body>
@@ -680,8 +673,9 @@
     <div class="brand-title">2027 설 연휴 삿포로 가족여행 계획서</div>
     <nav class="nav-tabs" role="tablist">
       <button class="nav-tab active" data-tab="plan" onclick="switchTab('plan', true)">일정 · 예산</button>
+      <button class="nav-tab" data-tab="tours" onclick="switchTab('tours', true)">사전예약 · 버스투어</button>
       <button class="nav-tab" data-tab="rental" onclick="switchTab('rental', true)">렌터카 · 통행료</button>
-      <button class="nav-tab" data-tab="hotels" onclick="switchTab('hotels', true)">숙소 비교</button>
+      <button class="nav-tab" data-tab="hotels" onclick="switchTab('hotels', true)">숙소 · 객실가이드</button>
     </nav>
   </div>
 </header>
@@ -691,48 +685,49 @@
   <section class="doc-header">
     <h1>2027 설 연휴 홋카이도 3박 4일 가족여행 일정 및 예산</h1>
     <p class="doc-sub">
-      여행 주간(2월 6일~9일)에 동시에 열리는 삿포로 눈축제·오타루 눈빛거리 축제·시코츠호 얼음축제와 노보리베츠 유황온천, 홋카이도 겨울 미식(대게·징기스칸·카이센동·스프카레·디저트), 아웃렛·백화점·공항 쇼핑을 모두 담을 수 있도록 5가지 숙박·동선 안을 정리했습니다.
+      장거리 눈길 운전이 부담스러운 비에이·후라노 구간은 한국어 가이드 일일 버스투어로 다녀오고, 남부 유황온천·오타루 눈빛거리 축제·삿포로 눈축제·미식·쇼핑은 동선에 맞춰 편안하게 소화하도록 재구성했습니다. 조식 불포함(룸온리) 숙소 기준과 조식 포함 옵션을 함께 반영했습니다.
     </p>
     <div class="info-strip">
-      <span><b>항공편</b>2027.02.06(토) 10:20 인천 → 13:10 신치토세 / 02.09(화) 14:40 신치토세 → 18:00 인천 (트리니티항공 4인 확정 · HA2638714658)</span>
-      <span><b>렌터카 구간</b>2/6 14:00 인수 ~ 2/9 11:30~12:00 반납 (70시간 = 3일 요금)</span>
-      <span><b>숙소 기준</b>트윈 침대(2베드) × 2실 · 성인 4인 조식 포함 · 금연</span>
+      <span><b>항공편</b>2027.02.06(토) 10:20 인천 → 13:10 신치토세 / 02.09(화) 14:40 신치토세 → 18:00 인천 (트리니티항공 4인 · HA2638714658)</span>
+      <span><b>비에이 투어</b>마이리얼트립 일일 버스투어 반영 (삿포로 도심 출발·하차)</span>
+      <span><b>숙소 기준</b>서양식 트윈 침대(2베드) × 2실 · 금연 · 룸온리 기본(조식 선택 가능)</span>
     </div>
   </section>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 1: BUDGET BAR CHART, COURSES, PER-DAY S-ROAD, MAP          -->
+  <!-- TAB PANE 1: BUDGET BAR CHART, COURSES, PER-DAY S-ROAD, GOOGLE MAP   -->
   <!-- =================================================================== -->
   <div class="tab-pane active" id="pane-plan">
 
     <section class="sec" id="plan-summary">
       <div class="sec-head">
-        <h2 class="sec-title">코스별 고정경비 및 예비비 구성 (식비 · 개인 쇼핑 별도)</h2>
-        <span class="sec-caption">숙소 2실 + 4WD 완전자차 렌터카 + 유류·톨비·주차 + 현장 예비비 버퍼(숙박세·입탕세·환율 여유분)</span>
+        <h2 class="sec-title">코스별 예산 구성 (식비 · 개인 쇼핑 별도 · 비에이 버스투어 및 예비비 포함)</h2>
+        <span class="sec-caption">숙소 2실(룸온리 기준) + 차량/열차 + 비에이·후라노 버스투어(4인) + 유류·톨비·주차 + 현장 예비비 버퍼</span>
       </div>
 
       <div class="hbar-card">
         <div class="hbar-top">
           <div class="hbar-legend">
-            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-htl);"></span>숙소 2실 (트윈·4인조식·금연)</span>
-            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-car);"></span>렌터카 (4WD·스노우타이어·완전자차)</span>
-            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-drv);"></span>기름값 · 고속도로 톨비 · 주차비</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-htl);"></span>숙소 2실 (트윈·금연·룸온리)</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-car);"></span>렌터카 / JR 열차</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-tour);"></span>일일 버스투어 (4인)</span>
+            <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-drv);"></span>기름값 · 톨비 · 주차비</span>
             <span class="leg-item"><span class="leg-swatch" style="background:var(--seg-buf);"></span>예비비 버퍼</span>
           </div>
-          <div class="hbar-note">막대를 클릭하면 아래 상세 일정이 전환됩니다 (단위: 원)</div>
+          <div class="hbar-note">막대를 클릭하면 상세 일정과 지도가 해당 코스로 전환됩니다</div>
         </div>
 
         <div class="hbar-axis-head">
           <div></div>
           <div class="hbar-ticks">
             <span style="left:0%;">0</span>
-            <span style="left:13.89%;">50만</span>
-            <span style="left:27.78%;">100만</span>
-            <span style="left:41.67%;">150만</span>
-            <span style="left:55.56%;font-weight:600;color:#3f3f46;">200만</span>
-            <span style="left:69.44%;">250만</span>
-            <span style="left:83.33%;">300만</span>
-            <span style="left:100%;">360만</span>
+            <span style="left:13.16%;">50만</span>
+            <span style="left:26.32%;">100만</span>
+            <span style="left:39.47%;">150만</span>
+            <span style="left:52.63%;font-weight:600;color:#3f3f46;">200만</span>
+            <span style="left:65.79%;">250만</span>
+            <span style="left:78.95%;">300만</span>
+            <span style="left:100%;">380만</span>
           </div>
           <div style="text-align:right;font-size:11.5px;color:var(--muted);font-weight:600;">버퍼 포함 합계 (실비 소계)</div>
         </div>
@@ -745,8 +740,8 @@
           <thead>
             <tr>
               <th>코스 구분</th>
-              <th>숙소 구성 (트윈 2실 · 4인 조식 · 금연)</th>
-              <th>차량 · 주행경비</th>
+              <th>숙소 2실 (룸온리 기본 · 조식 옵션)</th>
+              <th>차량 · 버스투어(4인) · 주행</th>
               <th class="r">실측 고정비</th>
               <th class="r">예비비 버퍼</th>
               <th class="r">버퍼 포함 합계<br/><span style="font-weight:400;">(1인당)</span></th>
@@ -757,86 +752,86 @@
             <tr>
               <td>
                 <strong>코스 1 · 남부 2박 + 도심 1박</strong>
-                <span class="subtext">온천·오타루 후 마지막 밤 도심 도보</span>
+                <span class="subtext">비에이 투어 후 도심 스파호텔 투숙</span>
               </td>
               <td>
-                그랜드 뉴 오지 2박(61.5만) + 몬테레이 4.5성 스파 1박(100.4만)
-                <span class="subtext num">1,619,255원 (아스펜 4성 구성 시 1,505,885원)</span>
+                뉴 오지 2박(58.1만) + 몬테레이 4.5성 1박(92.2만)
+                <span class="subtext num">1,502,699원 (4인 조식 포함 시 1,619,255원)</span>
               </td>
               <td>
-                오릭스 시엔타 6인승 4WD<span class="subtext num">차량 30.01만 + HEP톨·유류·주차 11.76만</span>
+                시엔타 6인승(30.0만) + 비에이 투어(26.0만)<span class="subtext num">+ HEP톨·유류·주차 12.56만</span>
               </td>
-              <td class="r num">2,036,973원<span class="subtext">(소형SUV 시 195.6만)</span></td>
+              <td class="r num">2,188,417원</td>
               <td class="r num">+180,000원</td>
-              <td class="r num"><span class="price-main">2,216,973원</span><span class="subtext">1인 554,243원</span></td>
+              <td class="r num"><span class="price-main">2,368,417원</span><span class="subtext">1인 592,104원</span></td>
               <td><button class="ext-link primary" onclick="selectCase('코스 1', true)">보기</button></td>
             </tr>
             <tr>
               <td>
                 <strong>코스 2 · 대욕장 호텔 3박 연박</strong>
-                <span class="subtext">3대 겨울축제 · 아웃렛 전 일정 소화</span>
+                <span class="subtext">짐 이동 없이 3대 축제 + 비에이 투어</span>
               </td>
               <td>
                 뉴 도마코마이 프린스 호텔 나고미 3박
-                <span class="subtext num">1,413,780원 (인공온천 대욕장 · 1/27까지 무료취소)</span>
+                <span class="subtext num">1,242,424원 (1/27 무료취소 · 조식 포함 시 141.4만)</span>
               </td>
               <td>
-                오릭스 시엔타 6인승 4WD<span class="subtext num">차량 30.01만 + HEP톨·유류·주차 10.13만</span>
+                시엔타 6인승(30.0만) + 비에이 투어(26.0만)<span class="subtext num">+ HEP톨·유류·주차 10.93만</span>
               </td>
-              <td class="r num">1,815,198원</td>
+              <td class="r num">1,911,842원</td>
               <td class="r num">+180,000원</td>
-              <td class="r num"><span class="price-main">1,995,198원</span><span class="subtext">1인 498,800원</span></td>
+              <td class="r num"><span class="price-main">2,091,842원</span><span class="subtext">1인 522,961원</span></td>
               <td><button class="ext-link" onclick="selectCase('코스 2', true)">보기</button></td>
             </tr>
             <tr>
               <td>
                 <strong>코스 3 · 오타루 노천온천 리조트 3박</strong>
-                <span class="subtext">오타루 15분 · 삿포로 30분 단거리 휴양</span>
+                <span class="subtext">삿포로 30분 · 오타루 15분 노천온천</span>
               </td>
               <td>
                 아사리 클라스 호텔 오타루 (27㎡ 금연트윈 2실)
-                <span class="subtext num">1,890,150원 (천연 노천온천 · 2/03까지 무료취소)</span>
+                <span class="subtext num">1,831,990원 (4인 조식 포함 시 1,890,150원)</span>
               </td>
               <td>
-                오릭스 시엔타 6인승 4WD<span class="subtext num">차량 30.01만 + 실비ETC·유류·주차 7.95만</span>
+                시엔타 6인승(30.0만) + 비에이 투어(26.0만)<span class="subtext num">+ 실비ETC·유류·주차 8.55만</span>
               </td>
-              <td class="r num">2,269,690원</td>
+              <td class="r num">2,477,530원</td>
               <td class="r num">+200,000원</td>
-              <td class="r num"><span class="price-main">2,469,690원</span><span class="subtext">1인 617,423원</span></td>
+              <td class="r num"><span class="price-main">2,677,530원</span><span class="subtext">1인 669,383원</span></td>
               <td><button class="ext-link" onclick="selectCase('코스 3', true)">보기</button></td>
             </tr>
             <tr>
               <td>
                 <strong>코스 4 · 도마코마이 시티호텔 3박</strong>
-                <span class="subtext">미식·쇼핑 자유예산 여유 배분</span>
+                <span class="subtext">미식·쇼핑 자유예산 중심 구성</span>
               </td>
               <td>
                 그랜드 호텔 뉴 오지 도마코마이 3박
-                <span class="subtext num">905,516원 (평면 주차 무료)</span>
+                <span class="subtext num">837,178원 (코코 도마코마이 룸온리 755,526원)</span>
               </td>
               <td>
-                오릭스 Fit HV / Rocky 4WD<span class="subtext num">차량 22.15만 + HEP톨·유류·주차 9.93만</span>
+                소형 4WD(22.1만) + 비에이 투어(26.0만)<span class="subtext num">+ HEP톨·유류·주차 10.73만</span>
               </td>
-              <td class="r num">1,226,362원</td>
+              <td class="r num">1,426,024원</td>
               <td class="r num">+150,000원</td>
-              <td class="r num"><span class="price-main">1,376,362원</span><span class="subtext">1인 344,091원</span></td>
+              <td class="r num"><span class="price-main">1,576,024원</span><span class="subtext">1인 394,006원</span></td>
               <td><button class="ext-link" onclick="selectCase('코스 4', true)">보기</button></td>
             </tr>
             <tr>
               <td>
-                <strong>코스 5 · 삿포로 오도리 도심 3박</strong>
-                <span class="subtext">오도리 공원 도보 3분 · 도심 연박</span>
+                <strong>코스 5 · 도심 3박 (렌터카 없음)</strong>
+                <span class="subtext">JR 열차 + 버스투어 2회 무운전 일정</span>
               </td>
               <td>
                 홀리데이 인 &amp; 스위트 삿포로 오도리 공원 IHG 3박
-                <span class="subtext num">2,948,452원 (4싱글 스위트 · 트윈 2실 327.2만)</span>
+                <span class="subtext num">2,868,619원 (2/05 무료취소 · 대욕장)</span>
               </td>
               <td>
-                오릭스 Fit HV / Rocky 4WD<span class="subtext num">차량 22.15만 + HEP톨·유류·도심주차3박 14.82만</span>
+                JR 쾌속 열차(13.2만) + 버스투어 2회(54.0만)<span class="subtext num">주유·톨비·주차 비용 없음</span>
               </td>
-              <td class="r num">3,318,198원</td>
-              <td class="r num">+250,000원</td>
-              <td class="r num"><span class="price-main">3,568,198원</span><span class="subtext">1인 892,050원</span></td>
+              <td class="r num">3,540,619원</td>
+              <td class="r num">+220,000원</td>
+              <td class="r num"><span class="price-main">3,760,619원</span><span class="subtext">1인 940,155원</span></td>
               <td><button class="ext-link" onclick="selectCase('코스 5', true)">보기</button></td>
             </tr>
           </tbody>
@@ -844,11 +839,11 @@
       </div>
     </section>
 
-    <!-- PLAN 02: COURSE PLANNER WITH OVERALL S-ROAD + PER-DATE S-ROAD -->
+    <!-- PLAN 02: COURSE PLANNER -->
     <section class="sec" id="plan-planner">
       <div class="sec-head">
         <h2 class="sec-title">코스별 상세 일정 · 전체 및 날짜별 S자 동선도</h2>
-        <span class="sec-caption">좌측 코스를 선택하면 축제·미식·쇼핑 동선과 전체 여정 S자 로드맵, 1~4일차 날짜별 세부 S자 코스가 표시됩니다</span>
+        <span class="sec-caption">좌측 코스를 선택하면 비에이 버스투어가 반영된 일차별 사진·동선과 예약 링크가 표시됩니다</span>
       </div>
       <div class="planner-wrap">
         <div class="case-nav" id="spk-case-nav"></div>
@@ -856,68 +851,73 @@
       </div>
     </section>
 
-    <!-- PLAN 03: CUSTOM BUDGET CALCULATOR -->
+    <!-- PLAN 03: CALCULATOR -->
     <section class="sec" id="plan-calc">
       <div class="sec-head">
-        <h2 class="sec-title">숙소 · 차량 · 예비비 조합 계산기</h2>
-        <span class="sec-caption">항목을 선택하면 막대그래프 비중과 총액이 함께 계산됩니다</span>
+        <h2 class="sec-title">숙소(룸온리/조식) · 차량 · 버스투어 · 예비비 조합 계산기</h2>
+        <span class="sec-caption">원하는 조합을 선택하면 항목별 막대 비중과 총액이 실시간으로 계산됩니다</span>
       </div>
       <div class="calc-panel">
         <div class="calc-grid">
           <div class="calc-field">
-            <label for="sim-htl">숙소 2실 (트윈 · 4인 조식 · 금연)</label>
+            <label for="sim-htl">숙소 2실 (트윈 2베드 · 금연 · 룸온리/조식)</label>
             <select id="sim-htl" onchange="calcSim()">
-              <option value="1619255" selected>뉴 오지 2박 + 몬테레이 4.5성 스파 1박 (1,619,255원)</option>
-              <option value="1505885">뉴 오지 2박 + 마이스테이스 아스펜 4성 1박 (1,505,885원)</option>
-              <option value="1607456">뉴 오지 2박 + 삿포로 엑셀 도큐 4성 1박 (1,607,456원)</option>
-              <option value="1413780">프린스 호텔 나고미 대욕장 3박 (1,413,780원)</option>
-              <option value="1890150">아사리 클라스 오타루 노천온천 3박 (1,890,150원)</option>
-              <option value="2197104">샤터라즈 가토 킹덤 삿포로 4성 3박 (2,197,104원)</option>
-              <option value="905516">그랜드 호텔 뉴 오지 도마코마이 3박 (905,516원)</option>
-              <option value="1802837">코코 호텔 치토세 34㎡ 금연트윈 3박 (1,802,837원)</option>
-              <option value="2948452">홀리데이 인 오도리 IHG 3박 (2,948,452원)</option>
-              <option value="3114338">삿포로 엑셀 호텔 도큐 3박 (3,114,338원)</option>
+              <option value="1502699" selected>뉴 오지 2박 + 몬테레이 4.5성 1박 · 룸온리 (1,502,699원)</option>
+              <option value="1619255">뉴 오지 2박 + 몬테레이 4.5성 1박 · 4인 조식포함 (1,619,255원)</option>
+              <option value="1242424">프린스 호텔 나고미 대욕장 3박 · 룸온리 (1,242,424원)</option>
+              <option value="1413780">프린스 호텔 나고미 대욕장 3박 · 4인 조식포함 (1,413,780원)</option>
+              <option value="1831990">아사리 클라스 오타루 노천온천 3박 · 룸온리 (1,831,990원)</option>
+              <option value="1890150">아사리 클라스 오타루 노천온천 3박 · 4인 조식포함 (1,890,150원)</option>
+              <option value="837178">그랜드 호텔 뉴 오지 도마코마이 3박 · 룸온리 (837,178원)</option>
+              <option value="755526">코코 호텔 도마코마이 3박 · 룸온리 (755,526원)</option>
+              <option value="2062636">샤터라즈 가토 킹덤 삿포로 4성 3박 · 룸온리 (2,062,636원)</option>
+              <option value="2868619">홀리데이 인 오도리 IHG 3박 · 룸온리 (2,868,619원)</option>
             </select>
           </div>
           <div class="calc-field">
-            <label for="sim-car">렌터카 차급 (70시간 = 3일 요금)</label>
+            <label for="sim-car">렌터카 / JR 열차 (70시간 기준)</label>
             <select id="sim-car" onchange="calcSim()">
               <option value="300070" selected>오릭스 시엔타 하이브리드 6인승 4WD+NOC (300,070원)</option>
               <option value="221498">오릭스 Fit HV / Rocky 소형SUV 4WD+NOC (221,498원)</option>
               <option value="213881">타임즈 Nissan Note 소형 4WD+NOC (213,881원)</option>
-              <option value="204085">혼다 N-WGN 경차 4WD+NOC (204,085원)</option>
-              <option value="232657">버젯 Toyota Raize 소형SUV 4WD+NOC (232,657원)</option>
               <option value="254127">닛폰 Corolla Touring 왜건 4WD+NOC (254,127원)</option>
               <option value="400856">오릭스 Step Wagon 7인승 미니밴 4WD+NOC (400,856원)</option>
+              <option value="132000">렌터카 없음 — JR 쾌속 에어포트 4인 왕복 (132,000원)</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="sim-tour">마이리얼트립 일일 버스투어 (성인 4인)</label>
+            <select id="sim-tour" onchange="calcSim()">
+              <option value="260000" selected>비에이·후라노 한국어 버스투어 1회 · 4인 (260,000원)</option>
+              <option value="320000">비에이·후라노 스냅촬영 특화 투어 1회 · 4인 (320,000원)</option>
+              <option value="540000">비에이 투어 + 노보리베츠·도야·시코츠호 투어 2회 · 4인 (540,000원)</option>
+              <option value="0">버스투어 미포함 (0원)</option>
             </select>
           </div>
           <div class="calc-field">
             <label for="sim-drive">기름값 + 고속도로 톨비 + 주차비</label>
             <select id="sim-drive" onchange="calcSim()">
-              <option value="117648" selected>남부 2박 + 도심 1박 주차 · HEP 무제한톨 (117,648원)</option>
-              <option value="101348">남부 3박 무료주차 · 시엔타HV · HEP 무제한톨 (101,348원)</option>
-              <option value="99348">남부 3박 무료주차 · 소형HV · HEP 무제한톨 (99,348원)</option>
-              <option value="79470">오타루 아사리 거점 · 실비 ETC톨 (79,470원)</option>
-              <option value="126348">7인승 가솔린 미니밴 · HEP 무제한톨 (126,348원)</option>
-              <option value="148248">삿포로 도심 3박 주차 · HEP 무제한톨 (148,248원)</option>
+              <option value="125648" selected>남부 2박 + 도심 1박 주차 · HEP 무제한톨 (125,648원)</option>
+              <option value="109348">남부 3박 무료주차 + 삿포로역 일일주차 · HEP톨 (109,348원)</option>
+              <option value="85470">오타루 아사리 거점 · 실비 ETC톨 + 주유·주차 (85,470원)</option>
+              <option value="0">렌터카 없음 — 주유·톨비·주차 0원 (0원)</option>
             </select>
           </div>
           <div class="calc-field">
             <label for="sim-buf">예비비 버퍼 (숙박세·환율·여유분)</label>
             <select id="sim-buf" onchange="calcSim()">
-              <option value="100000">+100,000원</option>
               <option value="150000">+150,000원</option>
               <option value="180000" selected>+180,000원 (권장)</option>
-              <option value="250000">+250,000원</option>
-              <option value="0">0원 (실비만 계산)</option>
+              <option value="220000">+220,000원</option>
+              <option value="0">0원 (실비만 표시)</option>
             </select>
           </div>
           <div class="calc-field">
             <label for="sim-meal">식비 · 온천 자유예산 합산 (선택)</label>
             <select id="sim-meal" onchange="calcSim()">
-              <option value="0" selected>별도 (고정경비 + 버퍼만 표시)</option>
-              <option value="900000">일반 식비 합산 (+900,000원)</option>
-              <option value="1250000">대게·카이센동·징기스칸·당일온천 합산 (+1,250,000원)</option>
+              <option value="0" selected>별도 (고정경비 + 버스투어 + 버퍼만 산출)</option>
+              <option value="950000">아침 시장식사 포함 일반 식비 합산 (+950,000원)</option>
+              <option value="1300000">대게·카이센동·징기스칸·당일온천 합산 (+1,300,000원)</option>
             </select>
           </div>
         </div>
@@ -937,21 +937,24 @@
       </div>
     </section>
 
-    <!-- PLAN 04: INTERACTIVE MAP -->
+    <!-- PLAN 04: CLEAN GOOGLE MAP (KOREAN TILES, ZERO OVERLAPPING PINS) -->
     <section class="sec" id="plan-map">
       <div class="sec-head">
-        <h2 class="sec-title">주요 방문지 · 쇼핑 스폿 · 숙소 위치 지도</h2>
-        <span class="sec-caption">목록을 누르면 지도에서 해당 위치와 이동 시간을 확인할 수 있습니다</span>
+        <h2 class="sec-title">코스별 동선 지도 (구글 지도)</h2>
+        <span class="sec-caption">선택한 코스의 방문지를 순서대로 표시하며, 우측 탭에서 일차별 구간 및 삿포로 도심 상세 지도를 볼 수 있습니다</span>
       </div>
       <div class="map-block">
         <div class="map-header">
-          <h3>신치토세 · 노보리베츠 · 시코츠호 · 오타루 · 삿포로 · 기타히로시마 아웃렛</h3>
+          <div class="map-header-left">
+            <h3 id="map-course-title">코스 1 동선 지도</h3>
+            <a class="ext-link primary" id="gmaps-ext-btn" href="https://www.google.com/maps/dir/New+Chitose+Airport/Noboribetsu+Jigokudani/Tomakomai/Otaru+Canal/Sapporo+Station/Biei,+Hokkaido/" target="_blank">구글 지도 앱/웹에서 경로 열기</a>
+          </div>
           <div class="tab-group" id="spk-tabs">
-            <button class="tab-btn active" onclick="filterSapporo('all', this)">전체 보기</button>
-            <button class="tab-btn" onclick="filterSapporo('base', this)">후보 숙소</button>
-            <button class="tab-btn" onclick="filterSapporo('downtown', this)">삿포로 눈축제·미식·쇼핑</button>
-            <button class="tab-btn" onclick="filterSapporo('south', this)">노보리베츠·시코츠호</button>
-            <button class="tab-btn" onclick="filterSapporo('west', this)">오타루·요이치·아웃렛</button>
+            <button class="tab-btn active" onclick="setMapMode('course', this)">선택 코스 전체</button>
+            <button class="tab-btn" onclick="setMapMode('day1', this)">1일차</button>
+            <button class="tab-btn" onclick="setMapMode('day2', this)">2일차</button>
+            <button class="tab-btn" onclick="setMapMode('day3', this)">3일차</button>
+            <button class="tab-btn" onclick="setMapMode('downtown', this)">삿포로 도심 상세 확대</button>
           </div>
         </div>
         <div class="map-split">
@@ -964,14 +967,168 @@
   </div>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 2: RENTAL CAR & DRIVING COSTS                              -->
+  <!-- TAB PANE 2: ADVANCE BOOKINGS, BUS TOURS & FESTIVALS                 -->
+  <!-- =================================================================== -->
+  <div class="tab-pane" id="pane-tours">
+
+    <section class="sec">
+      <div class="sec-head">
+        <h2 class="sec-title">마이리얼트립 일일 버스투어 비교 및 예약 요령</h2>
+        <span class="sec-caption">설 연휴·눈축제 주간(2/6~2/9) 한국어 가이드 버스투어는 출발 3~4주 전 조기 마감되므로 우선 예약이 필요합니다</span>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>투어 구분</th>
+              <th>주요 방문 코스 · 소요 시간</th>
+              <th>집합 · 하차 장소</th>
+              <th>포함 내역 · 선택 기준</th>
+              <th class="r">1인 요금대<br/><span style="font-weight:400;">(4인 합계)</span></th>
+              <th>링크</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>비에이 · 후라노 기본형</strong>
+                <span class="subtext">엔데이트립 · 라쿠투어 등</span>
+              </td>
+              <td>
+                패치워크 로드(세븐스타·켄과메리) → 크리스마스 트리 → 비에이역 중식 → 흰수염 폭포 → 후라노 닝글테라스 (약 10.5~11시간)
+              </td>
+              <td>
+                07:40~08:00 삿포로역 북구 / 오도리 TV타워 출발 → 18:30~19:15 스스키노·오도리 하차
+              </td>
+              <td>
+                한국어 가이드 · 전용 대형버스 · 비에이 중식 식당(준페이 등) 단체예약 또는 자유식 안내
+              </td>
+              <td class="r num">
+                55,000~68,000원
+                <span class="subtext">4인 약 24~27만</span>
+              </td>
+              <td><a class="ext-link primary" href="https://www.myrealtrip.com/cities?key=Sapporo" target="_blank">마이리얼트립</a></td>
+            </tr>
+            <tr>
+              <td>
+                <strong>비에이 스냅촬영 특화형</strong>
+                <span class="subtext">아이트립 · 인디고트래블 등</span>
+              </td>
+              <td>
+                동일 핵심 코스(크리스마스 트리 · 패치워크 설원 · 흰수염 폭포 · 닝글테라스) + 포인트별 가족 스냅 촬영
+              </td>
+              <td>
+                07:40~08:00 삿포로역 / 오도리 출발 → 저녁 도심 하차
+              </td>
+              <td>
+                가이드가 전문가용 카메라로 설원 가족사진 촬영 후 원본/보정본 제공 (가족여행 만족도 높음)
+              </td>
+              <td class="r num">
+                75,000~89,000원
+                <span class="subtext">4인 약 30~35만</span>
+              </td>
+              <td><a class="ext-link primary" href="https://www.myrealtrip.com/cities?key=Sapporo" target="_blank">마이리얼트립</a></td>
+            </tr>
+            <tr>
+              <td>
+                <strong>노보리베츠 · 도야호 · 시코츠호</strong>
+                <span class="subtext">남부 화산·얼음축제 일일투어</span>
+              </td>
+              <td>
+                도야호 사이로 전망대 → 쇼와신잔 → 노보리베츠 지옥계곡(또는 온천욕) → 시코츠호 얼음축제 (약 10시간)
+              </td>
+              <td>
+                08:00 전후 삿포로역 / 오도리 출발 → 18:30경 도심 하차
+              </td>
+              <td>
+                렌터카를 빌리지 않는 코스 5(무운전 도심 연박) 선택 시 비에이 투어와 함께 2일차·3일차에 배치
+              </td>
+              <td class="r num">
+                65,000~78,000원
+                <span class="subtext">4인 약 26~31만</span>
+              </td>
+              <td><a class="ext-link" href="https://www.myrealtrip.com/cities?key=Sapporo" target="_blank">마이리얼트립</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head">
+        <h2 class="sec-title">3대 겨울축제 · 전망대 · 레스토랑 사전예약 체크리스트</h2>
+        <span class="sec-caption">무료 현장 관람 항목과 반드시 미리 예약해야 하는 항목 구분</span>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>구분 · 항목명</th>
+              <th>개최 기간 · 운영 시간</th>
+              <th>사전예약 필요 여부</th>
+              <th>실전 이용 방법 및 주의사항</th>
+              <th>예매 · 공식 안내</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>제77회 삿포로 눈축제</strong><span class="subtext">오도리 공원 · 스스키노</span></td>
+              <td>2027.02.04 ~ 02.11<br/><span class="subtext">라이트업 ~22:00 (스스키노 ~23:00)</span></td>
+              <td><strong>예약 불필요 (무료 개방)</strong></td>
+              <td>야외 거리 전 구간 무료 도보 관람 · 오도리 공원 전체를 위에서 내려다보려면 TV타워 전망대 티켓만 사전 구매</td>
+              <td><a class="ext-link" href="https://www.snowfes.com/" target="_blank">공식 안내</a></td>
+            </tr>
+            <tr>
+              <td><strong>제29회 오타루 눈빛거리 축제</strong><span class="subtext">오타루 운하 · 구 테미야선</span></td>
+              <td>2027.02.06 ~ 02.13<br/><span class="subtext">촛불 점등 17:00 ~ 21:00</span></td>
+              <td><strong>축제 무료 / 운하 크루즈는 예약 필수</strong></td>
+              <td>운하 산책로는 무료이나, 저녁 시간대 <strong>오타루 운하 나이트 크루즈(40분, 2,000엔)</strong> 탑승을 원하면 사전 온라인 예약 필수</td>
+              <td><a class="ext-link" href="https://otaru.cc/ko/" target="_blank">운하 크루즈 예약</a></td>
+            </tr>
+            <tr>
+              <td><strong>2027 치토세 · 시코츠호 얼음축제</strong><span class="subtext">시코츠호 온천 특설회장</span></td>
+              <td>2027.01.30 ~ 02.23<br/><span class="subtext">10:00~20:00 (라이트업 16:30~)</span></td>
+              <td>현장 발권 가능<br/><span class="subtext">(고등학생 이상 1,000엔)</span></td>
+              <td>신치토세 공항 35분 · 도마코마이 30분 거리 · 호숫가 바람이 강하므로 모자·장갑·방한화 필수</td>
+              <td><a class="ext-link" href="https://hyoutou-special.asia/" target="_blank">공식 안내</a></td>
+            </tr>
+            <tr>
+              <td><strong>스스키노 대게 · 징기스칸 · 맥주원</strong><span class="subtext">저녁 메인 식사 (4인석)</span></td>
+              <td>출발 3~4주 전 예약 오픈</td>
+              <td><strong>사전 예약 필수 (1월 초·중순)</strong></td>
+              <td>대게(카니혼케·효세츠노몬·하나사키), 예약제 징기스칸(시로쿠마·마츠오), 삿포로 맥주원(가든그릴)은 예약 없이 방문 시 1~2시간 대기</td>
+              <td><a class="ext-link primary" href="https://www.sapporo-bier-garten.jp/global/korean.html" target="_blank">삿포로 맥주원</a></td>
+            </tr>
+            <tr>
+              <td><strong>삿포로 TV타워 · 모이와야마 로프웨이</strong><span class="subtext">도심 전망대 E-티켓</span></td>
+              <td>상시 구매 가능 (즉시 확정)</td>
+              <td>마이리얼트립 사전 바우처 권장</td>
+              <td>현장 매표 대기열을 줄일 수 있음 · 단, 모이와야마는 눈보라·강풍 시 운휴할 수 있으므로 당일 기상 확인 후 구매 권장</td>
+              <td><a class="ext-link" href="https://www.myrealtrip.com/cities?key=Sapporo" target="_blank">마이리얼트립</a></td>
+            </tr>
+            <tr>
+              <td><strong>일본 eSIM · 여행자보험 · Visit Japan Web</strong><span class="subtext">출국 3~7일 전 준비</span></td>
+              <td>출국 전 등록</td>
+              <td>출국 전 사전 완료</td>
+              <td>마이리얼트립 일본 eSIM(4일 무제한 데이터), 동절기 해외여행자보험 가입, Visit Japan Web 입국·세관 QR 사전 발급</td>
+              <td><a class="ext-link" href="https://services.digital.go.jp/ko/visit-japan-web/" target="_blank">Visit Japan Web</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- =================================================================== -->
+  <!-- TAB PANE 3: RENTAL CAR & DRIVING COSTS                              -->
   <!-- =================================================================== -->
   <div class="tab-pane" id="pane-rental">
 
     <section class="sec" id="rent-small">
       <div class="sec-head">
         <h2 class="sec-title">차급별 렌터카 비교 (2027.02.06 14:00 ~ 02.09 12:00 · 70시간 = 3일 요금)</h2>
-        <span class="sec-caption">성인 4명 탑승 및 겨울 의류·쇼핑 수하물 적재 기준 (환율 100엔 = 816.34원)</span>
+        <span class="sec-caption">비에이 장거리 구간을 버스투어로 분리하면 직접 운전은 제설이 잘 된 고속도로 중심(약 250~330km)으로 줄어듭니다</span>
       </div>
       <div class="tbl-scroll">
         <table>
@@ -989,135 +1146,81 @@
             <tr>
               <td>
                 <strong>경차 (660cc)</strong>
-                <span class="subtext">혼다 / 닛폰 / 버젯 (타비라이)</span>
+                <span class="subtext">혼다 / 닛폰 / 버젯</span>
               </td>
               <td>
                 Honda N-WGN (25,000엔)<br/>Honda N-BOX (26,200엔)
-                <span class="subtext">660cc · 4인승</span>
               </td>
               <td>
-                기내형(20인치) 2개 + 소프트백
-                <span class="subtext">4인 탑승 시 트렁크 공간이 좁아 쇼핑짐 적재 불편</span>
+                기내형(20인치) 2개 한계
+                <span class="subtext">4인 탑승 시 캐리어·쇼핑백 수납 공간 부족</span>
               </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-                <span class="subtext">(버젯 Wagon-R 기본면책은 19,800엔)</span>
-              </td>
-              <td class="r num">
-                204,085~213,881원
-                <span class="subtext">톨·유류 합산 약 30.5만</span>
-              </td>
+              <td>4WD 지정 · 스노우타이어 · NOC 포함</td>
+              <td class="r num">204,085~213,881원</td>
               <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=2&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
             </tr>
             <tr>
               <td>
-                <strong>소형 해치백 (5인승)</strong>
-                <span class="subtext">타임즈 / 닛폰 (타비라이)</span>
+                <strong>소형 해치백 · 소형 SUV (5인승)</strong>
+                <span class="subtext">타임즈 / 닛폰 / 오릭스 / 버젯</span>
               </td>
               <td>
-                Nissan Note (26,200엔)<br/>Honda Fit / Corolla (26,400엔)
-                <span class="subtext">1,300~1,500cc · 5인승</span>
-              </td>
-              <td>
-                기내형(20인치) 3개 + 백팩
-                <span class="subtext">경차와 대여료가 동일하며 고속도로 주행 안정적</span>
-              </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-              </td>
-              <td class="r num">
-                213,881~215,514원
-                <span class="subtext">톨·유류 합산 약 32.1만</span>
-              </td>
-              <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
-            </tr>
-            <tr>
-              <td>
-                <strong>소형 하이브리드 · 소형 SUV</strong>
-                <span class="subtext">오릭스 / 버젯 (타비라이)</span>
-              </td>
-              <td>
-                오릭스 Fit HV / Rocky (27,133엔)<br/>버젯 Toyota Raize (28,500엔)
-                <span class="subtext">5인승 · 금연</span>
+                타임즈 Note (26,200엔)<br/>오릭스 Fit HV / Rocky (27,133엔)
               </td>
               <td>
                 20~24인치 3개 + 소프트백
-                <span class="subtext">SUV 지상고 확보로 눈길 주행 수월 · 국제선 접수(버젯)</span>
+                <span class="subtext">경차와 동일한 요금대에 4WD 주행 안정성 확보</span>
               </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-              </td>
-              <td class="r num">
-                <span class="price-main">221,498~232,657원</span>
-                <span class="subtext">톨·유류 합산 약 32.1~33.8만</span>
-              </td>
+              <td>4WD 지정 · 스노우타이어 · NOC 포함</td>
+              <td class="r num"><span class="price-main">213,881~221,498원</span><span class="subtext">톨·유류 합산 약 32만</span></td>
               <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
             </tr>
             <tr>
               <td>
                 <strong>스테이션 왜건 · 준중형 SUV</strong>
-                <span class="subtext">닛폰 / 타임즈 / 오릭스</span>
+                <span class="subtext">닛폰 / 타임즈</span>
               </td>
               <td>
                 타임즈 Prius / CX-30 (30,300엔)<br/>닛폰 Corolla Touring 왜건 (31,130엔)
-                <span class="subtext">1,800~2,000cc · 5인승</span>
               </td>
               <td>
                 24인치 3개 + 기내형 1개
-                <span class="subtext">왜건형은 트렁크 길이가 길어 짐 정리가 편리함</span>
+                <span class="subtext">왜건형 긴 트렁크로 수하물 정리 용이</span>
               </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-              </td>
-              <td class="r num">
-                247,351~254,127원
-                <span class="subtext">톨·유류 합산 약 35.5만</span>
-              </td>
+              <td>4WD 지정 · 스노우타이어 · NOC 포함</td>
+              <td class="r num">247,351~254,127원<span class="subtext">톨·유류 합산 약 35만</span></td>
               <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
             </tr>
             <tr>
               <td>
                 <strong>6인승 콤팩트 미니밴 (권장)</strong>
-                <span class="subtext">오릭스 렌터카 (타비라이)</span>
+                <span class="subtext">오릭스 렌터카</span>
               </td>
               <td>
-                <strong>Toyota Sienta Hybrid</strong>
-                <span class="subtext">1,700cc 하이브리드 · 6인승</span>
+                <strong>Toyota Sienta Hybrid</strong> (36,758엔)
               </td>
               <td>
-                <strong>24~26인치 캐리어 4개 + 아웃렛 쇼핑백</strong>
-                <span class="subtext">3열 시트 바닥 폴딩 · 양쪽 자동 슬라이딩 도어</span>
+                <strong>24~26인치 캐리어 4개 + 아웃렛 쇼핑짐</strong>
+                <span class="subtext">3열 바닥 폴딩 · 전고 1.69m로 삿포로역 주변 주차 수월</span>
               </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-                <span class="subtext">전고 1.69m로 도심 주차장 진입 용이</span>
-              </td>
-              <td class="r num">
-                <span class="price-main">300,070원</span>
-                <span class="subtext">(36,758엔 · 톨·유류 합산 40.1만)</span>
-              </td>
+              <td>4WD 지정 · 스노우타이어 · NOC 포함</td>
+              <td class="r num"><span class="price-main">300,070원</span><span class="subtext">톨·유류 합산 약 40만</span></td>
               <td><a class="ext-link primary" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
             </tr>
             <tr>
               <td>
                 <strong>7~8인승 풀사이즈 미니밴</strong>
-                <span class="subtext">오릭스 / 닛폰 / 버젯 (타비라이)</span>
+                <span class="subtext">오릭스 / 닛폰 / 버젯</span>
               </td>
               <td>
-                오릭스 Step Wagon (49,104엔)<br/>닛폰 Voxy / 버젯 Delica (53,790~55,100엔)
-                <span class="subtext">2,000cc · 7~8인승</span>
+                오릭스 Step Wagon (49,104엔)<br/>버젯 Delica D:5 (55,100엔)
               </td>
               <td>
                 28인치 대형 캐리어 4개 + 쇼핑짐 여유
-                <span class="subtext">2열 실내 공간이 가장 넓고 장거리 승차감 우수</span>
+                <span class="subtext">전고 1.93m로 평면 또는 2.1m 이상 주차장 이용</span>
               </td>
-              <td>
-                4WD 지정 · 스노우타이어 · NOC 포함
-              </td>
-              <td class="r num">
-                400,856~449,803원
-                <span class="subtext">톨·유류 합산 약 52.4만~</span>
-              </td>
+              <td>4WD 지정 · 스노우타이어 · NOC 포함</td>
+              <td class="r num">400,856~449,803원<span class="subtext">톨·유류 합산 약 52만</span></td>
               <td><a class="ext-link" href="https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=" target="_blank">타비라이 조회</a></td>
             </tr>
           </tbody>
@@ -1125,24 +1228,24 @@
       </div>
     </section>
 
-    <section class="sec" id="rent-fuel-toll">
+    <section class="sec">
       <div class="sec-head">
-        <h2 class="sec-title">주행거리 · 유류비 · 고속도로 통행료 및 예비비 기준</h2>
-        <span class="sec-caption">3박 4일 예상 주행거리 260~370km · 레귤러 가솔린 172엔/L 기준</span>
+        <h2 class="sec-title">비에이 버스투어 탑승일 도심 주차 및 고속도로 통행료 안내</h2>
+        <span class="sec-caption">렌터카 + 비에이 버스투어 병행 시 알아두면 편리한 운영 요령</span>
       </div>
       <div class="grid-2">
         <div class="card-plain">
-          <h4>고속도로 통행료 (HEP 정액패스 vs 실비 ETC)</h4>
+          <h4>비에이 버스투어 당일(07:50 출발) 주차 요령</h4>
           <ul class="clean-list">
-            <li><strong>HEP(Hokkaido Expressway Pass) 4일권:</strong> 일반차 7,700엔 + ETC 카드 대여 550엔 = <strong>8,250엔(67,348원)</strong>. 도마코마이를 거점으로 노보리베츠·삿포로·오타루·기타히로시마 아웃렛을 오가는 코스 1·2·4에 적합하며 요금소를 무정차로 통과합니다.</li>
-            <li><strong>구간 실비 ETC 정산:</strong> 오타루 아사리 온천에 머무는 코스 3은 고속도로 이용 구간이 짧아 ETC 카드만 대여(550엔)한 뒤 반납 시 실제 통행료(약 5,020엔, 총 45,470원)만 정산하면 됩니다.</li>
+            <li><strong>삿포로역 북구 인근 일일 최대요금 주차장 활용:</strong> 도마코마이나 오타루 숙소에서 아침 07:30경 삿포로역 북구 주변 코인주차장(타임즈·리파크 등 24시간 최대 1,200~1,800엔 표시 확인)에 입고하면 집결지까지 도보 3~5분 만에 탑승할 수 있습니다.</li>
+            <li><strong>코스 1(몬테레이 숙박일) 이용 시:</strong> 몬테레이 에델호프 지하주차장(높이 2.1m)에 아침 일찍 선입고(시간당 요금 또는 숙박 연계 요금 프런트 확인)하거나 역 북구 일일주차장에 세운 뒤 저녁 식사 후 이동하면 편리합니다.</li>
           </ul>
         </div>
         <div class="card-plain">
-          <h4>유류비 및 예비비 버퍼 구성</h4>
+          <h4>고속도로 통행료(HEP) 및 겨울 주유비</h4>
           <ul class="clean-list">
-            <li><strong>겨울철 실제 유류비:</strong> 히터 가동 연비를 반영할 때 하이브리드(Fit HV · Sienta HV, 약 16~17km/L)는 360km 주행 시 약 22L(<strong>약 3.1만~3.4만 원</strong>), 가솔린 SUV/왜건은 약 28L(<strong>약 4.0만 원</strong>), 7인승 미니밴은 약 38L(<strong>약 5.5만 원</strong>) 수준입니다.</li>
-            <li><strong>예비비 버퍼(15만~25만 원):</strong> 일본 호텔 현장에서 별도 징수하는 홋카이도·삿포로 숙박세 및 온천 입탕세(2만~5만 원), 엔화 환율 등락, 눈길 우회 주유 및 도심 주차장 요금 차액을 대비해 각 코스에 포함했습니다.</li>
+            <li><strong>비에이를 버스로 분리한 안전 효과:</strong> 겨울철 사고 위험이 높은 비에이·후라노 국도 눈길(왕복 400km)을 전문 투어버스가 대신 주행하므로, 직접 운전 구간은 제설 상태가 좋은 도오·삿포로타루 고속도로(총 250~330km)만 남습니다.</li>
+            <li><strong>주유비 및 HEP 패스:</strong> 시엔타·핏 하이브리드 기준 약 20~21L 주유(<strong>약 2.8만~3.2만 원</strong>)면 충분하며, 코스 1·2·4는 HEP 4일권+ETC(8,250엔 = 67,348원), 단거리인 코스 3은 ETC 실비(약 45,470원)가 맞습니다.</li>
           </ul>
         </div>
       </div>
@@ -1151,14 +1254,38 @@
   </div>
 
   <!-- =================================================================== -->
-  <!-- TAB PANE 3: ACCOMMODATION COMPARISON                                -->
+  <!-- TAB PANE 4: HOTELS (ROOM-ONLY VS BREAKFAST) & TATAMI GUIDE          -->
   <!-- =================================================================== -->
   <div class="tab-pane" id="pane-hotels">
 
+    <section class="sec" id="htl-tatami">
+      <div class="sec-head">
+        <h2 class="sec-title">객실 형태 선택 가이드: 다다미방(화실) vs 서양식 트윈 vs 조식 불포함 활용법</h2>
+        <span class="sec-caption">성인 4인 겨울 가족여행 기준 객실·식사 구성 팁</span>
+      </div>
+      <div class="grid-2">
+        <div class="card-plain">
+          <h4>다다미방(화실 · 바닥 이불 4인 1실)을 권하지 않는 이유</h4>
+          <ul class="clean-list">
+            <li><strong>허리·무릎 부담 및 수면 질 저하:</strong> 침대에 익숙한 성인 가족이 다다미 바닥에 얇은 요(후톤)만 깔고 2~3박을 자면 아침에 허리·무릎 피로가 누적되고 바닥에서 일어나기 불편합니다.</li>
+            <li><strong>4인 1실 프라이버시 및 공간 부족:</strong> 저녁에 직원들이 들어와 이불 4채를 나란히 펴면 방바닥이 꽉 차서 캐리어를 펼쳐 둘 공간이 사라지고, 화장실·세면대 1개를 성인 4명이 교대로 써야 해 아침 준비가 지연됩니다.</li>
+            <li><strong>예외적으로 괜찮은 형태(화양실 2실):</strong> 정식 <strong>서양식 트윈 침대 2개</strong>가 놓여 있고 창가에 작은 다다미 다실만 붙은 <strong>화양실(예: 코코 호텔 치토세 34㎡ 트윈)을 방 2개로 나눠 쓰는 경우</strong>에만 편안하게 머물 수 있습니다.</li>
+          </ul>
+        </div>
+        <div class="card-plain">
+          <h4>조식 불포함(룸온리)이 오히려 잘 맞는 아침 동선</h4>
+          <ul class="clean-list">
+            <li><strong>비에이 버스투어 출발일 아침(07:40~07:50 집결):</strong> 호텔 조식 뷔페를 여유 있게 먹을 시간이 없으므로, 투어 집결지 옆 <strong>세이코마트 핫셰프(갓 지은 따뜻한 주먹밥·가츠동)</strong>나 <strong>삿포로역 산드리아(24시간 수제 샌드위치)</strong>와 커피를 준비해 가는 편이 훨씬 여유롭습니다.</li>
+            <li><strong>자유 일정일 아침 해산물 시장 브런치:</strong> 호텔 조식 비용(1인 1박 약 2.5만~4만 원)을 빼는 대신 오전 7~8시에 여는 <strong>삿포로 니조시장(오이소·돈부리차야)</strong>, <strong>오타루 삼각시장(타키나미 식당)</strong>, <strong>도마코마이 미나토 어시장(마루코마 식당)</strong>에서 신선한 카이센동으로 아침 겸 점심을 즐길 수 있습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <section class="sec" id="htl-table">
       <div class="sec-head">
-        <h2 class="sec-title">후보 숙소 비교 (2027.02.06 ~ 02.09 · 트윈 2실 · 성인 4인 조식 · 금연)</h2>
-        <span class="sec-caption">세금·봉사료 포함 온라인 결제액 기준 (현지 숙박세·온천 입탕세는 체크인 시 별도)</span>
+        <h2 class="sec-title">후보 숙소 비교: 조식 불포함(룸온리) vs 4인 조식 포함 (트윈 침대 2개 × 2실 · 금연)</h2>
+        <span class="sec-caption">2027.02.06 ~ 02.09 · 더블(1베드) 및 순수 다다미 후톤 객실은 제외하고 트윈 침대 2개 확정 객실만 수록했습니다</span>
       </div>
       <div class="tbl-scroll">
         <table>
@@ -1166,183 +1293,136 @@
             <tr>
               <th>지역 · 호텔명</th>
               <th>특징 · 부대시설 · 주차</th>
-              <th>확인 플랫폼 · 객실명</th>
+              <th>확인 객실명 (플랫폼)</th>
               <th>취소 조건</th>
-              <th class="r">1실 1박</th>
-              <th class="r">2실 총액</th>
+              <th class="r">룸온리 (2실 총액)</th>
+              <th class="r">4인 조식 포함</th>
               <th>링크</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>
-                <strong>그랜드 호텔 뉴 오지</strong>
-                <span class="subtext">도마코마이 시내 중심</span>
+                <strong>코코 호텔 도마코마이</strong>
+                <span class="subtext">도마코마이역 인접 (3박)</span>
               </td>
-              <td>
-                공항 25분 · 노보리베츠 40분 · 평면 주차 무료
-              </td>
-              <td>
-                하나투어 · TWIN GRAND WITH VIEWS × 2실 (4인 조식)
-              </td>
+              <td>공항 25분 · 노보리베츠 40분</td>
+              <td>TWIN STANDARD × 2실 (하나투어)</td>
               <td>약관 확인</td>
-              <td class="r num">150,919원</td>
-              <td class="r num"><span class="price-main">905,516원</span><span class="subtext">(2박 시 615,070원)</span></td>
+              <td class="r num"><span class="price-main">755,526원</span><span class="subtext">1실 1박 12.6만</span></td>
+              <td class="r num">915,467원</td>
+              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
+            </tr>
+            <tr>
+              <td>
+                <strong>그랜드 호텔 뉴 오지</strong>
+                <span class="subtext">도마코마이 중심 (3박 / 2박)</span>
+              </td>
+              <td>정통 시티호텔 · 평면 주차 무료 · 어시장 8분</td>
+              <td>TWIN GRAND WITH VIEWS × 2실 (하나투어)</td>
+              <td>약관 확인</td>
+              <td class="r num"><span class="price-main">837,178원</span><span class="subtext">(2박은 580,909원)</span></td>
+              <td class="r num">905,516원<span class="subtext">(2박 615,070원)</span></td>
               <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
             </tr>
             <tr>
               <td>
                 <strong>뉴 도마코마이 프린스 나고미</strong>
-                <span class="subtext">도마코마이</span>
+                <span class="subtext">도마코마이 (3박)</span>
               </td>
-              <td>
-                인공온천 대욕장 보유 · 향토 조식 뷔페 · 무료주차
-              </td>
-              <td>
-                하나투어 · Deluxe Twin Room × 2실 (4인 조식)
-              </td>
+              <td>인공온천 대욕장 무료 · 평면 주차 지원</td>
+              <td>Deluxe Twin Room × 2실 (하나투어)</td>
               <td>1/27까지 무료취소</td>
-              <td class="r num">235,630원</td>
-              <td class="r num"><span class="price-main">1,413,780원</span></td>
+              <td class="r num"><span class="price-main">1,242,424원</span><span class="subtext">조식 대비 -17.1만</span></td>
+              <td class="r num">1,413,780원</td>
               <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
             </tr>
             <tr>
               <td>
-                <strong>호텔 몬테레이 에델호프 삿포로</strong>
-                <span class="subtext">삿포로역·오도리 도보 6분 (2/8 1박)</span>
+                <strong>코코 호텔 치토세</strong>
+                <span class="subtext">치토세 시내 · 공항 7분 (3박)</span>
               </td>
-              <td>
-                4.5성 · 14층 카를로비 바리 천연온천 스파 · 지하주차(2,000엔)
-              </td>
-              <td>
-                하나투어 · SUPERIOR, TWIN BEDS × 2실 (전관 금연 · 조식)
-              </td>
-              <td>2/03까지 무료취소</td>
-              <td class="r num">502,092원</td>
-              <td class="r num"><span class="price-main">1,004,185원</span><span class="subtext">(2/8~9 1박 2실)</span></td>
-              <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
-            </tr>
-            <tr>
-              <td>
-                <strong>마이스테이스 삿포로 아스펜</strong>
-                <span class="subtext">삿포로역 북구 도보 2분 (2/8 1박)</span>
-              </td>
-              <td>
-                4.0성 · 객실 면적 여유 · 다이마루 백화점 인접
-              </td>
-              <td>
-                하나투어 · STANDARD, TWIN BEDS × 2실 (4인 조식)
-              </td>
-              <td>1/07까지 무료취소</td>
-              <td class="r num">445,408원</td>
-              <td class="r num">890,815원<span class="subtext">(2/8~9 1박 2실)</span></td>
-              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H28719&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
+              <td>넓은 객실 · 공항·기타히로시마 아웃렛 인접</td>
+              <td>TWIN SUPERIOR / 34㎡ 화양실 트윈 × 2실</td>
+              <td>약관 / 1/22 취소</td>
+              <td class="r num">1,492,070원</td>
+              <td class="r num">1,654,345~1,802,837원</td>
+              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=K86111&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
             </tr>
             <tr>
               <td>
                 <strong>아사리 클라스 호텔 오타루</strong>
-                <span class="subtext">오타루 아사리 온천</span>
+                <span class="subtext">오타루 아사리 온천 (3박)</span>
               </td>
-              <td>
-                숲속 천연 노천온천 · 실내수영장 · 무료주차 · 삿포로 30분
-              </td>
-              <td>
-                마이리얼트립 · 스탠다드 트윈(금연) 27㎡ × 2실 (4인 조식)
-              </td>
-              <td>2/03까지 무료취소</td>
-              <td class="r num">315,025원</td>
-              <td class="r num"><span class="price-main">1,890,150원</span></td>
+              <td>숲속 천연 노천온천 · 수영장 · 무료주차 · 삿포로 30분</td>
+              <td>스탠다드 트윈(금연) 27㎡ × 2실 (마이리얼트립)</td>
+              <td>1/27~2/03 무료취소</td>
+              <td class="r num"><span class="price-main">1,831,990원</span></td>
+              <td class="r num">1,890,150원<span class="subtext">(차액 +5.8만)</span></td>
               <td><a class="ext-link primary" href="https://accommodation.myrealtrip.com/union/products/1742813?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립</a></td>
             </tr>
             <tr>
               <td>
                 <strong>샤터라즈 가토 킹덤 삿포로</strong>
-                <span class="subtext">삿포로 북부 스파리조트</span>
+                <span class="subtext">삿포로 북부 4성 리조트 (3박)</span>
               </td>
-              <td>
-                4.0성 · 9종 노천온천·대형 스파 · 삿포로역 무료셔틀 · 무료주차
-              </td>
-              <td>
-                마이리얼트립 · 스탠다드 트윈(금연) 25㎡ × 2실 (4인 조식)
-              </td>
-              <td>2/03까지 무료취소</td>
-              <td class="r num">366,184원</td>
+              <td>9종 천연온천 대형 스파 · 삿포로역 무료셔틀 · 무료주차</td>
+              <td>스탠다드 트윈(금연) 25㎡ × 2실 (마이리얼트립)</td>
+              <td>2/03~2/05 무료취소</td>
+              <td class="r num">2,062,636원</td>
               <td class="r num">2,197,104원</td>
               <td><a class="ext-link" href="https://accommodation.myrealtrip.com/union/products/1714284?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립</a></td>
             </tr>
             <tr>
               <td>
-                <strong>코코 호텔 치토세</strong>
-                <span class="subtext">치토세 시내 (공항 7분)</span>
+                <strong>호텔 몬테레이 에델호프 삿포로</strong>
+                <span class="subtext">삿포로 도심 4.5성 (2/8 월 1박)</span>
               </td>
-              <td>
-                34.2㎡ 넓은 화양실 트윈 · 공항·아웃렛 인접
-              </td>
-              <td>
-                하나투어 · Japanese style twin 34.22㎡ × 2실 (금연 · 조식)
-              </td>
-              <td>1/22까지 무료취소</td>
-              <td class="r num">300,473원</td>
-              <td class="r num">1,802,837원</td>
-              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=K86111&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
-            </tr>
-            <tr>
-              <td>
-                <strong>홀리데이 인 &amp; 스위트 오도리 IHG</strong>
-                <span class="subtext">삿포로 오도리 공원 도보 3분</span>
-              </td>
-              <td>
-                4.0성 · 전관 금연 · 관내 대욕장 · 눈축제장 인접
-              </td>
-              <td>
-                마이리얼트립 · 65㎡ 2침실 4싱글 스위트(294.8만) / 트윈 2실(327.2만)
-              </td>
-              <td>2/04까지 무료취소</td>
-              <td class="r num">491,409원~</td>
-              <td class="r num">2,948,452~3,272,242원</td>
-              <td><a class="ext-link" href="https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립</a></td>
+              <td>14층 카를로비 바리 천연온천 스파 · 전관 금연 · 도보 6분</td>
+              <td>SUPERIOR, TWIN BEDS × 2실 (하나투어)</td>
+              <td>2/03까지 무료취소</td>
+              <td class="r num"><span class="price-main">921,790원</span><span class="subtext">(2/8~9 1박 2실)</span></td>
+              <td class="r num">1,004,185원</td>
+              <td><a class="ext-link primary" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
             </tr>
             <tr>
               <td>
                 <strong>삿포로 엑셀 호텔 도큐</strong>
-                <span class="subtext">나카지마공원 · 스스키노 도보 8분</span>
+                <span class="subtext">스스키노 도보 8분 4성 (2/8 월 1박)</span>
               </td>
+              <td>넓은 트윈 객실 · 나카지마공원역 3분</td>
+              <td>Standard Twin Room 금연 × 2실 (하나투어/트립)</td>
+              <td>2/03까지 무료취소</td>
+              <td class="r num">919,331원<span class="subtext">(2/8~9 1박 2실)</span></td>
+              <td class="r num">992,386원<span class="subtext">(3박은 311.4만)</span></td>
+              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H05710&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
+            </tr>
+            <tr>
               <td>
-                4.0성 · 넓은 객실 · 2/8 월요일 1박 단독 예약 시 992,386원
+                <strong>마이스테이스 삿포로 아스펜</strong>
+                <span class="subtext">삿포로역 북구 도보 2분 4성 (2/8 월 1박)</span>
               </td>
+              <td>비에이 버스투어 집결지 바로 옆 · 다이마루 인접</td>
+              <td>STANDARD, TWIN BEDS × 2실 (하나투어)</td>
+              <td>1/07까지 무료취소</td>
+              <td class="r num">조식포함 전용</td>
+              <td class="r num"><span class="price-main">890,815원</span><span class="subtext">(2/8~9 1박 2실)</span></td>
+              <td><a class="ext-link" href="https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H28719&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2" target="_blank">하나투어</a></td>
+            </tr>
+            <tr>
               <td>
-                트립닷컴 · 스탠다드 뷰 트윈(금연) × 2실 (4인 조식)
+                <strong>홀리데이 인 &amp; 스위트 오도리 IHG</strong>
+                <span class="subtext">오도리 공원 도보 3분 4성 (3박)</span>
               </td>
-              <td>무료취소</td>
-              <td class="r num">519,056원</td>
-              <td class="r num">3,114,338원</td>
-              <td><a class="ext-link" href="https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR" target="_blank">트립닷컴</a></td>
+              <td>전관 금연 · 관내 대욕장 · 눈축제장·TV타워 인접</td>
+              <td>스위트 1실(286.9만) / 프리미엄 트윈 2실 (마이리얼트립)</td>
+              <td>2/04~2/05 무료취소</td>
+              <td class="r num">2,868,619원~</td>
+              <td class="r num">2,948,452~3,272,242원</td>
+              <td><a class="ext-link" href="https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false" target="_blank">마이리얼트립</a></td>
             </tr>
           </tbody>
         </table>
-      </div>
-    </section>
-
-    <section class="sec" id="htl-notes">
-      <div class="sec-head">
-        <h2 class="sec-title">출발 전 준비 및 현지 예약 체크사항</h2>
-        <span class="sec-caption">식당 사전 예약 · 면세 쇼핑 · 겨울 운전 준비</span>
-      </div>
-      <div class="grid-2">
-        <div class="card-plain">
-          <h4>미식 · 쇼핑 준비 팁</h4>
-          <ul class="clean-list">
-            <li><strong>스스키노 저녁 식당 예약:</strong> 눈축제 주간 스스키노의 대게 전문점(카니혼케·효세츠노몬·하나사키)과 예약제 양고기 징기스칸(시로쿠마·마츠오 징기스칸)은 출발 3~4주 전에 온라인으로 4인 좌석을 예약해 두면 대기 없이 식사할 수 있습니다.</li>
-            <li><strong>여권 실물 상시 휴대 (면세 쇼핑):</strong> 미츠이 아웃렛 기타히로시마, 다이마루 백화점(식품관·브랜드), 다누키코지 메가 돈키호테에서 면세(Tax-Free) 혜택을 받으려면 결제자 본인의 실물 여권이 필요합니다.</li>
-          </ul>
-        </div>
-        <div class="card-plain">
-          <h4>렌터카 · 방한 보행 준비물</h4>
-          <ul class="clean-list">
-            <li><strong>운전면허 서류 3종:</strong> 운전자 여권 + 한국 플라스틱 운전면허증 실물 + 제네바 협약 국제운전면허증(유효기간 1년)을 모두 지참해야 차량 인수가 가능합니다.</li>
-            <li><strong>치카호 지하보도 및 신발 아이젠:</strong> 삿포로역~오도리~스스키노 1.9km 구간은 난방 지하보도(치카호)로 연결됩니다. 지상 눈축제장과 오타루 운하 보행 시에는 탈부착형 신발 아이젠을 착용하면 안전합니다.</li>
-          </ul>
-        </div>
       </div>
     </section>
 
@@ -1351,20 +1431,21 @@
 </main>
 
 <script>
-const CHART_MAX = 3600000;
-const CASES_DATA = [{"id": "코스 1", "short_label": "코스 1 · 남부 2박 + 삿포로 도심 1박", "sub_label": "노보리베츠 온천 · 오타루 눈빛거리 · 도심 눈축제", "title": "코스 1 · 도마코마이 뉴 오지 2박 + 삿포로 몬테레이 에델호프(스파) 1박", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 6인승 시엔타 하이브리드 4WD 기준", "hotel_cost": 1619255, "car_cost": 300070, "drive_cost": 117648, "buffer_cost": 180000, "base_total": 2036973, "total": 2216973, "per_person": 554243, "buffer_detail": "현지 숙박세·온천 입탕세(약 3.0만) + 환율 변동분(5.0만) + 겨울 주유·주차 예비비(10.0만)", "option_note": "기내형 캐리어 위주 시 소형 SUV/하이브리드 4WD(22.1만)로 변경 가능(버퍼 포함 총 213.6만 원) · 후반 1박을 삿포로역 마이스테이스 아스펜 4성(89.1만)으로 구성 시 버퍼 포함 총 208.4만 원(소형 4WD 조합 시 200.3만 원)", "summary": "토·일요일 이틀은 공항·노보리베츠와 가까운 도마코마이에서 지옥계곡 유황온천과 오타루 눈빛거리 축제(2/6~13 야간 촛불 점등), 미츠이 아웃렛 쇼핑을 여유롭게 둘러보고, 월요일에는 삿포로 도심 스파 호텔(몬테레이 에델호프)에 투숙해 다이마루 백화점·다누키코지 쇼핑과 대게·징기스칸 저녁 식사, 오도리 눈축제 밤 산책을 차량 이동 없이 도보로 즐기는 일정입니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 & 다키모토칸 유황노천탕(1일차) · 오타루 운하 눈빛거리 촛불축제(2일차) · 삿포로 오도리 눈축제 & 스스키노 얼음축제 + 호텔 14층 천연온천 스파(3일차)", "gourmet": "도마코마이 북방조개·해산물 로바타야키(1일차) · 오타루 삼각시장 카이센동·초밥 & 르타오 치즈케이크(2일차) · 삿포로 스프카레 & 스스키노 대게 가이세키/징기스칸(3일차) · 신치토세 라멘도장(4일차)", "shopping": "오타루 사카이마치 오르골·유리공예(2일차) · 미츠이 아웃렛 기타히로시마 & 다이마루 백화점 식품관·메가 돈키호테 다누키코지 면세(3일차) · 신치토세 국내선 디저트관 로이스·롯카테이·옥수수빵(4일차)"}, "bookings": [{"step": "차량 예약 · 70시간(3일 요금)", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "2/6 14:00 인수 ~ 2/9 12:00 반납 · 4WD 지정 · 스노우타이어 · NOC 완전자차 포함 · 3열 폴딩 시 캐리어 4개와 쇼핑백 여유 수납", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "소형 SUV(22.1만) 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "숙소 1 · 전반 2박 (2/6 토 ~ 2/8 월)", "item": "그랜드 호텔 뉴 오지 도마코마이 (트윈 2실 · 4인 조식)", "spec": "TWIN GRAND WITH VIEWS × 2실 · 4인 조식 뷔페 · 평면 주차 무료", "cost": "615,070원", "links": [{"label": "하나투어 뉴 오지 2박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "부킹닷컴 확인", "url": "https://www.booking.com/searchresults.ko.html?ss=Grand%20Hotel%20New%20Oji%20Tomakomai&checkin=2027-02-06&checkout=2027-02-08&group_adults=4&no_rooms=2"}]}, {"step": "숙소 2 · 후반 1박 (2/8 월 ~ 2/9 화)", "item": "호텔 몬테레이 에델호프 삿포로 4.5성 (트윈 2실 · 4인 조식)", "spec": "SUPERIOR, TWIN BEDS × 2실 · 전관 금연 · 14층 천연온천 스파 · 2/03 16:00까지 무료취소", "cost": "1,004,185원", "links": [{"label": "하나투어 몬테레이 1박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "마이스테이스 아스펜(89.1만)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H28719&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}, {"label": "엑셀 호텔 도큐(99.2만)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H05710&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "주행경비 및 예비비 버퍼", "item": "HEP 4일 무제한 톨패스(6.73만) + 주유·주차(5.03만) + 버퍼(18.0만)", "spec": "사전 식당 예약 권장: 스스키노 대게(카니혼케/효세츠노몬) 또는 징기스칸(시로쿠마/마츠오) 2/8 월요일 저녁 좌석", "cost": "실비 11.8만 + 버퍼 18.0만", "links": [{"label": "다키모토칸 당일온천 안내", "url": "https://takimotokan.co.jp/ko/day_trip/", "primary": true}, {"label": "삿포로 눈축제 공식 안내", "url": "https://www.snowfes.com/"}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 도착 · 남부 유황온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 해산물 석식", "type": "spot", "dist": "도보 5분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 오타루 미식 · 눈빛거리 축제", "stops": [{"name": "뉴 오지 조식 출발", "sub": "08:40 도오 고속도로", "type": "spot", "dist": "85분 (95km)"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 스시 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공방 & 디저트", "type": "spot", "dist": "17:00 점등 관람"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 야경 & 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 아웃렛 쇼핑 · 도심 눈축제", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "35분 이동"}, {"name": "삿포로 스프카레 · 맥주원", "sub": "점심 & 클래식 생맥주", "type": "spot", "dist": "15:00 체크인"}, {"name": "다이마루 · 돈키호테", "sub": "식품관 · 면세 쇼핑", "type": "spot", "dist": "치카호 도보"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 & 대게·징기스칸", "type": "spot", "dist": "도보 복귀"}, {"name": "몬테레이 에델호프", "sub": "삿포로 도심 스파 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 도심 산책 · 공항 디저트 쇼핑 · 귀국", "stops": [{"name": "시계탑 · 오도리 산책", "sub": "조식 후 오전 산책", "type": "spot", "dist": "10:00 공항행 (45분)"}, {"name": "주유 · 오릭스 반납", "sub": "11:20 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 국내·국제선", "sub": "라멘도장 & 로이스·옥수수빵", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "신치토세 도착 · 노보리베츠 지옥계곡 유황 노천온천 · 해산물 석식", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡(지고쿠다니) 유황 증기 설경", "schedule": ["13:10 신치토세 공항 도착 후 14:00 오릭스 렌터카(시엔타 6인승 4WD + HEP 4일 고속도로 패스) 인수", "15:15 노보리베츠 지옥계곡 설경 산책로 관람 후 다이이치 다키모토칸 대욕장 당일 유황 노천온천 입욕", "18:30 도마코마이 그랜드 호텔 뉴 오지 체크인 후 인근 해산물 로바타야키(북방조개 버터구이·사시미·생맥주) 저녁 식사 및 이온/세이코마트 간식 쇼핑"], "day_sroad": [{"name": "인천 10:20 출발", "sub": "13:10 신치토세 도착", "type": "start", "dist": "셔틀 12분"}, {"name": "오릭스 렌터카", "sub": "시엔타 4WD · HEP 수령", "type": "spot", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 유황계곡 설경", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 노천탕", "sub": "지옥계곡 조망 유황천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 해산물 석식", "type": "spot", "dist": "차량 5분"}, {"name": "세이코마트 · 마트", "sub": "홋카이도 유제품 · 간식", "type": "spot", "dist": "도보 3분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "트윈 2실 · 무료주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "오타루 삼각시장 카이센동 · 오르골당 · 제29회 오타루 눈빛거리 축제", "photo": "images/otaru_canal.jpg", "caption": "2/6~2/13 기간 저녁 17시마다 촛불 부표가 켜지는 오타루 운하", "schedule": ["08:30 호텔 조식 뷔페 후 고속도로로 오타루 이동, 삼각시장(타키나미 식당) 또는 스시야도리에서 우니·연어알 카이센동과 초밥 점심", "13:30 사카이마치 거리 산책: 오타루 오르골당 본관, 키타이치 가라스관(유리공예 쇼핑), 르타오 본점 더블프로마쥬 & 키타카로 슈크림 티타임 (시간 여유 시 요이치 위스키 증류소 30분 왕복)", "17:00 제29회 오타루 눈빛거리 축제(운하 촛불 부표 & 구 테미야선 눈등롱 산책) 감상 및 석식 후 도마코마이 복귀"], "day_sroad": [{"name": "호텔 조식 · 출발", "sub": "08:40 도오 고속도로", "type": "start", "dist": "85분 (95km)"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 12분"}, {"name": "사카이마치 · 오르골당", "sub": "키타이치 유리공방 쇼핑", "type": "spot", "dist": "도보 4분"}, {"name": "르타오 본점 · 키타카로", "sub": "치즈케이크 & 디저트 구매", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 점등 야경", "type": "spot", "dist": "도보 6분"}, {"name": "오타루 창고 레스토랑", "sub": "현지 맥주 & 저녁 식사", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 복귀 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "미츠이 아웃렛 & 다이마루·돈키호테 쇼핑 · 오도리 눈축제 & 대게·징기스칸 만찬", "photo": "images/snow_festival.jpg", "caption": "제77회 삿포로 눈축제 오도리 공원 대설상 거리", "schedule": ["09:00 체크아웃 후 북상 길목에 있는 미츠이 아웃렛 파크 기타히로시마(몽벨·빔즈·유니클로·스포츠 브랜드 면세 쇼핑) 방문", "12:30 삿포로 시내 진입 후 오리지널 스프카레(가라쿠/스아게) 점심 & 삿포로 맥주박물관 시음 → 15:00 몬테레이 에델호프 체크인·지하주차", "16:00 삿포로역 다이마루 백화점 지하 식품관(스노우치즈·바움쿠헨) 쇼핑 → 치카호 지하보도로 오도리 눈축제 야간 라이트업 & 스스키노 얼음축제 관람 → 스스키노 대게 가이세키 또는 양고기 징기스칸 저녁 만찬 & 다누키코지 메가 돈키호테 면세 쇼핑 → 호텔 14층 천연온천 스파"], "day_sroad": [{"name": "뉴 오지 체크아웃", "sub": "09:00 북상 출발", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 브랜드 쇼핑", "type": "spot", "dist": "차량 35분"}, {"name": "스프카레 & 맥주박물관", "sub": "점심 식사 · 클래식 시음", "type": "spot", "dist": "차량 12분"}, {"name": "몬테레이 에델호프", "sub": "체크인 · 지하주차 입고", "type": "spot", "dist": "도보 6분"}, {"name": "다이마루 백화점", "sub": "지하 디저트 · 위스키 쇼핑", "type": "spot", "dist": "치카호 8분"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게/징기스칸 · 돈키호테", "type": "spot", "dist": "도보 10분"}, {"name": "몬테레이 14층 온천스파", "sub": "삿포로 도심 숙박 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "삿포로 시계탑 산책 · 신치토세 라멘도장 & 공항 디저트 쇼핑 · 14:40 귀국", "photo": "images/clock_tower.jpg", "caption": "몬테레이 호텔에서 도보 4분 거리인 삿포로 시계탑", "schedule": ["08:00 호텔 조식 후 삿포로 시계탑·오도리 공원 아침 산책 및 체크아웃(10:00 공항행 출발)", "11:10 치토세 IC 인근 주유소 풀주유 후 11:25 오릭스 신치토세점 차량 반납(70시간 이내 3일 과금) 및 무료 셔틀 이동", "11:50 신치토세 국내선 터미널 3층 홋카이도 라멘도장(에비소바 이치겐 등) 점심 & 2층 디저트관(로이스 생초콜릿·롯카테이 버터샌드·비에이 센카 옥수수빵·키노토야 치즈타르트) 마지막 쇼핑 후 국제선 수속 → 14:40 출발"], "day_sroad": [{"name": "몬테레이 조식", "sub": "08:00 4인 호텔 조식", "type": "start", "dist": "도보 4분"}, {"name": "삿포로 시계탑", "sub": "아침 설경 산책 · 퇴실", "type": "spot", "dist": "고속도로 45분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:25 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘도장", "sub": "국내선 3층 미소·새우라멘", "type": "spot", "dist": "에스컬레이터"}, {"name": "국내선 2층 디저트관", "sub": "로이스 · 롯카테이 · 옥수수빵", "type": "spot", "dist": "연결통로 6분"}, {"name": "국제선 출국 · 면세점", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 숙소 2실 (트윈 2베드 · 성인 4인 조식 · 금연)", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6(토) 10:20 출발 ~ 2/9(화) 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "전반 2박", "title": "2/6~8 그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실)", "detail": "트윈 침대 · 4인 조식 뷔페 포함 · 평면 주차 무료", "cost": 615070}, {"time": "후반 1박", "title": "2/8~9 호텔 몬테레이 에델호프 삿포로 4.5성 (SUPERIOR TWIN × 2실)", "detail": "전관 금연 · 4인 조식 · 14층 천연온천 스파 · 2/03까지 무료취소", "cost": 1004185}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + 고속도로 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "2/6 14:00 ~ 2/9 12:00 (70시간 = 3일 요금 · 36,758엔)", "cost": 300070}, {"time": "1일차 14:10", "title": "홋카이도 고속도로 4일 무제한 패스(HEP 7,700엔) + ETC 카드 대여(550엔)", "detail": "전 일정 고속도로 통행료 포함", "cost": 67348}, {"time": "2~3일차", "title": "오타루 주간·야간 주차(8,000원) + 몬테레이 도심 지하주차 1박(16,300원)", "detail": "미츠이 아웃렛 및 도마코마이 호텔 주차 무료", "cost": 24300}, {"time": "4일차 11:10", "title": "반납 직전 시엔타 하이브리드 풀주유 정산 (총 약 370km 주행)", "detail": "하이브리드 겨울 주유 실비", "cost": 26000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세·온천 입탕세 + 엔화 환율 변동 + 동절기 주유·주차 여유분", "detail": "현장 변수 대응을 위한 약 9% 여유 예산", "cost": 180000}]}]}, {"id": "코스 2", "short_label": "코스 2 · 대욕장 호텔 3박 연박", "sub_label": "3대 겨울축제(삿포로·오타루·시코츠호) · 아웃렛", "title": "코스 2 · 뉴 도마코마이 프린스 나고미(대욕장) 3박 연박 + 6인승 시엔타 4WD", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 6인승 시엔타 하이브리드 4WD 기준", "hotel_cost": 1413780, "car_cost": 300070, "drive_cost": 101348, "buffer_cost": 180000, "base_total": 1815198, "total": 1995198, "per_person": 498800, "buffer_detail": "현지 숙박세·입탕세(약 2.5만) + 환율 변동분(5.5만) + 동절기 주유·주차 예비비(10.0만)", "option_note": "짐이 단출할 경우 차량을 소형 SUV/하이브리드 4WD(22.1만)로 조정하면 실비 173.5만 원, 버퍼 포함 총 190.0만 원입니다.", "summary": "숙소를 옮기지 않고 매일 밤 인공온천 대욕장과 향토 조식 뷔페를 갖춘 프린스 호텔 나고미에 머물면서, 2027년 2월 같은 주간에 동시에 열리는 홋카이도 3대 겨울 축제(삿포로 눈축제 · 오타루 눈빛거리 축제 · 시코츠호 얼음축제)와 노보리베츠 유황온천, 미츠이 아웃렛·다누키코지 쇼핑을 모두 경험하는 일정입니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 유황천 & 시코츠호 얼음축제 라이트업(1일차) · 삿포로 오도리 눈축제 & 스스키노 얼음축제(2일차) · 오타루 운하 눈빛거리 축제(3일차) + 매일 밤 호텔 대욕장", "gourmet": "도마코마이 미나토 어시장 해물·이자카야(1·4일차) · 삿포로 스프카레 & 스스키노 징기스칸/대게 만찬(2일차) · 오타루 초밥거리 & 르타오 본점 디저트(3일차) · 신치토세 라멘도장(4일차)", "shopping": "다누키코지 메가 돈키호테 & 삿포로역 다이마루 백화점(2일차) · 미츠이 아웃렛 파크 기타히로시마 & 오타루 오르골·유리공방(3일차) · 이온몰 도마코마이 & 신치토세 디저트관(4일차)"}, "bookings": [{"step": "차량 예약 · 70시간(3일 요금)", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "2/6 14:00 ~ 2/9 12:00 · 4WD 지정 · 스노우타이어 · NOC 완전자차 포함 · 캐리어 4개 및 아웃렛 쇼핑짐 적재 여유", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "소형 SUV(22.1만) 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "숙소 예약 · 대욕장 호텔 3박 연박", "item": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실)", "spec": "트윈 2베드 · 4인 향토 조식 뷔페 · 관내 인공온천 대욕장 · 1/27 16:00까지 무료취소", "cost": "1,413,780원", "links": [{"label": "하나투어 나고미 3박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 호텔 치토세(180.3만)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=K86111&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "주행경비 · HEP 톨패스 + 유류 + 관광지 주차", "item": "HEP 4일 무제한 패스·ETC(6.73만) + 주유·주차(3.4만)", "spec": "고속도로 무제한 패스로 삿포로·오타루·노보리베츠 전 구간 추가 통행료 없이 이동", "cost": "101,348원", "links": [{"label": "HEP 고속도로 패스 안내", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}, {"step": "예비비 버퍼 · 현장 여유 예산", "item": "숙박세 + 엔화 환율 변동 + 동절기 주유·주차 예비비", "spec": "시코츠호 얼음축제 입장료(1인 1,000엔) 등 소액 현장 경비 및 환율 변동 대응 여유분", "cost": "180,000원", "links": [{"label": "시코츠호 얼음축제 안내", "url": "https://hyoutou-special.asia/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 노보리베츠 유황온천 & 시코츠호 얼음축제", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 & 당일 노천탕", "type": "spot", "dist": "50분 이동"}, {"name": "시코츠호 얼음축제", "sub": "16:30 푸른 얼음 라이트업", "type": "spot", "dist": "국도 30분"}, {"name": "프린스 호텔 나고미", "sub": "석식 · 대욕장 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 삿포로 눈축제 · 미식 · 도심 쇼핑", "stops": [{"name": "나고미 조식 출발", "sub": "08:40 도오 고속도로", "type": "spot", "dist": "55분 (65km)"}, {"name": "삿포로역 · 다이마루", "sub": "주차 · 스프카레 · 백화점", "type": "spot", "dist": "치카호 도보"}, {"name": "오도리 공원 눈축제", "sub": "대설상 관람", "type": "spot", "dist": "도보 8분"}, {"name": "스스키노 · 다누키코지", "sub": "대게/징기스칸 & 돈키호테", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 미츠이 아웃렛 & 오타루 눈빛거리 축제", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 오전 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 초밥 · 사카이마치", "sub": "카이센동 · 오르골 · 르타오", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "운하 촛불 부표 산책", "type": "spot", "dist": "고속도로 85분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 어시장 · 이온몰 쇼핑 · 공항 디저트 · 귀국", "stops": [{"name": "미나토 어시장 · 이온몰", "sub": "북방조개 · 마트 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 디저트 · 라멘", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "노보리베츠 지옥계곡 유황온천 & 시코츠호 얼음축제 야간 라이트업", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡 설경과 인근 시코츠호 얼음축제 연계 동선", "schedule": ["14:00 오릭스 신치토세점 시엔타 6인승 4WD 인수 후 도오 고속도로로 노보리베츠 지옥계곡 산책 및 당일 유황 노천온천 이용", "해 질 무렵(17:00경) 귀로 선상에 있는 치토세·시코츠호 얼음축제(효토 마츠리, 1/30~2/23 개최)에 들러 호숫물로 빚은 대형 얼음 터널 야간 라이트업 감상 (또는 노보리베츠 온천마을 저녁 후 바로 체크인)", "도마코마이 프린스 호텔 나고미 체크인, 로컬 해산물 이자카야 저녁 식사 및 호텔 대욕장 온천"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 시엔타 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황 화산계곡 산책", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 유황온천", "sub": "설경 노천탕 입욕", "type": "spot", "dist": "차량 50분"}, {"name": "시코츠호 얼음축제", "sub": "16:30~ 얼음기둥 라이트업", "type": "spot", "dist": "국도 30분"}, {"name": "도마코마이 해물 석식", "sub": "북방조개 · 사시미 정식", "type": "spot", "dist": "차량 5분"}, {"name": "프린스 호텔 나고미", "sub": "관내 대욕장 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "삿포로 오도리 눈축제 · 스스키노 미식 · 다이마루 & 다누키코지 쇼핑", "photo": "images/susukino.jpg", "caption": "스스키노 니카상 야경과 얼음조각 거리", "schedule": ["08:30 향토 조식 뷔페 식사 후 고속도로 55분 주행으로 삿포로역 북구 대형 주차장 입고", "삿포로 스프카레 점심 → 다이마루 백화점·스텔라 플레이스 쇼핑 → 치카호 지하보도로 이동해 오도리 공원 눈축제 대설상 관람", "저녁에는 스스키노 대게 전문점 또는 양고기 징기스칸 식사, 스스키노 얼음조각 야경과 다누키코지 메가 돈키호테 면세 쇼핑 후 복귀"], "day_sroad": [{"name": "나고미 조식 · 출발", "sub": "08:40 도오 고속도로", "type": "start", "dist": "55분 (65km)"}, {"name": "삿포로역 · 스프카레", "sub": "주차 입고 & 점심 식사", "type": "spot", "dist": "도보 5분"}, {"name": "다이마루 · 스텔라", "sub": "백화점 · 패션·식품관 쇼핑", "type": "spot", "dist": "치카호 8분"}, {"name": "오도리 공원 눈축제", "sub": "1~11초메 대설상 관람", "type": "spot", "dist": "도보 7분"}, {"name": "스스키노 만찬 · 얼음축제", "sub": "대게/징기스칸 & 야경", "type": "spot", "dist": "도보 4분"}, {"name": "다누키코지 돈키호테", "sub": "드럭스토어 면세 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 온천 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "미츠이 아웃렛 기타히로시마 쇼핑 & 오타루 미식 · 눈빛거리 야경", "photo": "images/otaru_canal.jpg", "caption": "오타루 운하 석조창고와 눈빛거리 축제 야경", "schedule": ["10:00 개장 시간에 맞춰 미츠이 아웃렛 파크 기타히로시마 방문(아웃도어·의류·잡화 면세 쇼핑 후 트렁크 보관)", "13:00 오타루 도착 후 스시야도리/삼각시장 카이센동·초밥 점심, 오르골당 본관·키타이치 유리공방·르타오 본점 디저트 투어", "17:00 오타루 운하 눈빛거리 축제 촛불 야경 감상 및 저녁 식사 후 도마코마이 복귀"], "day_sroad": [{"name": "나고미 조식 · 출발", "sub": "09:10 북상 출발", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 브랜드 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 스시야도리", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 8분"}, {"name": "오르골당 · 가라스관", "sub": "유리공예 · 오르골 쇼핑", "type": "spot", "dist": "도보 3분"}, {"name": "르타오 본점 카페", "sub": "더블프로마쥬 티타임", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 부표 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "이온몰 도마코마이 마트 쇼핑 · 공항 디저트관 · 14:40 직항 귀국", "photo": "images/beer_museum.jpg", "caption": "공항 25분 거리 동선으로 귀국일 오전 쇼핑까지 여유 있게 소화", "schedule": ["08:30 호텔 조식 및 체크아웃 후 인근 이온몰 도마코마이(유니클로·칼디·대형 식품매장) 마지막 장보기", "11:15 공항 인근 풀주유 및 11:30 오릭스 차량 반납(70시간 이내 3일 요금)", "12:00 신치토세 국내선 라멘도장 점심 및 2층 디저트 월드(로이스·롯카테이·삿포로 농학교·옥수수빵) 쇼핑 후 14:40 출국"], "day_sroad": [{"name": "나고미 조식 · 퇴실", "sub": "09:15 체크아웃", "type": "start", "dist": "차량 10분"}, {"name": "이온몰 도마코마이", "sub": "칼디 · 마트 식료품 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘도장", "sub": "국내선 3층 라멘 중식", "type": "spot", "dist": "2층 이동"}, {"name": "국내선 디저트 월드", "sub": "로이스 · 롯카테이 · 치즈타르트", "type": "spot", "dist": "연결통로"}, {"name": "국제선 탑승 · 출발", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 대욕장 호텔 3박 연박 (트윈 2실 · 4인 조식 · 1/27까지 무료취소)", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실 · 3박 · 4인 조식 뷔페)", "detail": "인공온천 대욕장 보유 · 2027.01.27 16:00까지 무료취소", "cost": 1413780}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + HEP 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "36,758엔 · 중형 캐리어 4개 및 쇼핑 수하물 적재", "cost": 300070}, {"time": "1일차 14:10", "title": "HEP 4일 무제한 고속도로 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "전 일정 고속도로 통행료 포함", "cost": 67348}, {"time": "2~3일차", "title": "삿포로·오타루 주간·야간 주차비", "detail": "호텔 숙박 주차 및 아웃렛·이온몰 주차 무료", "cost": 18000}, {"time": "4일차 11:15", "title": "반납 직전 시엔타 하이브리드 주유 정산", "detail": "총 약 370km 주행 유류비", "cost": 16000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세 + 엔화 환율 변동 + 동절기 주유·주차 여유분", "detail": "약 10% 현장 여유 예산", "cost": 180000}]}]}, {"id": "코스 3", "short_label": "코스 3 · 오타루 노천온천 리조트 3박", "sub_label": "숲속 노천온천 · 오타루 15분 · 삿포로 30분", "title": "코스 3 · 아사리 클라스 호텔 오타루(숲속 노천온천) 3박 + 6인승 시엔타 4WD", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 6인승 시엔타 하이브리드 4WD 기준", "hotel_cost": 1890150, "car_cost": 300070, "drive_cost": 79470, "buffer_cost": 200000, "base_total": 2269690, "total": 2469690, "per_person": 617423, "buffer_detail": "온천 입탕세·숙박세(약 3.5만) + 환율 변동분(5.5만) + 언덕 눈길 주유·도심 주차 예비비(11.0만)", "option_note": "소형 SUV/하이브리드 4WD(22.1만) 선택 시 버퍼 포함 총 238.9만 원이며, 삿포로 북부 4성 스파리조트 샤터라즈 가토 킹덤(219.7만)으로 구성 시 버퍼 포함 총 277.7만 원입니다.", "summary": "오타루 운하 15분·삿포로 도심 30분 거리의 숲속 천연 노천온천 리조트(아사리 클라스 호텔 오타루, 27㎡ 금연 트윈 2실)에 3박 머물며 짧은 이동 시간으로 여유를 높인 일정입니다. 눈 내리는 노천온천 휴양과 오타루 눈빛거리 축제, 요이치 위스키 증류소, 삿포로 눈축제와 시로이 코이비토 파크·백화점 쇼핑을 편안하게 아우릅니다.", "experience_matrix": {"festival_onsen": "리조트 숲속 천연 노천온천 매일 이용 · 오타루 운하 눈빛거리 촛불축제(2일차) · 삿포로 오도리 눈축제 & 스스키노 얼음축제(3일차) · 조잔케이 또는 시로이 코이비토 파크 일루미네이션", "gourmet": "삿포로 맥주원 징기스칸(1일차) · 오타루 삼각시장 카이센동·초밥 & 르타오 본점·요이치 위스키 시음(2일차) · 삿포로 스프카레 & 스스키노 대게 가이세키(3일차) · 신치토세 라멘도장(4일차)", "shopping": "미츠이 아웃렛 기타히로시마(1일차) · 오타루 오르골당·유리공방·요이치 증류소 한정 위스키(2일차) · 시로이 코이비토 파크·다이마루 백화점·다누키코지 돈키호테(3일차) · 공항 디저트관(4일차)"}, "bookings": [{"step": "숙소 예약 · 숲속 노천온천 리조트 3박", "item": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실)", "spec": "마이리얼트립 1실 945,075원 × 2실 · 싱글베드 2개 · 4인 조식 · 천연 노천온천·실내수영장 · 무료주차 · 2/03까지 무료취소", "cost": "1,890,150원", "links": [{"label": "마이리얼트립 아사리 클라스", "url": "https://accommodation.myrealtrip.com/union/products/1742813?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false", "primary": true}, {"label": "샤터라즈 가토 킹덤 4성", "url": "https://accommodation.myrealtrip.com/union/products/1714284?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}]}, {"step": "차량 예약 · 70시간(3일 요금)", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "아사리 온천 언덕 구간 주행에 안정적인 4WD 지정 · 스노우타이어 · NOC 완전자차 포함", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "소형 SUV(22.1만) 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "주행경비 · 구간 실비 ETC 통행료 + 주유 + 주차", "item": "ETC 카드 대여·실비 통행료(4.55만) + 주유·주차(3.4만)", "spec": "아사리↔오타루(15분)·삿포로(30분) 단거리 동선이라 총 주행거리가 약 260km로 짧고 주행 피로가 적습니다.", "cost": "79,470원", "links": [{"label": "오타루 눈빛거리 안내", "url": "http://yukiakarinomichi.org/", "primary": true}]}, {"step": "예비비 버퍼 · 현장 여유 예산", "item": "온천 입탕세·숙박세 + 환율 변동 + 동절기 예비비", "spec": "온천 리조트 현장 입탕세(1인 1박 150엔) 및 겨울 주행 여유분 반영", "cost": "200,000원", "links": [{"label": "요이치 증류소 공식 안내", "url": "https://www.nikka.com/distilleries/yoichi/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 아웃렛 쇼핑 · 맥주원 · 숲속 노천온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 30분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "차량 30분"}, {"name": "삿포로 맥주원", "sub": "붉은벽돌 양조장 · 징기스칸", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "숲속 노천온천 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 요이치 증류소 · 오타루 미식 · 눈빛거리 야경", "stops": [{"name": "요이치 위스키 증류소", "sub": "설경 투어 · 위스키 샵", "type": "spot", "dist": "고속도로 25분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공예 · 치즈케이크", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 산책 · 석식", "type": "spot", "dist": "차량 15분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 시로이 코이비토 · 삿포로 눈축제 · 대게 만찬", "stops": [{"name": "시로이 코이비토 파크", "sub": "한정 과자 · 정원 설경", "type": "spot", "dist": "차량 20분"}, {"name": "다이마루 · 스프카레", "sub": "백화점 쇼핑 & 점심", "type": "spot", "dist": "치카호 도보"}, {"name": "오도리 공원 눈축제", "sub": "대설상 라이트업", "type": "spot", "dist": "도보 8분"}, {"name": "스스키노 · 돈키호테", "sub": "대게 만찬 · 면세 쇼핑", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 리조트 조식 · 공항 디저트 쇼핑 · 귀국", "stops": [{"name": "리조트 조식 · 퇴실", "sub": "09:30 공항행 출발", "type": "spot", "dist": "고속도로 65분"}, {"name": "주유 · 오릭스 반납", "sub": "11:20 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "미츠이 아웃렛 쇼핑 · 삿포로 맥주원 징기스칸 · 숲속 노천온천", "photo": "images/beer_museum.jpg", "caption": "붉은 벽돌 양조장에서 생맥주와 징기스칸을 즐길 수 있는 삿포로 맥주원", "schedule": ["14:00 시엔타 6인승 4WD(ETC 카드 장착) 인수 후 공항 30분 거리의 미츠이 아웃렛 파크 기타히로시마 쇼핑", "17:00 삿포로 맥주박물관·맥주원(가든 그릴/케셀홀)에서 삿포로 클래식 생맥주와 양고기 징기스칸 저녁 식사", "고속도로 35분 이동해 오타루 아사리 클라스 리조트(27㎡ 금연 트윈 2실) 체크인 및 숲속 천연 노천온천 입욕"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 시엔타 4WD 인수", "type": "start", "dist": "고속도로 30분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 면세 쇼핑", "type": "spot", "dist": "차량 30분"}, {"name": "삿포로 맥주박물관", "sub": "양조장 포토존", "type": "spot", "dist": "관내 이동"}, {"name": "삿포로 맥주원 석식", "sub": "징기스칸 & 생맥주", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 체크인", "sub": "27㎡ 금연 트윈 2실", "type": "spot", "dist": "관내 온천동"}, {"name": "숲속 천연 노천온천", "sub": "설경 노천탕 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "요이치 위스키 증류소 · 오타루 카이센동 & 디저트 · 눈빛거리 축제", "photo": "images/yoichi.jpg", "caption": "스코틀랜드풍 석조 건조장이 보존된 닛카 요이치 위스키 증류소", "schedule": ["09:30 리조트 출발 → 닛카 요이치 위스키 증류소 박물관 관람 및 증류소 한정 위스키·기념품 구매", "12:30 오타루 삼각시장/스시야도리 해산물 덮밥·초밥 점심 후 오르골당 본관·키타이치 유리공방·르타오 본점 산책", "17:00 오타루 운하 눈빛거리 축제(촛불 부표 야경) 감상 후 차로 15분 거리인 리조트 복귀 및 노천온천"], "day_sroad": [{"name": "리조트 조식 · 출발", "sub": "09:30 서부 이동", "type": "start", "dist": "고속도로 30분"}, {"name": "요이치 위스키 증류소", "sub": "박물관 · 한정 위스키 샵", "type": "spot", "dist": "고속도로 25분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 유리공방", "sub": "사카이마치 공예 쇼핑", "type": "spot", "dist": "도보 4분"}, {"name": "르타오 본점 · 롯카테이", "sub": "치즈케이크 & 간식 쇼핑", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 야경 · 석식", "type": "spot", "dist": "차량 15분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "시로이 코이비토 파크 · 다이마루 백화점 · 삿포로 눈축제 & 대게 만찬", "photo": "images/snow_festival.jpg", "caption": "아사리IC에서 삿포로 시내까지 고속도로 30분 연결", "schedule": ["09:30 고속도로 25분 거리의 시로이 코이비토 파크(초콜릿 팩토리 투어 & 한정 기프트 쇼핑) 방문", "12:30 삿포로역 진입 후 스프카레 점심 & 다이마루 백화점 지하 식품관 쇼핑 → 치카호 도보로 오도리 공원 눈축제 관람", "18:00 스스키노 대게 가이세키 저녁 만찬 & 얼음조각 거리 · 다누키코지 돈키호테 면세 쇼핑 후 리조트 복귀(35분)"], "day_sroad": [{"name": "리조트 조식 · 출발", "sub": "09:30 아사리IC", "type": "start", "dist": "고속도로 25분"}, {"name": "시로이 코이비토 파크", "sub": "정원 설경 · 기프트 샵", "type": "spot", "dist": "차량 20분"}, {"name": "삿포로역 · 다이마루", "sub": "스프카레 중식 · 백화점", "type": "spot", "dist": "치카호 8분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 라이트업 관람", "type": "spot", "dist": "도보 7분"}, {"name": "스스키노 대게 · 얼음축제", "sub": "대게 만찬 · 야경 산책", "type": "spot", "dist": "도보 4분"}, {"name": "다누키코지 돈키호테", "sub": "드럭스토어 면세 쇼핑", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "리조트 조식 · 신치토세 라멘도장 & 공항 디저트 쇼핑 · 14:40 귀국", "photo": "images/jozankei.jpg", "caption": "아침 설경 감상 후 고속도로 직통 65분으로 신치토세 이동", "schedule": ["08:00 리조트 조식 및 아침 노천온천 후 09:30 신치토세 공항 방면 고속도로 출발", "11:05 치토세 IC 풀주유 및 11:20 오릭스 반납 완료", "11:50 신치토세 국내선 라멘도장 점심 및 2층 디저트 월드 쇼핑 후 14:40 인천행 직항 탑승"], "day_sroad": [{"name": "리조트 조식 · 퇴실", "sub": "09:30 아사리IC 출발", "type": "start", "dist": "고속도로 65분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:20 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘도장", "sub": "국내선 3층 점심 식사", "type": "spot", "dist": "2층 이동"}, {"name": "국내선 디저트 월드", "sub": "로이스 · 롯카테이 · 옥수수빵", "type": "spot", "dist": "연결통로"}, {"name": "국제선 수속 · 면세점", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 숲속 노천온천 리조트 3박 (트윈 2실 · 4인 조식 · 2/03까지 무료취소)", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실 · 3박 · 4인 조식)", "detail": "마이리얼트립 1실 945,075원 × 2실 · 천연 노천온천 · 무료주차", "cost": 1890150}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + 실비 ETC 톨비 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "36,758엔 · 70시간(3일 요금)", "cost": 300070}, {"time": "전 일정 톨비", "title": "ETC 카드 대여(550엔) + 공항↔아사리·삿포로·오타루·요이치 실비 통행료", "detail": "단거리 위주 실비 정산", "cost": 45470}, {"time": "2~4일차", "title": "오타루·삿포로 주차비(1.4만) + 반납 풀주유(약 260km 주행 · 2.0만)", "detail": "리조트 3박 및 아웃렛 주차 무료", "cost": 34000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "온천 입탕세·숙박세 + 환율 변동 + 눈길 주유·주차 여유분", "detail": "약 9% 현장 여유 예산", "cost": 200000}]}]}, {"id": "코스 4", "short_label": "코스 4 · 도마코마이 시티호텔 3박", "sub_label": "미식·쇼핑 예산 여유 확보형 · 무료 평면주차", "title": "코스 4 · 그랜드 호텔 뉴 오지 도마코마이 3박 연박 + 소형 SUV/하이브리드 4WD", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 소형 SUV/하이브리드 4WD 기준", "hotel_cost": 905516, "car_cost": 221498, "drive_cost": 99348, "buffer_cost": 150000, "base_total": 1226362, "total": 1376362, "per_person": 344091, "buffer_detail": "홋카이도 숙박세(약 2.0만) + 환율 변동분(4.0만) + 동절기 주유·주차 예비비(9.0만)", "option_note": "중형 캐리어 4개 및 쇼핑 수하물 여유를 원할 경우 6인승 시엔타 하이브리드 4WD(+7.9만)로 변경 가능하며, 버퍼 포함 총 145.5만 원입니다.", "summary": "고정 경비(숙소·차량) 비중을 낮추는 대신 대게 가이세키·성게알 카이센동·위스키·아웃렛 쇼핑 등 현지 미식과 쇼핑 예산을 가장 풍성하게 배분할 수 있는 연박 일정입니다. 공항 25분·노보리베츠 40분·삿포로 55분 거리의 정통 시티호텔(트윈 2실·4인 조식·평면 주차 무료)을 거점으로 3대 겨울축제와 온천, 쇼핑 스폿을 모두 둘러봅니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 & 다키모토칸 유황노천탕(1일차) · 삿포로 오도리 눈축제 & 스스키노 얼음축제(2일차) · 오타루 운하 눈빛거리 축제(3일차)", "gourmet": "도마코마이 미나토 어시장 북방조개·해물덮밥 & 로바타야키(1·4일차) · 삿포로 스프카레 & 스스키노 특선 대게/징기스칸(2일차) · 오타루 삼각시장 카이센동 & 르타오 본점(3일차)", "shopping": "삿포로 다이마루 백화점 & 다누키코지 메가 돈키호테(2일차) · 미츠이 아웃렛 기타히로시마 & 오타루 오르골·유리공방(3일차) · 이온몰 도마코마이 & 신치토세 디저트관(4일차)"}, "bookings": [{"step": "차량 예약 · 70시간(3일 요금)", "item": "오릭스 Fit Hybrid 또는 Rocky 소형SUV 4WD (27,133엔)", "spec": "2/6 14:00 ~ 2/9 12:00 · 4WD 지정 · 스노우타이어 · NOC 완전자차 포함 (6인승 시엔타 변경 시 30.0만)", "cost": "221,498원", "links": [{"label": "타비라이 소형 4WD 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "6인승 시엔타(30.0만)", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "숙소 예약 · 시티호텔 3박 연박", "item": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실)", "spec": "트윈 2베드 · 4인 조식 뷔페 포함 · 3박 야외 평면 주차 무료 (대안: 코코 호텔 도마코마이 91.3만)", "cost": "905,516원", "links": [{"label": "하나투어 뉴 오지 3박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 도마코마이 3박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "주행경비 · HEP 무제한 패스 + 유류 + 주차", "item": "HEP 4일권·ETC(6.73만) + 하이브리드 주유·주차(3.2만)", "spec": "소형 차체는 전고 1.55m 이하라 삿포로 시내 타워주차장 입고도 자유롭습니다.", "cost": "99,348원", "links": [{"label": "HEP 고속도로 패스 안내", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}, {"step": "예비비 버퍼 · 현장 여유 예산", "item": "숙박세 + 엔화 환율 변동 + 동절기 주유·주차 예비비", "spec": "실측 고정비 대비 약 12% 안전 버퍼 반영", "cost": "150,000원", "links": [{"label": "삿포로 눈축제 안내", "url": "https://www.snowfes.com/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 노보리베츠 지옥계곡 유황온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 석식", "sub": "북방조개 · 해산물 요리", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "무료 평면주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 삿포로 눈축제 · 대게 만찬 · 도심 쇼핑", "stops": [{"name": "뉴 오지 조식 출발", "sub": "08:40 도오 고속도로", "type": "spot", "dist": "55분 (65km)"}, {"name": "삿포로역 · 다이마루", "sub": "스프카레 & 백화점 쇼핑", "type": "spot", "dist": "치카호 도보"}, {"name": "오도리 공원 눈축제", "sub": "대설상 관람", "type": "spot", "dist": "도보 8분"}, {"name": "스스키노 · 돈키호테", "sub": "대게 만찬 & 면세 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 미츠이 아웃렛 · 오타루 미식 · 눈빛거리 축제", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 오르골 · 르타오", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "운하 촛불 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 어시장/이온몰 · 공항 디저트 쇼핑 · 귀국", "stops": [{"name": "이온몰 도마코마이", "sub": "조식 후 마트 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "노보리베츠 지옥계곡 설경 산책 · 다키모토칸 유황온천 · 해산물 석식", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡 유황 화산 설경", "schedule": ["14:00 오릭스 4WD 차량 및 HEP 고속도로 패스 인수 후 노보리베츠 지옥계곡 직행", "지옥계곡 설경 산책 및 다이이치 다키모토칸 대욕장 당일 유황 노천온천 이용", "도마코마이 그랜드 호텔 뉴 오지 체크인 후 북방조개·회·구이 전문 이자카야 석식"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 오릭스 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 설경 산책로", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 노천탕", "sub": "당일 유황온천 입욕", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 사시미 석식", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "트윈 2실 · 무료주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "삿포로 눈축제 · 스스키노 대게/징기스칸 만찬 · 다이마루 & 돈키호테 쇼핑", "photo": "images/snow_festival.jpg", "caption": "삿포로 오도리 공원 눈축제 행사장", "schedule": ["08:30 호텔 조식 후 도오 고속도로(55분)로 삿포로 도심 진입 및 주차", "스프카레 점심, 다이마루 백화점·스텔라 플레이스 쇼핑, 오도리 공원 눈축제 대설상 관람", "스스키노 대게 가이세키(또는 징기스칸) 만찬 및 스스키노 얼음축제·다누키코지 돈키호테 쇼핑 후 복귀"], "day_sroad": [{"name": "뉴 오지 조식 · 출발", "sub": "08:40 도오 고속도로", "type": "start", "dist": "55분 (65km)"}, {"name": "삿포로역 · 스프카레", "sub": "주차 입고 & 중식", "type": "spot", "dist": "도보 5분"}, {"name": "다이마루 · 스텔라", "sub": "백화점 · 지하 식품관", "type": "spot", "dist": "치카호 8분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 관람", "type": "spot", "dist": "도보 7분"}, {"name": "스스키노 만찬 · 얼음축제", "sub": "대게 가이세키 & 야경", "type": "spot", "dist": "도보 4분"}, {"name": "다누키코지 돈키호테", "sub": "면세 드럭스토어 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "무료주차 복귀 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "미츠이 아웃렛 쇼핑 · 오타루 카이센동 & 디저트 · 눈빛거리 축제 야경", "photo": "images/otaru_canal.jpg", "caption": "저녁 촛불 부표가 켜지는 오타루 운하", "schedule": ["오전 미츠이 아웃렛 파크 기타히로시마 브랜드 면세 쇼핑", "오타루 이동 후 삼각시장 카이센동·초밥 점심, 사카이마치 오르골당·유리공방·르타오 본점 티타임", "17:00 오타루 운하 눈빛거리 축제 관람 및 저녁 식사 후 복귀"], "day_sroad": [{"name": "뉴 오지 조식 · 출발", "sub": "09:10 북상 출발", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공방 · 디저트", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 숙박 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "이온몰 도마코마이 쇼핑 · 신치토세 라멘도장 & 디저트관 · 14:40 귀국", "photo": "images/beer_museum.jpg", "caption": "공항 25분 거리 동선으로 여유 있는 귀국일 오전 일정", "schedule": ["호텔 조식 후 이온몰 도마코마이 식품·잡화 쇼핑, 국도 25분 이동 후 11:30 차량 반납", "신치토세 국내선 라멘도장 점심 및 디저트 월드(로이스·롯카테이·옥수수빵) 쇼핑 후 14:40 출국"], "day_sroad": [{"name": "뉴 오지 조식 · 퇴실", "sub": "09:15 체크아웃", "type": "start", "dist": "차량 10분"}, {"name": "이온몰 도마코마이", "sub": "마트 · 드럭스토어 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "라멘 중식 · 로이스 쇼핑", "type": "spot", "dist": "연결통로"}, {"name": "국제선 출국 · 탑승", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 시티호텔 3박 연박 (트윈 2실 · 4인 조식)", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실 · 3박)", "detail": "트윈 2베드 · 4인 조식 뷔페 포함 · 평면 주차 무료", "cost": 905516}]}, {"group": "현장 교통 · 소형 SUV/하이브리드 4WD + HEP 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC 완전자차 (27,133엔)", "detail": "70시간(3일 요금)", "cost": 221498}, {"time": "1일차 14:10", "title": "HEP 4일 무제한 고속도로 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "전 구간 고속도로 통행료 포함", "cost": 67348}, {"time": "2~4일차", "title": "삿포로·오타루 주차비(1.8만) + 하이브리드 주유 정산(1.4만)", "detail": "호텔 3박 및 아웃렛·이온몰 주차 무료", "cost": 32000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세 + 환율 변동 + 동절기 주유·주차 여유분", "detail": "약 12% 현장 여유 예산", "cost": 150000}]}]}, {"id": "코스 5", "short_label": "코스 5 · 삿포로 오도리 도심 3박", "sub_label": "오도리 공원 도보 3분 · 도심 백화점·스스키노 중심", "title": "코스 5 · 홀리데이 인 & 스위트 삿포로 오도리 공원 IHG 3박 연박 + 소형 4WD", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 소형 SUV/하이브리드 4WD 기준", "hotel_cost": 2948452, "car_cost": 221498, "drive_cost": 148248, "buffer_cost": 250000, "base_total": 3318198, "total": 3568198, "per_person": 892050, "buffer_detail": "삿포로 숙박세(약 4.9만) + 도심 제휴 주차 만차 시 외부 주차 차액 + 환율 변동 여유분", "option_note": "독립 트윈 2실(엑셀 호텔 도큐 311.4만 / 홀리데이 인 프리미엄 트윈 327.2만)로 구성 시 버퍼 포함 373만~389만 원이며, 차량 대신 JR 쾌속 에어포트 + 1일 투어 이용도 가능합니다.", "summary": "첫날부터 오도리 눈축제 행사장 바로 옆 도심 4성 호텔(관내 대욕장 보유)에 3박 연박하며, 매일 저녁 스스키노 맛집과 다누키코지·백화점 쇼핑가를 걸어서 오가고 낮에는 오타루와 노보리베츠 온천을 다녀오는 도심 중심 일정입니다.", "experience_matrix": {"festival_onsen": "오도리 공원 눈축제 & 스스키노 얼음축제 매일 도보 관람 · 오타루 운하 눈빛거리 축제(2일차) · 노보리베츠 지옥계곡 유황노천탕(3일차) + 호텔 대욕장", "gourmet": "스스키노 징기스칸 & 니조시장 카이센동 · 오타루 초밥거리 & 르타오 본점 · 삿포로 스프카레 & 스스키노 대게 가이세키 · 신치토세 라멘도장", "shopping": "다누키코지 메가 돈키호테 & 파르코(PARCO) · 오타루 사카이마치 공예거리 · 다이마루 백화점 삿포로점 & 미츠이 아웃렛 · 신치토세 디저트관"}, "bookings": [{"step": "숙소 예약 · 오도리 공원 도심 4성 3박", "item": "홀리데이 인 & 스위트 삿포로 오도리 공원 IHG", "spec": "65㎡ 독립 2침실 싱글베드 4개 복층스위트(294.8만) 또는 프리미엄 트윈 2실(327.2만) · 4인 조식 · 대욕장 · 2/04까지 무료취소", "cost": "2,948,452원", "links": [{"label": "마이리얼트립(4싱글 스위트)", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=4&childCount=0&isDomestic=false", "primary": true}, {"label": "마이리얼트립(트윈 2실)", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}, {"label": "트립닷컴 엑셀 도큐(311.4만)", "url": "https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR"}]}, {"step": "차량 · 주행경비 · 예비비 버퍼", "item": "오릭스 소형 4WD(22.15만) + 주행·도심주차3박(14.82만) + 버퍼(25.0만)", "spec": "도심 3박 주차비(약 4.9만) 및 눈축제 기간 주변 주차장 이용 여유분 반영", "cost": "교통 37.0만 + 버퍼 25.0만", "links": [{"label": "타비라이 소형 4WD 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 도심 체크인 · 스스키노 징기스칸 · 얼음축제", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 4WD 인수", "type": "start", "dist": "고속도로 50분"}, {"name": "홀리데이 인 오도리", "sub": "체크인 · 도심 주차", "type": "spot", "dist": "도보 5분"}, {"name": "스스키노 · 다누키코지", "sub": "징기스칸 · 얼음축제 · 돈키호테", "type": "spot", "dist": "도보 5분"}, {"name": "홀리데이 인 오도리", "sub": "관내 대욕장 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 오타루 미식 · 눈빛거리 축제 · 오도리 눈축제", "stops": [{"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공방 · 디저트", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 야경 산책", "type": "spot", "dist": "고속도로 45분"}, {"name": "오도리 공원 눈축제", "sub": "호텔 앞 야간 산책", "type": "spot", "dist": "도보 3분"}, {"name": "홀리데이 인 오도리", "sub": "삿포로 도심 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 노보리베츠 온천 · 다이마루 쇼핑 · 대게 만찬", "stops": [{"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 75분"}, {"name": "다이마루 · 스텔라", "sub": "백화점 · 지하 식품관", "type": "spot", "dist": "치카호 10분"}, {"name": "스스키노 대게 만찬", "sub": "대게 가이세키 저녁", "type": "spot", "dist": "도보 6분"}, {"name": "홀리데이 인 오도리", "sub": "삿포로 도심 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 니조시장/시계탑 · 공항 디저트관 · 귀국", "stops": [{"name": "시계탑 · 오도리 산책", "sub": "조식 후 아침 산책", "type": "spot", "dist": "고속도로 45분"}, {"name": "주유 · 오릭스 반납", "sub": "11:25 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "삿포로 도심 체크인 · 스스키노 징기스칸 · 얼음축제 & 다누키코지 쇼핑", "photo": "images/susukino.jpg", "caption": "호텔 도보권인 스스키노 거리와 다누키코지 아케이드", "schedule": ["14:00 차량 인수 후 도오 고속도로로 삿포로 오도리 공원 옆 홀리데이 인 IHG 체크인", "걸어서 스스키노 양고기 징기스칸 저녁 식사, 스스키노 얼음축제 관람 및 다누키코지 메가 돈키호테 면세 쇼핑"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 오릭스 4WD 인수", "type": "start", "dist": "고속도로 50분"}, {"name": "홀리데이 인 오도리", "sub": "체크인 · 주차 입고", "type": "spot", "dist": "도보 6분"}, {"name": "스스키노 징기스칸", "sub": "양고기 숯불구이 석식", "type": "spot", "dist": "도보 3분"}, {"name": "스스키노 얼음축제", "sub": "얼음조각 거리 산책", "type": "spot", "dist": "도보 4분"}, {"name": "다누키코지 돈키호테", "sub": "드럭스토어 면세 쇼핑", "type": "spot", "dist": "도보 5분"}, {"name": "홀리데이 인 오도리", "sub": "관내 대욕장 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "오타루 카이센동 & 디저트 · 눈빛거리 축제 · 오도리 눈축제 야간 산책", "photo": "images/otaru_canal.jpg", "caption": "삿포로 도심에서 고속도로 편도 45분 거리인 오타루 운하", "schedule": ["호텔 조식 후 오타루 이동(45분), 삼각시장 카이센동 점심 및 사카이마치 오르골당·유리공방·르타오 본점 산책", "17:00 오타루 운하 눈빛거리 촛불 점등 감상 후 삿포로 복귀, 호텔 앞 오도리 눈축제 대설상 야간 라이트업 산책"], "day_sroad": [{"name": "호텔 조식 · 출발", "sub": "09:15 삿포로북IC", "type": "start", "dist": "고속도로 45분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공예 · 디저트 쇼핑", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 부표 야경", "type": "spot", "dist": "고속도로 45분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 야간 라이트업", "type": "spot", "dist": "도보 3분"}, {"name": "홀리데이 인 오도리", "sub": "도심 연박 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "노보리베츠 지옥계곡 유황온천 · 다이마루 백화점 쇼핑 · 대게 만찬", "photo": "images/noboribetsu.jpg", "caption": "당일 드라이브로 다녀오는 노보리베츠 지옥계곡 유황온천", "schedule": ["오전 도오 고속도로(75분)로 노보리베츠 지옥계곡 산책 및 다키모토칸 유황 노천온천 입욕", "오후 삿포로 복귀 후 다이마루 백화점·스텔라 플레이스 쇼핑, 마지막 밤 스스키노 대게 가이세키 저녁 만찬"], "day_sroad": [{"name": "호텔 조식 · 출발", "sub": "08:40 남부 고속도로", "type": "start", "dist": "고속도로 75분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 75분"}, {"name": "삿포로 스프카레", "sub": "시내 복귀 후 중식", "type": "spot", "dist": "도보 6분"}, {"name": "다이마루 · 스텔라", "sub": "백화점 · 지하 식품관 쇼핑", "type": "spot", "dist": "치카호 10분"}, {"name": "스스키노 대게 만찬", "sub": "마지막 밤 대게 가이세키", "type": "spot", "dist": "도보 6분"}, {"name": "홀리데이 인 오도리", "sub": "도심 연박 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "오도리·시계탑 아침 산책 · 공항 라멘도장 & 디저트관 · 14:40 귀국", "photo": "images/snow_festival.jpg", "caption": "오도리 공원 아침 산책 후 신치토세 공항 이동", "schedule": ["조식 후 오도리 공원·시계탑 산책 → 10:00 출발 → 11:25 주유 및 차량 반납", "신치토세 국내선 라멘도장 점심 및 디저트 월드 쇼핑 후 14:40 인천행 탑승"], "day_sroad": [{"name": "호텔 조식 · 산책", "sub": "오도리 · 시계탑", "type": "start", "dist": "고속도로 45분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:25 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "라멘도장 · 로이스 · 롯카테이", "type": "spot", "dist": "연결통로"}, {"name": "국제선 수속 · 출발", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 오도리 도심 4성 3박 연박 (2/04까지 무료취소)", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "홀리데이 인 & 스위트 삿포로 오도리 공원 IHG (65㎡ 2침실 4싱글 스위트 · 4인 조식)", "detail": "마이리얼트립 2/04까지 무료취소 · 트윈 2실 선택 시 3,272,242원", "cost": 2948452}]}, {"group": "현장 교통 · 소형 4WD + HEP 패스 + 유류비 + 도심 3박 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC + HEP 4일권·ETC", "detail": "27,133엔(221,498원) + 8,250엔(67,348원)", "cost": 288846}, {"time": "1~3일차", "title": "삿포로 도심 호텔 주차 3박(48,900원) + 오타루 주차(6,000원)", "detail": "1박 2,000엔 기준", "cost": 54900}, {"time": "4일차 11:15", "title": "반납 직전 주유 정산 (약 350km 주행)", "detail": "하이브리드 주유 실비", "cost": 26000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "삿포로 숙박세 + 도심 외부 주차 차액 + 환율 변동 여유분", "detail": "약 7.5% 현장 여유 예산", "cost": 250000}]}]}];
+const CHART_MAX = 3800000;
+const CASES_DATA = [{"id": "코스 1", "short_label": "코스 1 · 남부 2박 + 삿포로 도심 1박", "sub_label": "노보리베츠 · 오타루 · 비에이 버스투어 · 도심 스파", "title": "코스 1 · 도마코마이 뉴 오지 2박 + 삿포로 몬테레이 에델호프(스파) 1박 + 비에이 버스투어", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 트윈 2실(룸온리 기본) · 시엔타 6인승 4WD", "hotel_cost": 1502699, "car_cost": 300070, "tour_cost": 260000, "drive_cost": 125648, "buffer_cost": 180000, "base_total": 2188417, "total": 2368417, "per_person": 592104, "gmaps_url": "https://www.google.com/maps/dir/New+Chitose+Airport/Noboribetsu+Jigokudani/Grand+Hotel+New+Oji/Mitsui+Outlet+Park+Sapporo+Kitahiroshima/Otaru+Canal/Hotel+Monterey+Edelhof+Sapporo/Biei+Station/", "buffer_detail": "현지 숙박세·온천 입탕세(약 3.0만) + 환율 변동분(5.0만) + 겨울 주유·주차 예비비(10.0만)", "option_note": "숙소 4인 조식 포함으로 선택 시 +116,556원(버퍼 포함 총 2,484,973원) · 차량을 소형 SUV/하이브리드 4WD(22.1만)로 선택 시 버퍼 포함 총 2,289,845원입니다.", "summary": "1·2일차는 공항·노보리베츠와 가까운 도마코마이에서 유황 노천온천과 미츠이 아웃렛, 오타루 눈빛거리 축제를 전용 렌터카로 여유롭게 돌고, 3일차 월요일에는 장거리 눈길 운전 대신 마이리얼트립 비에이·후라노 일일 버스투어(07:50 삿포로역 출발 ~ 18:45 스스키노 하차)를 이용한 뒤 삿포로 도심 4.5성 스파 호텔에 투숙해 대게 만찬과 눈축제 밤 산책, 다음 날 아침 니조시장 카이센동까지 즐기는 동선입니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 & 다키모토칸 유황노천탕(1일차) · 오타루 운하 눈빛거리 축제(2일차) · 비에이 설원 & 후라노 닝글테라스 버스투어 + 오도리 눈축제·스스키노 얼음축제 + 몬테레이 14층 스파(3일차)", "gourmet": "도마코마이 북방조개 로바타야키(1일차) · 오타루 삼각시장 카이센동·르타오 본점(2일차) · 비에이 에비동/카레우동 & 스스키노 대게 가이세키/징기스칸(3일차) · 삿포로 니조시장 아침 카이센동 & 공항 라멘도장(4일차)", "shopping": "미츠이 아웃렛 기타히로시마 & 오타루 오르골·유리공방(2일차) · 다누키코지 메가 돈키호테 면세(3일차) · 다이마루 백화점 지하 식품관 & 신치토세 국내선 디저트관 로이스·롯카테이·옥수수빵(4일차)"}, "map_pins": [{"day": 1, "num": "1", "color": "#18181b", "lat": 42.7752, "lng": 141.6923, "name": "신치토세 공항 · 렌터카 픽업/반납", "meta": "1일차 13:10 도착 / 4일차 11:25 반납 · 라멘도장·디저트관"}, {"day": 1, "num": "2", "color": "#b45309", "lat": 42.4975, "lng": 141.1476, "name": "노보리베츠 지옥계곡 · 다키모토칸 온천", "meta": "1일차 오후 · 공항에서 고속도로 55분"}, {"day": 1, "num": "3", "color": "#2f6b55", "lat": 42.6377, "lng": 141.5994, "name": "그랜드 호텔 뉴 오지 (도마코마이 1~2박)", "meta": "트윈 2실 · 평면 무료주차 · 해산물 로바타야키"}, {"day": 2, "num": "4", "color": "#475569", "lat": 42.9718, "lng": 141.4712, "name": "미츠이 아웃렛 파크 기타히로시마", "meta": "2일차 오전 · 실내 브랜드 면세 쇼핑"}, {"day": 2, "num": "5", "color": "#0369a1", "lat": 43.1999, "lng": 141.0018, "name": "오타루 운하 눈빛거리 · 삼각시장 · 오르골당", "meta": "2일차 오후~야간 · 카이센동·르타오·17시 촛불 점등"}, {"day": 3, "num": "6", "color": "#2b7a78", "lat": 43.5906, "lng": 142.4682, "name": "비에이 · 흰수염폭포 · 닝글테라스 (버스투어)", "meta": "3일차 07:50 삿포로역 출발 ~ 18:45 도심 하차 (운전 부담 없음)"}, {"day": 3, "num": "7", "color": "#1e3a5f", "lat": 43.0638, "lng": 141.3565, "name": "몬테레이 에델호프 · 오도리 눈축제 · 스스키노", "meta": "3일차 도심 숙박(3박) · 눈축제·대게 만찬·돈키호테·니조시장"}], "bookings": [{"step": "사전예약 1 · 비에이·후라노 일일 버스투어 (최우선)", "item": "마이리얼트립 한국어 가이드 비에이·후라노 투어 (4인)", "spec": "2/8(월) 탑승 · 07:50 삿포로역 북구 집합 ~ 18:45 스스키노/오도리 하차 · 패치워크로드·크리스마스트리·흰수염폭포·닝글테라스 (1인 약 6.5만 기준)", "cost": "260,000원 (4인)", "links": [{"label": "마이리얼트립 삿포로 투어", "url": "https://www.myrealtrip.com/cities?key=Sapporo", "primary": true}]}, {"step": "사전예약 2 · 6인승 하이브리드 4WD 렌터카 (70시간)", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "2/6 14:00 ~ 2/9 12:00 (3일 요금) · 4WD 지정 · 스노우타이어 · NOC 완전자차 포함 · 캐리어 4개 및 아웃렛 쇼핑짐 수납", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}, {"label": "소형 SUV(22.1만) 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al="}]}, {"step": "사전예약 3 · 전반 2박 + 후반 1박 트윈 2실 (룸온리)", "item": "뉴 오지 2박(58.1만) + 몬테레이 에델호프 스파 1박(92.2만)", "spec": "트윈 2베드 × 2실 · 룸온리(3일차 새벽 투어 출발 & 4일차 니조시장 아침식사에 적합 · 조식 포함 선택 시 합계 161.9만)", "cost": "1,502,699원", "links": [{"label": "뉴 오지 2박(하나투어)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270208&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "몬테레이 1박(하나투어)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H03938&checkInDate=20270208&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}]}, {"step": "주행경비(12.6만) + 예비비 버퍼(18.0만)", "item": "HEP 4일 톨패스(6.73만) + 주유·주차(5.83만) + 예비비(18.0만)", "spec": "3일차 아침 삿포로역 북구 일일 최대요금 주차장 입고 및 몬테레이 지하주차 1박 포함", "cost": "실비 12.6만 + 버퍼 18.0만", "links": [{"label": "구글 지도로 전체 경로 보기", "url": "https://www.google.com/maps/dir/New+Chitose+Airport/Noboribetsu+Jigokudani/Grand+Hotel+New+Oji/Mitsui+Outlet+Park+Sapporo+Kitahiroshima/Otaru+Canal/Hotel+Monterey+Edelhof+Sapporo/Biei+Station/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 도착 · 노보리베츠 유황온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 해산물 석식", "type": "spot", "dist": "도보 5분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 아웃렛 쇼핑 · 오타루 미식 & 눈빛거리", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공방 & 디저트", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 비에이·후라노 버스투어 & 삿포로 눈축제", "stops": [{"name": "삿포로역 북구 집결", "sub": "07:50 투어버스 탑승", "type": "spot", "dist": "가이드 투어버스"}, {"name": "비에이 · 흰수염폭포", "sub": "패치워크 · 준페이 중식", "type": "spot", "dist": "투어버스"}, {"name": "후라노 닝글테라스", "sub": "숲속 공방 점등 · 복귀", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대게 만찬 · 돈키호테", "type": "spot", "dist": "도보 복귀"}, {"name": "몬테레이 에델호프", "sub": "14층 온천스파 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 니조시장 · 다이마루 · 공항 디저트 · 귀국", "stops": [{"name": "니조시장 · 다이마루", "sub": "카이센동 아침 · 식품관", "type": "spot", "dist": "10:25 공항행"}, {"name": "주유 · 오릭스 반납", "sub": "11:25 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "신치토세 도착 · 노보리베츠 지옥계곡 유황 노천온천 · 해산물 석식", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡(지고쿠다니) 유황 증기 설경", "schedule": ["13:10 신치토세 공항 도착 후 14:00 오릭스 렌터카(시엔타 6인승 4WD + HEP 4일 고속도로 패스) 인수", "15:15 노보리베츠 지옥계곡 설경 산책 후 다이이치 다키모토칸 대욕장 당일 유황 노천온천 입욕", "18:30 도마코마이 그랜드 호텔 뉴 오지 체크인 후 인근 해산물 로바타야키(북방조개 버터구이·사시미) 저녁 식사"], "day_sroad": [{"name": "인천 10:20 출발", "sub": "13:10 신치토세 도착", "type": "start", "dist": "셔틀 12분"}, {"name": "오릭스 렌터카", "sub": "시엔타 4WD · HEP 수령", "type": "spot", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 유황계곡 설경", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 노천탕", "sub": "설경 유황온천 입욕", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 사시미 석식", "type": "spot", "dist": "차량 5분"}, {"name": "세이코마트 핫셰프", "sub": "다음날 아침 간식·우유", "type": "spot", "dist": "도보 3분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "트윈 2실 · 무료주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "미츠이 아웃렛 쇼핑 · 오타루 카이센동 & 디저트 · 오타루 눈빛거리 축제", "photo": "images/otaru_canal.jpg", "caption": "저녁 17시마다 촛불 부표가 켜지는 제29회 오타루 눈빛거리 축제", "schedule": ["08:30 도마코마이 미나토 어시장(마루코마 식당 해물동) 아침 겸 브런치 또는 간편식 후 10:00 미츠이 아웃렛 파크 기타히로시마 브랜드 면세 쇼핑", "13:00 오타루 삼각시장/스시야도리 카이센동·초밥 식사, 오르골당 본관·키타이치 유리공방·르타오 본점 더블프로마쥬 티타임", "17:00 오타루 운하 눈빛거리 축제(촛불 부표 야경) 산책 및 저녁 식사 후 도마코마이 복귀"], "day_sroad": [{"name": "미나토 어시장 · 출발", "sub": "아침 브런치 · 고속도로", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 면세 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 식사", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 유리공방", "sub": "사카이마치 공예 쇼핑", "type": "spot", "dist": "도보 4분"}, {"name": "르타오 본점 · 키타카로", "sub": "치즈케이크 · 슈크림", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 숙박 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "마이리얼트립 비에이·후라노 일일 버스투어 & 삿포로 눈축제 · 대게 만찬", "photo": "images/biei_winter.jpg", "caption": "장거리 눈길 운전 없이 가이드 투어버스로 다녀오는 비에이·후라노 설원", "schedule": ["06:30 체크아웃 후 도오 고속도로로 삿포로역 북구 도착(55분), 주차 입고 및 세이코마트/산드리아 아침 간편식 후 07:50 마이리얼트립 비에이·후라노 투어버스 탑승", "10:30~16:30 비에이 패치워크 로드(세븐스타 나무·켄과 메리의 나무) → 크리스마스 트리 설원 → 비에이 중식(준페이 에비동 등) → 흰수염 폭포 → 후라노 닝글테라스 야간 점등 관람", "18:45 삿포로 도심(스스키노/오도리) 하차 → 몬테레이 에델호프 체크인 → 스스키노 대게 가이세키/징기스칸 저녁 만찬 & 오도리 눈축제 야간 라이트업 · 다누키코지 돈키호테 면세 쇼핑 → 호텔 14층 천연온천 스파"], "day_sroad": [{"name": "삿포로역 북구 집결", "sub": "주차 입고 · 07:50 탑승", "type": "start", "dist": "투어버스 이동"}, {"name": "비에이 패치워크 · 트리", "sub": "크리스마스트리 설원 촬영", "type": "spot", "dist": "투어버스"}, {"name": "비에이역 중식", "sub": "준페이 에비동 · 카레우동", "type": "spot", "dist": "투어버스 30분"}, {"name": "흰수염 폭포 · 청의호수", "sub": "시로가네 푸른 설경", "type": "spot", "dist": "투어버스 50분"}, {"name": "후라노 닝글테라스", "sub": "숲속 통나무 공방 점등", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "스스키노 · 오도리 눈축제", "sub": "대게/징기스칸 · 돈키호테", "type": "spot", "dist": "도보 8분"}, {"name": "몬테레이 에델호프", "sub": "14층 천연온천 스파 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "삿포로 니조시장 카이센동 · 다이마루 백화점 · 공항 디저트 쇼핑 · 14:40 귀국", "photo": "images/clock_tower.jpg", "caption": "아침 니조시장 해산물 식사와 다이마루 백화점 경유 후 공항 이동", "schedule": ["07:45 호텔 도보 10분 거리 니조시장(오이소/돈부리차야)에서 아침 성게·연어알 카이센동 식사 후 시계탑 산책", "10:00 삿포로역 다이마루 백화점 지하 1층 식품관 오픈 쇼핑(스노우치즈·바움쿠헨) 후 10:30 공항행 고속도로 출발", "11:25 풀주유·오릭스 반납 완료 → 신치토세 국내선 라멘도장 점심 및 2층 디저트관(로이스·롯카테이·옥수수빵) 쇼핑 → 14:40 직항 귀국"], "day_sroad": [{"name": "삿포로 니조시장", "sub": "07:45 아침 카이센동", "type": "start", "dist": "도보 8분"}, {"name": "시계탑 · 다이마루", "sub": "10:00 지하 식품관 쇼핑", "type": "spot", "dist": "고속도로 45분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:25 반납 (3일 요금)", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘도장", "sub": "국내선 3층 미소·새우라멘", "type": "spot", "dist": "2층 이동"}, {"name": "국내선 디저트 월드", "sub": "로이스 · 롯카테이 · 옥수수빵", "type": "spot", "dist": "연결통로 6분"}, {"name": "국제선 출국 · 탑승", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 숙소 2실(룸온리) + 비에이·후라노 일일 버스투어", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6(토) 10:20 출발 ~ 2/9(화) 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "전반 2박", "title": "2/6~8 그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND WITH VIEWS × 2실 · 룸온리)", "detail": "평면 주차 무료 · 조식 포함 선택 시 615,070원", "cost": 580909}, {"time": "후반 1박", "title": "2/8~9 호텔 몬테레이 에델호프 삿포로 4.5성 (SUPERIOR TWIN × 2실 · 룸온리)", "detail": "전관 금연 · 14층 천연온천 스파 · 2/03까지 무료취소 (조식 포함 시 1,004,185원)", "cost": 921790}, {"time": "버스투어", "title": "마이리얼트립 비에이·후라노 한국어 가이드 일일 버스투어 (성인 4인)", "detail": "2/8(월) 07:50 삿포로역 출발 ~ 18:45 스스키노 하차 (1인 65,000원 평균 기준)", "cost": 260000}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + 고속도로 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "2/6 14:00 ~ 2/9 12:00 (70시간 = 3일 요금 · 36,758엔)", "cost": 300070}, {"time": "1일차 14:10", "title": "홋카이도 고속도로 4일 무제한 패스(HEP 7,700엔) + ETC 카드 대여(550엔)", "detail": "남부·오타루·삿포로 전 구간 통행료 포함", "cost": 67348}, {"time": "2~3일차", "title": "오타루 주차(8,000원) + 비에이 투어일 도심 일일주차·몬테레이 주차(26,300원)", "detail": "비에이 장거리 구간을 버스로 대체해 직접 운전 거리는 약 330km로 단축", "cost": 34300}, {"time": "4일차 11:10", "title": "반납 직전 시엔타 하이브리드 풀주유 정산 (약 330km 주행)", "detail": "하이브리드 겨울 주유 실비", "cost": 24000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세·온천 입탕세 + 엔화 환율 변동 + 동절기 주유·주차 여유분", "detail": "현장 변수 대응을 위한 여유 예산", "cost": 180000}]}]}, {"id": "코스 2", "short_label": "코스 2 · 대욕장 호텔 3박 연박", "sub_label": "3대 겨울축제 · 비에이 버스투어 · 호텔 대욕장", "title": "코스 2 · 뉴 도마코마이 프린스 나고미(대욕장) 3박 + 시엔타 4WD + 비에이 버스투어", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 트윈 2실(룸온리 기본) · 시엔타 6인승 4WD", "hotel_cost": 1242424, "car_cost": 300070, "tour_cost": 260000, "drive_cost": 109348, "buffer_cost": 180000, "base_total": 1911842, "total": 2091842, "per_person": 522961, "gmaps_url": "https://www.google.com/maps/dir/New+Chitose+Airport/Noboribetsu+Jigokudani/Lake+Shikotsu/New+Tomakomai+Prince+Hotel+Nagomi/Otaru+Canal/Sapporo+Station/Biei+Station/", "buffer_detail": "현지 숙박세·입탕세(약 2.5만) + 환율 변동분(5.5만) + 동절기 주유·주차 예비비(10.0만)", "option_note": "숙소 4인 향토 조식 뷔페 포함 선택 시 +171,356원(버퍼 포함 총 2,263,198원) · 차량을 소형 SUV 4WD(22.1만)로 선택 시 버퍼 포함 총 2,013,270원입니다.", "summary": "짐 이동 없이 인공온천 대욕장을 갖춘 프린스 호텔 나고미(1/27까지 무료취소)에서 3박 연박하면서, 1일차 노보리베츠 유황온천과 시코츠호 얼음축제, 2일차 미츠이 아웃렛과 오타루 눈빛거리 축제, 3일차 마이리얼트립 비에이·후라노 버스투어 및 저녁 삿포로 눈축제·스스키노 만찬까지 모두 소화하는 연박 동선입니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 유황천 & 시코츠호 얼음축제 라이트업(1일차) · 오타루 운하 눈빛거리 축제(2일차) · 비에이·후라노 버스투어 & 삿포로 눈축제(3일차) + 매일 밤 호텔 대욕장", "gourmet": "도마코마이 미나토 어시장 북방조개·해물동(1·4일차) · 오타루 삼각시장 카이센동·르타오 본점(2일차) · 비에이 에비동 & 스스키노 대게/징기스칸(3일차) · 공항 라멘도장(4일차)", "shopping": "미츠이 아웃렛 기타히로시마 & 오타루 오르골·유리공방(2일차) · 다누키코지 메가 돈키호테 & 삿포로역 백화점(3일차) · 이온몰 도마코마이 & 신치토세 디저트관(4일차)"}, "map_pins": [{"day": 1, "num": "1", "color": "#18181b", "lat": 42.7752, "lng": 141.6923, "name": "신치토세 공항 · 렌터카 픽업/반납", "meta": "1일차 13:10 도착 / 4일차 11:30 반납"}, {"day": 1, "num": "2", "color": "#b45309", "lat": 42.4975, "lng": 141.1476, "name": "노보리베츠 지옥계곡 · 다키모토칸 온천", "meta": "1일차 오후 유황 노천온천"}, {"day": 1, "num": "3", "color": "#b45309", "lat": 42.7688, "lng": 141.4067, "name": "치토세 · 시코츠호 얼음축제 (효토 마츠리)", "meta": "1일차 16:30~ 푸른 얼음기둥 야간 라이트업"}, {"day": 1, "num": "4", "color": "#2f6b55", "lat": 42.6321, "lng": 141.5978, "name": "뉴 도마코마이 프린스 호텔 나고미 (3박 연박)", "meta": "관내 인공온천 대욕장 · 무료주차"}, {"day": 2, "num": "5", "color": "#475569", "lat": 42.9718, "lng": 141.4712, "name": "미츠이 아웃렛 파크 기타히로시마", "meta": "2일차 오전 브랜드 면세 쇼핑"}, {"day": 2, "num": "6", "color": "#0369a1", "lat": 43.1999, "lng": 141.0018, "name": "오타루 운하 눈빛거리 · 삼각시장 · 오르골당", "meta": "2일차 오후~야간 · 카이센동·르타오·촛불 축제"}, {"day": 3, "num": "7", "color": "#2b7a78", "lat": 43.5906, "lng": 142.4682, "name": "비에이 · 흰수염폭포 · 닝글테라스 (버스투어)", "meta": "3일차 07:50 삿포로역 출발 ~ 18:45 도심 하차"}, {"day": 3, "num": "8", "color": "#991b1b", "lat": 43.06, "lng": 141.348, "name": "삿포로 오도리 눈축제 · 스스키노 · 돈키호테", "meta": "3일차 저녁 하차 후 눈축제·대게 만찬·면세 쇼핑"}], "bookings": [{"step": "사전예약 1 · 비에이·후라노 일일 버스투어", "item": "마이리얼트립 한국어 가이드 비에이·후라노 투어 (4인)", "spec": "2/8(월) 07:50 삿포로역 북구 탑승 ~ 18:45 오도리/스스키노 하차", "cost": "260,000원 (4인)", "links": [{"label": "마이리얼트립 삿포로 투어", "url": "https://www.myrealtrip.com/cities?key=Sapporo", "primary": true}]}, {"step": "사전예약 2 · 대욕장 호텔 3박 연박 (룸온리 기본)", "item": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실)", "spec": "1/27 16:00까지 무료취소 · 관내 대욕장 무료 (4인 조식 포함 플랜은 1,413,780원)", "cost": "1,242,424원", "links": [{"label": "하나투어 나고미 3박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000092946&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}]}, {"step": "사전예약 3 · 6인승 하이브리드 4WD 렌터카 (70시간)", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "4WD 지정 · 스노우타이어 · NOC 완전자차 포함 · 중형 캐리어 4개 수납", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}]}, {"step": "주행경비(10.9만) + 예비비 버퍼(18.0만)", "item": "HEP 4일 톨패스(6.73만) + 주유·주차(4.2만) + 예비비(18.0만)", "spec": "호텔 3박 주차 무료 · 삿포로역 일일 최대요금 주차 및 오타루 주차 반영", "cost": "실비 10.9만 + 버퍼 18.0만", "links": [{"label": "시코츠호 얼음축제 안내", "url": "https://hyoutou-special.asia/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 노보리베츠 온천 & 시코츠호 얼음축제", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 & 다키모토칸", "type": "spot", "dist": "차량 50분"}, {"name": "시코츠호 얼음축제", "sub": "16:30 푸른 얼음 라이트업", "type": "spot", "dist": "국도 30분"}, {"name": "프린스 호텔 나고미", "sub": "석식 · 대욕장 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 미츠이 아웃렛 & 오타루 눈빛거리 축제", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 오르골 · 르타오", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 비에이 버스투어 & 삿포로 눈축제·만찬", "stops": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "spot", "dist": "투어버스"}, {"name": "비에이 · 닝글테라스", "sub": "설원 투어 · 흰수염폭포", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게 · 돈키호테", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 어시장/이온몰 · 공항 디저트관 · 귀국", "stops": [{"name": "미나토 어시장 · 이온몰", "sub": "북방조개 아침 · 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "노보리베츠 지옥계곡 유황온천 & 시코츠호 얼음축제 라이트업", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡과 시코츠호 얼음축제를 잇는 남부 설경 코스", "schedule": ["14:00 시엔타 6인승 4WD 인수 후 노보리베츠 지옥계곡 산책 및 다이이치 다키모토칸 유황 노천탕 입욕", "17:00 귀로에 치토세·시코츠호 얼음축제(효토 마츠리, 입장료 1,000엔) 푸른 얼음 터널 야간 라이트업 관람", "도마코마이 프린스 호텔 나고미 체크인, 로컬 해산물 이자카야 석식 및 호텔 대욕장 이용"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 시엔타 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "유황 화산계곡 산책", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 유황온천", "sub": "설경 노천탕 입욕", "type": "spot", "dist": "차량 50분"}, {"name": "시코츠호 얼음축제", "sub": "16:30~ 얼음기둥 라이트업", "type": "spot", "dist": "국도 30분"}, {"name": "도마코마이 해물 석식", "sub": "북방조개 · 사시미 정식", "type": "spot", "dist": "차량 5분"}, {"name": "프린스 호텔 나고미", "sub": "관내 대욕장 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "미츠이 아웃렛 기타히로시마 쇼핑 & 오타루 미식 · 눈빛거리 야경", "photo": "images/otaru_canal.jpg", "caption": "오타루 운하 석조창고와 눈빛거리 축제 야경", "schedule": ["10:00 미츠이 아웃렛 파크 기타히로시마 브랜드 면세 쇼핑", "13:00 오타루 삼각시장/스시야도리 카이센동·초밥 점심, 오르골당 본관·키타이치 유리공방·르타오 본점 디저트", "17:00 오타루 운하 눈빛거리 축제 관람 및 저녁 식사 후 도마코마이 복귀·대욕장 휴식"], "day_sroad": [{"name": "도마코마이 출발", "sub": "09:00 도오 고속도로", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 스시야도리", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 8분"}, {"name": "오르골당 · 가라스관", "sub": "유리공예 · 오르골 쇼핑", "type": "spot", "dist": "도보 3분"}, {"name": "르타오 본점 카페", "sub": "더블프로마쥬 티타임", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 부표 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "마이리얼트립 비에이·후라노 일일 버스투어 & 저녁 삿포로 눈축제", "photo": "images/biei_winter.jpg", "caption": "비에이 설원과 흰수염 폭포·닝글테라스 일일 버스투어", "schedule": ["06:35 호텔 출발 → 07:30 삿포로역 북구 일일 최대요금 주차장 입고 및 아침 간편식 후 07:50 비에이 투어버스 탑승", "비에이 패치워크 로드 · 크리스마스 트리 · 중식 · 흰수염 폭포 · 후라노 닝글테라스 관람 후 18:45 오도리/스스키노 하차", "오도리 공원 눈축제 & 스스키노 대게/징기스칸 만찬 · 다누키코지 돈키호테 쇼핑 후 삿포로역 주차장 출차 → 도마코마이 복귀(55분)"], "day_sroad": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "start", "dist": "투어버스"}, {"name": "비에이 크리스마스트리", "sub": "패치워크 설원 포토존", "type": "spot", "dist": "투어버스"}, {"name": "비에이 중식 · 흰수염폭포", "sub": "에비동 & 푸른 폭포 설경", "type": "spot", "dist": "투어버스"}, {"name": "후라노 닝글테라스", "sub": "숲속 공방 점등 · 복귀", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게 · 돈키호테", "type": "spot", "dist": "고속도로 55분"}, {"name": "프린스 호텔 나고미", "sub": "대욕장 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "미나토 어시장 아침식사 · 이온몰 쇼핑 · 공항 디저트관 · 14:40 귀국", "photo": "images/beer_museum.jpg", "caption": "도마코마이 어시장 아침 식사와 이온몰 경유 후 25분 만에 공항 이동", "schedule": ["08:00 도마코마이 미나토 어시장(북방조개 카레·해물덮밥) 아침 식사 후 체크아웃 & 이온몰 도마코마이 마트 쇼핑", "11:15 공항 인근 풀주유 및 11:30 오릭스 반납 완료", "12:00 신치토세 국내선 디저트 월드(로이스·롯카테이·옥수수빵) 쇼핑 후 14:40 인천행 직항 탑승"], "day_sroad": [{"name": "미나토 어시장 아침", "sub": "북방조개 · 해물덮밥", "type": "start", "dist": "차량 10분"}, {"name": "이온몰 도마코마이", "sub": "칼디 · 마트 식료품 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 디저트관", "sub": "로이스 · 롯카테이 · 라멘", "type": "spot", "dist": "연결통로"}, {"name": "국제선 탑승 · 출발", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 대욕장 호텔 3박(룸온리) + 비에이·후라노 일일 버스투어", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "뉴 도마코마이 프린스 호텔 나고미 (Deluxe Twin × 2실 · 3박 · 룸온리)", "detail": "인공온천 대욕장 · 1/27까지 무료취소 (4인 조식 포함 시 1,413,780원)", "cost": 1242424}, {"time": "버스투어", "title": "마이리얼트립 비에이·후라노 한국어 가이드 일일 버스투어 (성인 4인)", "detail": "2/8(월) 07:50 삿포로역 출발 ~ 18:45 도심 하차", "cost": 260000}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + HEP 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "36,758엔 · 70시간(3일 요금)", "cost": 300070}, {"time": "1일차 14:10", "title": "HEP 4일 무제한 고속도로 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "전 구간 고속도로 통행료 포함", "cost": 67348}, {"time": "2~4일차", "title": "오타루·삿포로역 일일주차(2.4만) + 시엔타 하이브리드 주유(1.8만)", "detail": "호텔 3박 및 아웃렛·이온몰 주차 무료", "cost": 42000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세 + 시코츠호 입장료 + 환율 변동 + 주유·주차 여유분", "detail": "현장 여유 예산", "cost": 180000}]}]}, {"id": "코스 3", "short_label": "코스 3 · 오타루 노천온천 리조트 3박", "sub_label": "숲속 노천온천 · 비에이 버스투어 · 오타루 15분", "title": "코스 3 · 아사리 클라스 호텔 오타루(숲속 노천온천) 3박 + 시엔타 4WD + 비에이 버스투어", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 27㎡ 금연트윈 2실 · 시엔타 6인승 4WD", "hotel_cost": 1831990, "car_cost": 300070, "tour_cost": 260000, "drive_cost": 85470, "buffer_cost": 200000, "base_total": 2477530, "total": 2677530, "per_person": 669383, "gmaps_url": "https://www.google.com/maps/dir/New+Chitose+Airport/Mitsui+Outlet+Park+Sapporo+Kitahiroshima/Otaru+Asari+Classe+Hotel/Sapporo+Station/Biei+Station/Yoichi+Distillery/Otaru+Canal/", "buffer_detail": "온천 입탕세·숙박세(약 3.5만) + 환율 변동분(5.5만) + 언덕 눈길 주유·도심 주차 예비비(11.0만)", "option_note": "아사리 클라스는 4인 조식 포함 플랜(1,890,150원)과의 차이가 58,160원에 불과해 조식 포함 예약도 좋습니다 · 소형 SUV 선택 시 버퍼 포함 2,598,958원입니다.", "summary": "삿포로역까지 고속도로 30분, 오타루 운하까지 15분 거리인 숲속 천연 노천온천 리조트(27㎡ 금연 트윈 2실)에 3박 머무는 휴양형 동선입니다. 2일차에는 삿포로역에서 출발하는 비에이·후라노 버스투어와 저녁 눈축제를, 3일차에는 요이치 위스키 증류소와 오타루 눈빛거리 축제를 짧은 이동 거리로 편안하게 즐깁니다.", "experience_matrix": {"festival_onsen": "리조트 숲속 천연 노천온천 매일 이용 · 비에이·후라노 버스투어 & 삿포로 오도리 눈축제(2일차) · 오타루 운하 눈빛거리 촛불축제(3일차)", "gourmet": "삿포로 맥주원 징기스칸(1일차) · 비에이 에비동 & 스스키노 대게 가이세키(2일차) · 오타루 삼각시장 카이센동·초밥 & 르타오 본점(3일차) · 공항 라멘도장(4일차)", "shopping": "미츠이 아웃렛 기타히로시마(1일차) · 다이마루 백화점 & 다누키코지 돈키호테(2일차) · 요이치 증류소 위스키 & 오타루 오르골·유리공방(3일차) · 신치토세 디저트관(4일차)"}, "map_pins": [{"day": 1, "num": "1", "color": "#18181b", "lat": 42.7752, "lng": 141.6923, "name": "신치토세 공항 · 렌터카 픽업/반납", "meta": "1일차 13:10 도착 / 4일차 11:20 반납"}, {"day": 1, "num": "2", "color": "#475569", "lat": 42.9718, "lng": 141.4712, "name": "미츠이 아웃렛 파크 기타히로시마", "meta": "1일차 오후 쇼핑 (공항에서 30분)"}, {"day": 1, "num": "3", "color": "#2f6b55", "lat": 43.1489, "lng": 141.0456, "name": "아사리 클라스 호텔 오타루 (3박 연박)", "meta": "숲속 천연 노천온천 · 삿포로 30분 · 오타루 15분"}, {"day": 2, "num": "4", "color": "#2b7a78", "lat": 43.5906, "lng": 142.4682, "name": "비에이 · 흰수염폭포 · 닝글테라스 (버스투어)", "meta": "2일차 07:50 삿포로역 출발 ~ 18:45 도심 하차"}, {"day": 2, "num": "5", "color": "#991b1b", "lat": 43.06, "lng": 141.348, "name": "삿포로 오도리 눈축제 · 스스키노 · 다이마루", "meta": "1일차 맥주원 / 2일차 저녁 눈축제·대게 만찬·돈키호테"}, {"day": 3, "num": "6", "color": "#0369a1", "lat": 43.1874, "lng": 140.7913, "name": "닛카 요이치 위스키 증류소", "meta": "3일차 오전 설경 산책 & 위스키 샵"}, {"day": 3, "num": "7", "color": "#0369a1", "lat": 43.1999, "lng": 141.0018, "name": "오타루 운하 눈빛거리 · 삼각시장 · 오르골당", "meta": "3일차 점심~야간 (리조트에서 15분)"}], "bookings": [{"step": "사전예약 1 · 비에이·후라노 일일 버스투어", "item": "마이리얼트립 한국어 가이드 비에이·후라노 투어 (4인)", "spec": "2/7(일) 또는 2/8(월) 선택 · 아사리 리조트에서 삿포로역 집결지까지 고속도로 30분", "cost": "260,000원 (4인)", "links": [{"label": "마이리얼트립 삿포로 투어", "url": "https://www.myrealtrip.com/cities?key=Sapporo", "primary": true}]}, {"step": "사전예약 2 · 숲속 노천온천 리조트 3박", "item": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실)", "spec": "마이리얼트립 룸온리 915,995원 × 2실(1/27 무료취소) 또는 조식포함 945,075원 × 2실(2/03 무료취소)", "cost": "1,831,990원", "links": [{"label": "마이리얼트립 아사리 클라스", "url": "https://accommodation.myrealtrip.com/union/products/1742813?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false", "primary": true}, {"label": "샤터라즈 가토 킹덤 4성", "url": "https://accommodation.myrealtrip.com/union/products/1714284?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false"}]}, {"step": "사전예약 3 · 6인승 하이브리드 4WD 렌터카", "item": "오릭스 Toyota Sienta Hybrid 6인승 4WD (36,758엔)", "spec": "온천 언덕 구간에 필수인 4WD 지정 · 스노우타이어 · NOC 완전자차 포함", "cost": "300,070원", "links": [{"label": "타비라이 6인승 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=6&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}]}, {"step": "주행경비(8.55만) + 예비비 버퍼(20.0만)", "item": "실비 ETC 통행료(4.55만) + 주유·주차(4.0만) + 예비비(20.0만)", "spec": "단거리 위주(약 250km)라 HEP 대신 ETC 실비 정산이 유리하며, 온천 입탕세는 현장 지불", "cost": "실비 8.5만 + 버퍼 20.0만", "links": [{"label": "구글 지도로 전체 경로 보기", "url": "https://www.google.com/maps/dir/New+Chitose+Airport/Mitsui+Outlet+Park+Sapporo+Kitahiroshima/Otaru+Asari+Classe+Hotel/Sapporo+Station/Biei+Station/Yoichi+Distillery/Otaru+Canal/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 아웃렛 쇼핑 · 맥주원 · 숲속 노천온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 시엔타 인수", "type": "start", "dist": "고속도로 30분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "차량 30분"}, {"name": "삿포로 맥주원", "sub": "양조장 · 징기스칸 석식", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "숲속 노천온천 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 비에이·후라노 버스투어 & 삿포로 눈축제", "stops": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "spot", "dist": "투어버스"}, {"name": "비에이 · 닝글테라스", "sub": "설원 · 흰수염폭포", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대게 만찬 · 돈키호테", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 요이치 증류소 · 오타루 미식 & 눈빛거리", "stops": [{"name": "요이치 위스키 증류소", "sub": "설경 투어 · 위스키 샵", "type": "spot", "dist": "고속도로 25분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공예 · 디저트", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 산책 · 석식", "type": "spot", "dist": "차량 15분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 리조트 퇴실 · 공항 디저트 쇼핑 · 귀국", "stops": [{"name": "아사리 리조트 출발", "sub": "09:30 고속도로 직통", "type": "spot", "dist": "고속도로 65분"}, {"name": "주유 · 오릭스 반납", "sub": "11:20 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "미츠이 아웃렛 쇼핑 · 삿포로 맥주원 징기스칸 · 숲속 노천온천", "photo": "images/beer_museum.jpg", "caption": "붉은 벽돌 양조장에서 생맥주와 징기스칸을 즐기는 삿포로 맥주원", "schedule": ["14:00 시엔타 6인승 4WD 인수 후 미츠이 아웃렛 파크 기타히로시마 쇼핑", "17:00 삿포로 맥주원(가든 그릴/케셀홀) 저녁 식사 후 고속도로 35분 이동해 아사리 클라스 리조트 체크인 및 숲속 노천온천"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 시엔타 4WD 인수", "type": "start", "dist": "고속도로 30분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "차량 30분"}, {"name": "삿포로 맥주원 석식", "sub": "징기스칸 & 생맥주", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 체크인", "sub": "27㎡ 금연 트윈 2실", "type": "spot", "dist": "관내 온천동"}, {"name": "숲속 천연 노천온천", "sub": "설경 노천탕 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "마이리얼트립 비에이·후라노 버스투어 & 삿포로 눈축제 · 대게 만찬", "photo": "images/biei_winter.jpg", "caption": "아사리IC에서 삿포로역까지 고속도로 30분 이동 후 투어버스 탑승", "schedule": ["06:55 리조트 출발(고속도로 30분) → 삿포로역 북구 주차 후 07:50 비에이·후라노 일일 버스투어 탑승", "패치워크 로드·크리스마스트리·흰수염폭포·닝글테라스 투어 후 18:45 오도리/스스키노 하차", "오도리 눈축제·스스키노 대게 만찬·돈키호테 쇼핑 후 고속도로 35분 주행으로 리조트 복귀 및 노천온천"], "day_sroad": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "start", "dist": "투어버스"}, {"name": "비에이 설원 · 중식", "sub": "크리스마스트리 · 에비동", "type": "spot", "dist": "투어버스"}, {"name": "흰수염폭포 · 닝글테라스", "sub": "푸른 폭포 & 숲속 공방", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게 · 돈키호테", "type": "spot", "dist": "고속도로 35분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 휴식 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "느긋한 아침 노천온천 · 요이치 증류소 · 오타루 미식 & 눈빛거리 야경", "photo": "images/yoichi.jpg", "caption": "닛카 요이치 위스키 증류소와 차로 15분 거리인 오타루 운하", "schedule": ["전날 투어 피로를 푸는 느긋한 아침 노천온천 후 10:00 출발 → 요이치 위스키 증류소 관람 및 한정 위스키 구매", "12:30 오타루 삼각시장 카이센동·초밥 점심, 오르골당·유리공방·르타오 본점 산책", "17:00 오타루 운하 눈빛거리 축제 야경 관람 후 15분 거리 리조트 복귀"], "day_sroad": [{"name": "리조트 출발", "sub": "10:00 여유 출발", "type": "start", "dist": "고속도로 30분"}, {"name": "요이치 위스키 증류소", "sub": "박물관 · 위스키 기프트샵", "type": "spot", "dist": "고속도로 25분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공예 · 치즈케이크", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 야경 · 석식", "type": "spot", "dist": "차량 15분"}, {"name": "아사리 클라스 리조트", "sub": "노천온천 마무리 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "신치토세 직통 이동 · 라멘도장 & 공항 디저트 쇼핑 · 14:40 귀국", "photo": "images/jozankei.jpg", "caption": "아침 설경 감상 후 고속도로 65분 직통으로 신치토세 이동", "schedule": ["09:30 리조트 체크아웃 → 11:05 치토세 IC 풀주유 및 11:20 오릭스 반납", "신치토세 국내선 라멘도장 점심 및 2층 디저트 월드 쇼핑 후 14:40 귀국"], "day_sroad": [{"name": "아사리 리조트 퇴실", "sub": "09:30 아사리IC 출발", "type": "start", "dist": "고속도로 65분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:20 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "라멘 중식 · 로이스 쇼핑", "type": "spot", "dist": "연결통로"}, {"name": "국제선 수속 · 출발", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 숲속 노천온천 리조트 3박 + 비에이·후라노 일일 버스투어", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "아사리 클라스 호텔 오타루 (스탠다드 트윈 금연 27㎡ × 2실 · 3박 · 룸온리)", "detail": "마이리얼트립 915,995원 × 2실 (4인 조식 포함 플랜은 1,890,150원)", "cost": 1831990}, {"time": "버스투어", "title": "마이리얼트립 비에이·후라노 한국어 가이드 일일 버스투어 (성인 4인)", "detail": "삿포로역 출발 ~ 도심 하차", "cost": 260000}]}, {"group": "현장 교통 · 6인승 하이브리드 4WD + 실비 ETC 톨비 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Toyota Sienta Hybrid 6인승 (4WD 지정 · 스노우타이어 · NOC 완전자차)", "detail": "36,758엔 · 70시간(3일 요금)", "cost": 300070}, {"time": "전 일정 톨비", "title": "ETC 카드 대여(550엔) + 공항↔아사리·삿포로·요이치 실비 통행료", "detail": "단거리 위주 실비 정산", "cost": 45470}, {"time": "2~4일차", "title": "삿포로역·오타루 주차비(2.0만) + 반납 풀주유(약 250km 주행 · 2.0만)", "detail": "리조트 3박 및 아웃렛 주차 무료", "cost": 40000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "온천 입탕세·숙박세 + 환율 변동 + 눈길 주유·주차 여유분", "detail": "현장 여유 예산", "cost": 200000}]}]}, {"id": "코스 4", "short_label": "코스 4 · 도마코마이 시티호텔 3박", "sub_label": "미식·쇼핑 자유예산 중심 · 비에이 버스투어 포함", "title": "코스 4 · 그랜드 호텔 뉴 오지 3박(룸온리) + 소형 4WD + 비에이 버스투어", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 트윈 2실(룸온리) · 소형 SUV/하이브리드 4WD", "hotel_cost": 837178, "car_cost": 221498, "tour_cost": 260000, "drive_cost": 107348, "buffer_cost": 150000, "base_total": 1426024, "total": 1576024, "per_person": 394006, "gmaps_url": "https://www.google.com/maps/dir/New+Chitose+Airport/Noboribetsu+Jigokudani/Grand+Hotel+New+Oji/Otaru+Canal/Sapporo+Station/Biei+Station/", "buffer_detail": "홋카이도 숙박세(약 2.0만) + 환율 변동분(4.0만) + 동절기 주유·주차 예비비(9.0만)", "option_note": "코코 호텔 도마코마이 트윈 2실 룸온리(755,526원)로 구성 시 버퍼 포함 총 1,494,372원이며, 차량을 6인승 시엔타(+7.9만)로 올리면 버퍼 포함 총 1,654,596원입니다.", "summary": "고정 경비 부담을 줄여 스스키노 특선 대게 가이세키·우니 카이센동·위스키·아웃렛 쇼핑 등 현지 미식과 쇼핑 예산을 가장 여유 있게 운용하는 구성입니다. 비에이·후라노 일일 버스투어(4인 26만 원)와 4WD 완전자차 렌터카, 무제한 고속도로 패스, 15만 원 버퍼까지 모두 포함해 약 157.6만 원으로 구성됩니다.", "experience_matrix": {"festival_onsen": "노보리베츠 지옥계곡 & 다키모토칸 유황노천탕(1일차) · 오타루 운하 눈빛거리 축제(2일차) · 비에이·후라노 일일 버스투어 & 삿포로 눈축제(3일차)", "gourmet": "도마코마이 미나토 어시장 해물동 & 로바타야키(1·4일차) · 오타루 삼각시장 카이센동 & 르타오(2일차) · 비에이 에비동 & 스스키노 대게/징기스칸(3일차)", "shopping": "미츠이 아웃렛 기타히로시마 & 오타루 공예거리(2일차) · 다이마루 백화점 & 다누키코지 메가 돈키호테(3일차) · 이온몰 도마코마이 & 공항 디저트관(4일차)"}, "map_pins": [{"day": 1, "num": "1", "color": "#18181b", "lat": 42.7752, "lng": 141.6923, "name": "신치토세 공항 · 렌터카 픽업/반납", "meta": "1일차 13:10 도착 / 4일차 11:30 반납"}, {"day": 1, "num": "2", "color": "#b45309", "lat": 42.4975, "lng": 141.1476, "name": "노보리베츠 지옥계곡 · 다키모토칸 온천", "meta": "1일차 오후 유황 노천온천"}, {"day": 1, "num": "3", "color": "#2f6b55", "lat": 42.6377, "lng": 141.5994, "name": "그랜드 호텔 뉴 오지 (도마코마이 3박 연박)", "meta": "트윈 2실 · 평면 주차 무료 · 미나토 어시장 인접"}, {"day": 2, "num": "4", "color": "#475569", "lat": 42.9718, "lng": 141.4712, "name": "미츠이 아웃렛 파크 기타히로시마", "meta": "2일차 오전 브랜드 면세 쇼핑"}, {"day": 2, "num": "5", "color": "#0369a1", "lat": 43.1999, "lng": 141.0018, "name": "오타루 운하 눈빛거리 · 삼각시장 · 오르골당", "meta": "2일차 오후~야간 촛불 축제"}, {"day": 3, "num": "6", "color": "#2b7a78", "lat": 43.5906, "lng": 142.4682, "name": "비에이 · 흰수염폭포 · 닝글테라스 (버스투어)", "meta": "3일차 07:50 삿포로역 출발 ~ 18:45 도심 하차"}, {"day": 3, "num": "7", "color": "#991b1b", "lat": 43.06, "lng": 141.348, "name": "삿포로 오도리 눈축제 · 스스키노 · 돈키호테", "meta": "3일차 저녁 눈축제·대게 만찬·면세 쇼핑"}], "bookings": [{"step": "사전예약 1 · 비에이·후라노 일일 버스투어", "item": "마이리얼트립 한국어 가이드 비에이·후라노 투어 (4인)", "spec": "2/8(월) 07:50 삿포로역 출발 ~ 18:45 스스키노/오도리 하차", "cost": "260,000원 (4인)", "links": [{"label": "마이리얼트립 삿포로 투어", "url": "https://www.myrealtrip.com/cities?key=Sapporo", "primary": true}]}, {"step": "사전예약 2 · 시티호텔 3박 연박 (룸온리)", "item": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND × 2실 · 룸온리)", "spec": "3박 평면 주차 무료 (코코 호텔 도마코마이 룸온리는 755,526원 / 뉴 오지 조식 포함은 905,516원)", "cost": "837,178원", "links": [{"label": "하나투어 뉴 오지 3박", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000021724&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2", "primary": true}, {"label": "코코 도마코마이(75.6만)", "url": "https://www.hanatour.com/trp/htl/CHPC0HTL0200M200?hotelCode=H000278642&checkInDate=20270206&checkOutDate=20270209&rooms=%5B%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%2C%7B%22adultNum%22%3A2%2C%22childNum%22%3A0%2C%22childAge%22%3A%5B%5D%7D%5D&priceType=2"}]}, {"step": "사전예약 3 · 소형 SUV/하이브리드 4WD 렌터카", "item": "오릭스 Fit Hybrid 또는 Rocky 소형SUV 4WD (27,133엔)", "spec": "4WD 지정 · 스노우타이어 · NOC 완전자차 포함 · 도심 1.55m 타워주차장 입고 가능", "cost": "221,498원", "links": [{"label": "타비라이 소형 4WD 조회", "url": "https://kr.tabirai.net/car/hokkaido/search/rentacar.aspx?SYF=20270206&SYT=20270209&SAFG=3&SATG=3&SAF=101101&SAT=101101&SSM=2&STP=3&CFT=&PRV=0&SYFT=14%3A00&SYTT=12%3A00&SPF=101&SPT=101&al=", "primary": true}]}, {"step": "주행경비(10.7만) + 예비비 버퍼(15.0만)", "item": "HEP 4일 톨패스(6.73만) + 주유·주차(4.0만) + 예비비(15.0만)", "spec": "호텔 3박 주차 무료 · 삿포로역 일일주차 및 하이브리드 유류비 반영", "cost": "실비 10.7만 + 버퍼 15.0만", "links": [{"label": "HEP 고속도로 패스 안내", "url": "https://www.driveplaza.com/global/ko/etc/okkaido_expressway_pass/", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) 노보리베츠 지옥계곡 유황온천", "stops": [{"name": "신치토세 공항", "sub": "13:10 도착 · 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "설경 & 다키모토칸 온천", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 석식", "sub": "북방조개 · 해산물 요리", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "무료 평면주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 미츠이 아웃렛 & 오타루 눈빛거리 축제", "stops": [{"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 오르골 · 르타오", "type": "spot", "dist": "17:00 점등"}, {"name": "오타루 운하 눈빛거리", "sub": "촛불 부표 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 비에이 버스투어 & 삿포로 눈축제·대게", "stops": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "spot", "dist": "투어버스"}, {"name": "비에이 · 닝글테라스", "sub": "패치워크 · 흰수염폭포", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게 · 돈키호테", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 어시장/이온몰 · 공항 디저트 쇼핑 · 귀국", "stops": [{"name": "미나토 어시장 · 이온몰", "sub": "아침 해물동 · 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "셔틀 12분"}, {"name": "신치토세 라멘 · 디저트관", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "노보리베츠 지옥계곡 설경 산책 · 다키모토칸 유황온천 · 해산물 석식", "photo": "images/noboribetsu.jpg", "caption": "노보리베츠 지옥계곡 유황 화산 설경", "schedule": ["14:00 오릭스 소형 4WD 및 HEP 패스 인수 후 노보리베츠 지옥계곡 산책 & 다키모토칸 당일 유황온천", "도마코마이 그랜드 호텔 뉴 오지 체크인 후 해산물 로바타야키 저녁 식사"], "day_sroad": [{"name": "신치토세 13:10 도착", "sub": "14:00 오릭스 4WD 인수", "type": "start", "dist": "고속도로 55분"}, {"name": "노보리베츠 지옥계곡", "sub": "화산 설경 산책", "type": "spot", "dist": "도보 5분"}, {"name": "다키모토칸 노천탕", "sub": "당일 유황온천 입욕", "type": "spot", "dist": "고속도로 40분"}, {"name": "도마코마이 로바타야키", "sub": "북방조개 · 사시미 석식", "type": "spot", "dist": "도보 4분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "트윈 2실 · 무료주차 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "미츠이 아웃렛 쇼핑 · 오타루 카이센동 & 디저트 · 눈빛거리 축제", "photo": "images/otaru_canal.jpg", "caption": "오타루 운하 눈빛거리 축제 야경", "schedule": ["오전 미츠이 아웃렛 파크 기타히로시마 쇼핑 후 오타루 삼각시장 카이센동 점심", "사카이마치 오르골당·유리공방·르타오 본점 산책 및 17:00 오타루 운하 눈빛거리 축제 관람 후 복귀"], "day_sroad": [{"name": "도마코마이 출발", "sub": "09:00 북상 출발", "type": "start", "dist": "고속도로 45분"}, {"name": "미츠이 아웃렛 파크", "sub": "기타히로시마 쇼핑", "type": "spot", "dist": "고속도로 55분"}, {"name": "오타루 삼각시장", "sub": "카이센동 · 초밥 중식", "type": "spot", "dist": "도보 10분"}, {"name": "오르골당 · 르타오 본점", "sub": "유리공방 · 디저트", "type": "spot", "dist": "도보 8분"}, {"name": "오타루 운하 눈빛거리", "sub": "17:00 촛불 야경 · 석식", "type": "spot", "dist": "고속도로 85분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "무료주차 복귀 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "마이리얼트립 비에이·후라노 일일 버스투어 & 삿포로 눈축제 · 대게 만찬", "photo": "images/biei_winter.jpg", "caption": "비에이·후라노 일일 버스투어 및 저녁 삿포로 눈축제 관람", "schedule": ["삿포로역 북구 일일주차 후 07:50~18:45 비에이·후라노 한국어 가이드 버스투어", "하차 후 오도리 눈축제·스스키노 대게 가이세키 만찬·다누키코지 돈키호테 쇼핑 후 복귀"], "day_sroad": [{"name": "삿포로역 주차 · 탑승", "sub": "07:50 투어버스 출발", "type": "start", "dist": "투어버스"}, {"name": "비에이 설원 · 중식", "sub": "패치워크 · 크리스마스트리", "type": "spot", "dist": "투어버스"}, {"name": "흰수염폭포 · 닝글테라스", "sub": "시로가네 · 숲속 공방", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "오도리 눈축제 · 스스키노", "sub": "대설상 · 대게 · 돈키호테", "type": "spot", "dist": "고속도로 55분"}, {"name": "그랜드 호텔 뉴 오지", "sub": "도마코마이 숙박 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "미나토 어시장 브런치 · 이온몰 쇼핑 · 공항 디저트관 · 14:40 귀국", "photo": "images/beer_museum.jpg", "caption": "어시장과 이온몰 경유 후 공항 25분 이동", "schedule": ["도마코마이 미나토 어시장 해산물 아침 식사 및 이온몰 쇼핑 후 11:30 차량 반납", "신치토세 국내선 디저트관 쇼핑 후 14:40 직항 귀국"], "day_sroad": [{"name": "미나토 어시장 아침", "sub": "북방조개 · 해물동", "type": "start", "dist": "차량 10분"}, {"name": "이온몰 도마코마이", "sub": "마트 · 드럭스토어 쇼핑", "type": "spot", "dist": "국도 25분"}, {"name": "풀주유 · 오릭스 반납", "sub": "11:30 반납 완료", "type": "spot", "dist": "무료셔틀 12분"}, {"name": "신치토세 디저트관", "sub": "로이스 · 롯카테이 쇼핑", "type": "spot", "dist": "연결통로"}, {"name": "국제선 출국 · 탑승", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 시티호텔 3박(룸온리) + 비에이·후라노 일일 버스투어", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "그랜드 호텔 뉴 오지 도마코마이 (TWIN GRAND × 2실 · 3박 · 룸온리)", "detail": "평면 주차 무료 (코코 도마코마이 75.6만 / 뉴 오지 조식 포함 90.6만)", "cost": 837178}, {"time": "버스투어", "title": "마이리얼트립 비에이·후라노 한국어 가이드 일일 버스투어 (성인 4인)", "detail": "07:50 삿포로역 출발 ~ 18:45 도심 하차", "cost": 260000}]}, {"group": "현장 교통 · 소형 4WD + HEP 패스 + 유류비 + 주차비", "items": [{"time": "1일차 14:00", "title": "오릭스 Fit Hybrid / Rocky 소형SUV 4WD+NOC 완전자차 (27,133엔)", "detail": "70시간(3일 요금)", "cost": 221498}, {"time": "1일차 14:10", "title": "HEP 4일 무제한 고속도로 패스(7,700엔) + ETC 카드 대여(550엔)", "detail": "전 구간 고속도로 통행료 포함", "cost": 67348}, {"time": "2~4일차", "title": "삿포로역·오타루 주차비(2.4만) + 하이브리드 주유(1.6만)", "detail": "호텔 3박 주차 무료", "cost": 40000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "현지 숙박세 + 환율 변동 + 동절기 주유·주차 여유분", "detail": "현장 여유 예산", "cost": 150000}]}]}, {"id": "코스 5", "short_label": "코스 5 · 삿포로 도심 3박 (렌터카 없음)", "sub_label": "눈길 운전 없이 JR 열차 + 버스투어 2회 이용", "title": "코스 5 · [무운전 도심 스테이] 홀리데이 인 오도리 IHG 3박 + JR + 버스투어 2회(비에이 · 남부온천)", "dates": "2027.02.06(토) 10:20 인천 출발 – 02.09(화) 14:40 신치토세 귀국 · 오도리 공원 도보 3분 · 눈길 자가운전 없음", "hotel_cost": 2868619, "car_cost": 132000, "tour_cost": 540000, "drive_cost": 0, "buffer_cost": 220000, "base_total": 3540619, "total": 3760619, "per_person": 940155, "gmaps_url": "https://www.google.com/maps/dir/New+Chitose+Airport/Holiday+Inn+%26+Suites+Sapporo+Odori+Park/Biei+Station/Noboribetsu+Jigokudani/Otaru+Canal/", "buffer_detail": "삿포로 숙박세(약 4.9만) + 시내 택시·지하철 기본 이동비(7.1만) + 환율 변동 여유분(10.0만)", "option_note": "남부 버스투어 대신 오타루·삿포로 도심 자유일정으로 구성하면 버스투어 비용이 26만 원(비에이 1회)으로 줄어 버퍼 포함 총 3,480,619원입니다.", "summary": "눈길 운전이 부담스러울 경우 렌터카를 아예 빌리지 않고, 오도리 눈축제장 도보 3분 거리인 홀리데이 인 오도리 IHG(룸온리 286.9만, 2/05까지 무료취소, 관내 대욕장)에 3박 머물며 공항과 오타루는 JR 쾌속 에어포트 열차로, 비에이·후라노(2일차)와 노보리베츠·도야·시코츠호(3일차)는 마이리얼트립 일일 버스투어로 편안하게 다녀오는 무운전 플랜입니다.", "experience_matrix": {"festival_onsen": "오도리 공원 눈축제 & 스스키노 얼음축제 매일 도보 관람 · 비에이·후라노 일일 버스투어(2일차) · 노보리베츠·도야·시코츠호 버스투어(3일차) + 호텔 대욕장", "gourmet": "스스키노 징기스칸(1일차) · 비에이 중식 & 스스키노 대게 가이세키(2일차) · 니조시장 카이센동 & 오타루 디저트/스프카레(3~4일차) · 공항 라멘도장(4일차)", "shopping": "다누키코지 메가 돈키호테 & 파르코(1일차) · 다이마루 백화점 삿포로점 & 스텔라 플레이스(2~3일차) · 신치토세 공항 디저트 월드(4일차)"}, "map_pins": [{"day": 1, "num": "1", "color": "#18181b", "lat": 42.7752, "lng": 141.6923, "name": "신치토세 공항역 (JR 쾌속 에어포트 37분)", "meta": "1일차 삿포로역 직통 열차 탑승 / 4일차 귀국"}, {"day": 1, "num": "2", "color": "#1e3a5f", "lat": 43.0588, "lng": 141.3512, "name": "홀리데이 인 & 스위트 오도리 공원 IHG (3박)", "meta": "오도리 눈축제장 도보 3분 · 투어 집결지(TV타워) 도보 7분"}, {"day": 1, "num": "3", "color": "#991b1b", "lat": 43.0553, "lng": 141.3533, "name": "스스키노 · 다누키코지 · 다이마루 백화점", "meta": "징기스칸·대게·돈키호테·니조시장 전 구간 도보 이동"}, {"day": 2, "num": "4", "color": "#2b7a78", "lat": 43.5906, "lng": 142.4682, "name": "비에이 · 흰수염폭포 · 닝글테라스 (버스투어 1)", "meta": "2일차 오도리 TV타워 도보 탑승 ~ 저녁 도심 하차"}, {"day": 3, "num": "5", "color": "#b45309", "lat": 42.4975, "lng": 141.1476, "name": "노보리베츠 · 도야호 · 시코츠호 (버스투어 2)", "meta": "3일차 남부 일일 버스투어 (또는 JR 32분 오타루 자유여행)"}], "bookings": [{"step": "사전예약 1 · 홀리데이 인 오도리 IHG 3박 (룸온리)", "item": "71㎡ 1베드룸/2베드룸 스위트 또는 트윈 2실 (2/05 무료취소)", "spec": "오도리 공원 도보 3분 · 관내 대욕장 · 버스투어 출발지(오도리 TV타워)까지 걸어서 이동 가능", "cost": "2,868,619원", "links": [{"label": "마이리얼트립 객실 확인", "url": "https://accommodation.myrealtrip.com/union/products/1725644?checkIn=2027-02-06&checkOut=2027-02-09&adultCount=2&childCount=0&isDomestic=false", "primary": true}, {"label": "트립닷컴 엑셀 도큐(311.4만)", "url": "https://kr.trip.com/hotels/list?cityId=641&checkin=2027-02-06&checkout=2027-02-09&crn=2&adult=4&children=0&keyword=Sapporo%20Excel%20Hotel%20Tokyu&listFilters=29~1%2A29%2A1~4%2A2%2C17~1%2A17%2A1%2C4~2%2A4%2A2%2C5~1%2A5%2A1%2C80~2~1%2A80%2A2&curr=KRW&locale=ko-KR"}]}, {"step": "사전예약 2 · 마이리얼트립 일일 버스투어 2회 (4인)", "item": "비에이·후라노 투어(26만) + 노보리베츠·도야·시코츠호 투어(28만)", "spec": "운전·주차·주유 신경 쓸 필요 없이 오도리 TV타워에서 탑승해 도심으로 돌아오는 구성", "cost": "540,000원 (4인 2일)", "links": [{"label": "마이리얼트립 삿포로 투어", "url": "https://www.myrealtrip.com/cities?key=Sapporo", "primary": true}]}, {"step": "열차 이동(13.2만) + 예비비 버퍼(22.0만)", "item": "JR 쾌속 에어포트 지정석(U-Seat) 왕복 + 시내 교통 버퍼", "spec": "신치토세공항↔삿포로역 37분 직통(지정석 1인 편도 1,990엔) · 필요 시 삿포로↔오타루 JR 쾌속 32분(750엔)", "cost": "열차 13.2만 + 버퍼 22.0만", "links": [{"label": "JR 홋카이도 쾌속 에어포트 안내", "url": "https://www.jrhokkaido.co.jp/global/korean/travel/airport.html", "primary": true}]}], "macro_roadmap": [{"day": "1일차 · 2/6(토) JR 공항쾌속 도심 입성 · 눈축제 · 스스키노", "stops": [{"name": "신치토세 공항역", "sub": "JR 쾌속 에어포트 37분", "type": "start", "dist": "전철 37분"}, {"name": "홀리데이 인 오도리", "sub": "도심 체크인", "type": "spot", "dist": "도보 3분"}, {"name": "오도리 · 스스키노", "sub": "눈축제 · 징기스칸 · 돈키호테", "type": "spot", "dist": "도보 5분"}, {"name": "홀리데이 인 오도리", "sub": "관내 대욕장 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2/7(일) 비에이·후라노 버스투어 & 대게 만찬", "stops": [{"name": "오도리 TV타워 집결", "sub": "도보 7분 · 08:00 출발", "type": "spot", "dist": "투어버스"}, {"name": "비에이 · 닝글테라스", "sub": "설원 · 흰수염폭포", "type": "spot", "dist": "18:45 스스키노 하차"}, {"name": "스스키노 대게 만찬", "sub": "대게 가이세키 저녁", "type": "spot", "dist": "도보 6분"}, {"name": "홀리데이 인 오도리", "sub": "삿포로 도심 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2/8(월) 노보리베츠·시코츠호 버스투어 (또는 JR 오타루)", "stops": [{"name": "오도리 TV타워 집결", "sub": "남부 일일 버스투어", "type": "spot", "dist": "투어버스"}, {"name": "노보리베츠 · 도야호", "sub": "지옥계곡 & 호수 설경", "type": "spot", "dist": "투어버스"}, {"name": "시코츠호 얼음축제", "sub": "얼음기둥 관람 · 복귀", "type": "spot", "dist": "18:30 도심 하차"}, {"name": "다이마루 · 스프카레", "sub": "백화점 쇼핑 & 석식", "type": "spot", "dist": "치카호 도보"}, {"name": "홀리데이 인 오도리", "sub": "삿포로 도심 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2/9(화) 니조시장 카이센동 · JR 공항 이동 · 귀국", "stops": [{"name": "니조시장 아침식사", "sub": "성게·연어알 카이센동", "type": "spot", "dist": "JR 37분"}, {"name": "신치토세 디저트 · 라멘", "sub": "로이스 · 롯카테이 · 출국", "type": "spot", "dist": "14:40 출발"}, {"name": "인천국제공항", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "day_cards": [{"day": "1일차 · 2027.02.06(토)", "title": "JR 쾌속 에어포트 도심 이동 · 오도리 눈축제 · 스스키노 징기스칸", "photo": "images/susukino.jpg", "caption": "차량 렌트 없이 JR 열차 37분 만에 삿포로 도심 진입", "schedule": ["13:10 신치토세 도착 후 국내선 지하 JR 신치토세공항역에서 쾌속 에어포트 지정석(U-Seat) 탑승 → 37분 만에 삿포로역 도착", "홀리데이 인 오도리 체크인 후 오도리 공원 눈축제, 스스키노 징기스칸 저녁, 다누키코지 메가 돈키호테 도보 쇼핑"], "day_sroad": [{"name": "신치토세 공항역", "sub": "JR 쾌속 에어포트 탑승", "type": "start", "dist": "전철 37분"}, {"name": "홀리데이 인 오도리", "sub": "체크인 · 짐 보관", "type": "spot", "dist": "도보 3분"}, {"name": "오도리 공원 눈축제", "sub": "대설상 산책", "type": "spot", "dist": "도보 6분"}, {"name": "스스키노 징기스칸", "sub": "양고기 숯불구이 석식", "type": "spot", "dist": "도보 4분"}, {"name": "다누키코지 돈키호테", "sub": "드럭스토어 면세 쇼핑", "type": "spot", "dist": "도보 5분"}, {"name": "홀리데이 인 오도리", "sub": "관내 대욕장 숙박 (1박)", "type": "stay", "dist": ""}]}, {"day": "2일차 · 2027.02.07(일)", "title": "오도리 TV타워 도보 탑승 · 비에이·후라노 버스투어 · 스스키노 대게 만찬", "photo": "images/biei_winter.jpg", "caption": "호텔에서 도보 7분 거리인 오도리 TV타워 집결지에서 바로 버스투어 출발", "schedule": ["07:50 호텔 도보 7분 거리인 오도리 공원 TV타워 집결지에서 비에이·후라노 투어버스 탑승", "패치워크 로드·크리스마스트리·비에이 중식·흰수염폭포·닝글테라스 투어 후 18:45 스스키노 하차 → 대게 가이세키 저녁"], "day_sroad": [{"name": "오도리 TV타워 집결", "sub": "호텔 도보 7분 · 탑승", "type": "start", "dist": "투어버스"}, {"name": "비에이 패치워크 · 트리", "sub": "설원 포토존", "type": "spot", "dist": "투어버스"}, {"name": "비에이 중식 · 흰수염폭포", "sub": "에비동 & 푸른 폭포", "type": "spot", "dist": "투어버스"}, {"name": "후라노 닝글테라스", "sub": "숲속 공방 점등", "type": "spot", "dist": "18:45 도심 하차"}, {"name": "스스키노 대게 만찬", "sub": "대게 가이세키 저녁", "type": "spot", "dist": "도보 6분"}, {"name": "홀리데이 인 오도리", "sub": "도심 연박 (2박)", "type": "stay", "dist": ""}]}, {"day": "3일차 · 2027.02.08(월)", "title": "노보리베츠·도야·시코츠호 버스투어(또는 JR 오타루) & 다이마루 쇼핑", "photo": "images/noboribetsu.jpg", "caption": "남부 화산 온천과 호수 얼음축제도 일일 투어버스로 환승 없이 이동", "schedule": ["선택 A: 마이리얼트립 노보리베츠 지옥계곡·도야호·시코츠호 얼음축제 일일 버스투어 탑승", "선택 B: JR 쾌속(32분)으로 오타루 자유여행(삼각시장·오르골당·르타오·오타루 눈빛거리 축제) 후 저녁 귀환 & 다이마루 백화점"], "day_sroad": [{"name": "오도리 집결 · 출발", "sub": "남부 일일 투어버스", "type": "start", "dist": "투어버스"}, {"name": "노보리베츠 지옥계곡", "sub": "유황계곡 & 온천가", "type": "spot", "dist": "투어버스"}, {"name": "도야호 전망대", "sub": "칼데라 호수 설경", "type": "spot", "dist": "투어버스"}, {"name": "시코츠호 얼음축제", "sub": "얼음기둥 관람", "type": "spot", "dist": "18:30 삿포로역 하차"}, {"name": "다이마루 · 스프카레", "sub": "식품관 쇼핑 & 석식", "type": "spot", "dist": "치카호 10분"}, {"name": "홀리데이 인 오도리", "sub": "도심 연박 (3박)", "type": "stay", "dist": ""}]}, {"day": "4일차 · 2027.02.09(화)", "title": "니조시장 카이센동 아침식사 · JR 쾌속 공항 이동 · 디저트관 · 14:40 귀국", "photo": "images/snow_festival.jpg", "caption": "차량 반납 절차 없이 11:15 열차 탑승만으로 11:52 공항 직결 도착", "schedule": ["08:00 니조시장 카이센동 아침 식사 및 오도리 공원 산책 후 체크아웃", "11:15 삿포로역 JR 쾌속 에어포트 탑승 → 11:52 신치토세 공항 도착 → 라멘·디저트관 쇼핑 후 14:40 출국"], "day_sroad": [{"name": "니조시장 아침식사", "sub": "성게·연어알 카이센동", "type": "start", "dist": "택시/지하철"}, {"name": "JR 삿포로역 탑승", "sub": "11:15 쾌속 에어포트", "type": "spot", "dist": "전철 37분"}, {"name": "신치토세 디저트관", "sub": "로이스 · 롯카테이 · 라멘", "type": "spot", "dist": "연결통로"}, {"name": "국제선 수속 · 출발", "sub": "14:40 트리니티 직항", "type": "spot", "dist": "비행 3시간 15분"}, {"name": "인천국제공항 도착", "sub": "18:00경 도착", "type": "end", "dist": ""}]}], "timeline": [{"group": "사전 예약 · 오도리 도심 4성 3박(룸온리) + 일일 버스투어 2회", "items": [{"time": "항공 확정", "title": "트리니티항공(티웨이) 인천↔신치토세 왕복 4인 (예약번호 HA2638714658)", "detail": "2/6 10:20 출발 ~ 2/9 14:40 귀국 (결제 완료)", "cost": 0}, {"time": "숙소 3박", "title": "홀리데이 인 & 스위트 삿포로 오도리 공원 IHG (스위트/트윈 · 룸온리)", "detail": "2/05까지 무료취소 · 관내 대욕장 보유", "cost": 2868619}, {"time": "버스투어 1", "title": "마이리얼트립 비에이·후라노 한국어 일일 버스투어 (성인 4인)", "detail": "2일차 오도리 TV타워 출발", "cost": 260000}, {"time": "버스투어 2", "title": "마이리얼트립 노보리베츠·도야호·시코츠호 일일 버스투어 (성인 4인)", "detail": "3일차 이용 (오타루 JR 자유일정 대체 시 제외 가능)", "cost": 280000}]}, {"group": "현장 열차 교통 · JR 쾌속 에어포트 왕복", "items": [{"time": "1·4일차", "title": "JR 쾌속 에어포트 신치토세공항↔삿포로역 지정석(U-Seat) 왕복 4인 + 오타루 예비", "detail": "눈길 직접 운전·주유·주차 비용 없음", "cost": 132000}]}, {"group": "예비비 버퍼 (식비 · 개인 쇼핑 예산 별도)", "items": [{"time": "예비비 버퍼", "title": "삿포로 숙박세 + 도심 택시/지하철 기본 이동 + 환율 변동 여유분", "detail": "현장 여유 예산", "cost": 220000}]}]}];
+const DOWNTOWN_PINS = [{"num": "A", "color": "#475569", "lat": 43.0684, "lng": 141.3508, "name": "삿포로역 북구(비에이 투어 집결) · 다이마루 백화점", "meta": "07:50 버스투어 출발지 · 지하 1층 디저트 식품관 · 스텔라 플레이스"}, {"num": "B", "color": "#1e3a5f", "lat": 43.0638, "lng": 141.3565, "name": "호텔 몬테레이 에델호프 삿포로 (4.5성 스파)", "meta": "14층 천연온천 스파 · 삿포로역·오도리 도보 6분"}, {"num": "C", "color": "#18181b", "lat": 43.0626, "lng": 141.3535, "name": "삿포로 시계탑 · 치카호 지하보행공간", "meta": "삿포로역~오도리~스스키노 1.9km 난방 지하도 연결"}, {"num": "D", "color": "#991b1b", "lat": 43.0604, "lng": 141.351, "name": "오도리 공원 눈축제 행사장 · TV타워 전망대", "meta": "2/4~2/11 무료 개방 · TV타워 전망대는 마이리얼트립 사전예매 가능"}, {"num": "E", "color": "#1e3a5f", "lat": 43.0588, "lng": 141.3472, "name": "홀리데이 인 & 스위트 삿포로 오도리 공원 IHG", "meta": "오도리 공원 서쪽 도보 3분 · 관내 대욕장"}, {"num": "F", "color": "#b45309", "lat": 43.0582, "lng": 141.3588, "name": "니조시장 (오이소 · 돈부리차야)", "meta": "07:00~ 오픈 · 룸온리 숙박 시 아침 성게·연어알 카이센동 명소"}, {"num": "G", "color": "#475569", "lat": 43.0568, "lng": 141.3524, "name": "다누키코지 아케이드 · 메가 돈키호테 본점", "meta": "지붕 아케이드 상점가 · 드럭스토어·위스키·기념품 면세"}, {"num": "H", "color": "#991b1b", "lat": 43.0546, "lng": 141.3536, "name": "스스키노 얼음축제 · 대게/징기스칸 미식 거리", "meta": "카니혼케·효세츠노몬(대게) · 시로쿠마·마츠오(징기스칸) 사전예약 권장"}];
 let activeCaseId = '코스 1';
+let currentMapMode = 'course';
 
 let spkMap = null;
 let spkLayerGroup = null;
-let currentSpkCat = 'all';
 
 function fmtMan(n) {
   return (n / 10000).toFixed(1) + '만';
 }
 
 function switchTab(tab, scrollToTop) {
-  if (!['plan', 'rental', 'hotels'].includes(tab)) tab = 'plan';
+  if (!['plan', 'tours', 'rental', 'hotels'].includes(tab)) tab = 'plan';
   document.querySelectorAll('.nav-tab').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.tab === tab);
   });
@@ -1377,7 +1458,7 @@ function switchTab(tab, scrollToTop) {
     requestAnimationFrame(() => {
       initSapporoMapIfNeeded();
       spkMap.invalidateSize();
-      renderSapporo(currentSpkCat);
+      renderMap();
     });
   }
 }
@@ -1393,6 +1474,7 @@ function renderHbarChart() {
   document.getElementById('hbar-chart-rows').innerHTML = CASES_DATA.map(c => {
     const wHtl = (c.hotel_cost / CHART_MAX * 100).toFixed(3);
     const wCar = (c.car_cost / CHART_MAX * 100).toFixed(3);
+    const wTur = (c.tour_cost / CHART_MAX * 100).toFixed(3);
     const wDrv = (c.drive_cost / CHART_MAX * 100).toFixed(3);
     const wBuf = (c.buffer_cost / CHART_MAX * 100).toFixed(3);
     const isAct = c.id === activeCaseId;
@@ -1407,15 +1489,17 @@ function renderHbarChart() {
             <div class="hbar-gridlines">${gridHtml}</div>
             <div class="hbar-track">
               <div class="hbar-seg" style="width:${wHtl}%;background:var(--seg-htl);" title="숙소 2실: ${c.hotel_cost.toLocaleString()}원"></div>
-              <div class="hbar-seg" style="width:${wCar}%;background:var(--seg-car);" title="렌터카: ${c.car_cost.toLocaleString()}원"></div>
-              <div class="hbar-seg" style="width:${wDrv}%;background:var(--seg-drv);" title="유류·톨비·주차: ${c.drive_cost.toLocaleString()}원"></div>
+              <div class="hbar-seg" style="width:${wCar}%;background:var(--seg-car);" title="차량/열차: ${c.car_cost.toLocaleString()}원"></div>
+              <div class="hbar-seg" style="width:${wTur}%;background:var(--seg-tour);" title="일일 버스투어(4인): ${c.tour_cost.toLocaleString()}원"></div>
+              ${c.drive_cost > 0 ? `<div class="hbar-seg" style="width:${wDrv}%;background:var(--seg-drv);" title="유류·톨비·주차: ${c.drive_cost.toLocaleString()}원"></div>` : ''}
               <div class="hbar-seg" style="width:${wBuf}%;background:var(--seg-buf);" title="예비비 버퍼: ${c.buffer_cost.toLocaleString()}원"></div>
             </div>
           </div>
           <div class="hbar-breakdown-line">
             <span>숙소 <b>${fmtMan(c.hotel_cost)}</b></span>
-            <span>렌터카 <b>${fmtMan(c.car_cost)}</b></span>
-            <span>유류·톨·주차 <b>${fmtMan(c.drive_cost)}</b></span>
+            <span>차량/열차 <b>${fmtMan(c.car_cost)}</b></span>
+            <span>버스투어 <b>${fmtMan(c.tour_cost)}</b></span>
+            ${c.drive_cost > 0 ? `<span>유류·톨·주차 <b>${fmtMan(c.drive_cost)}</b></span>` : ''}
             <span>버퍼 <b>+${fmtMan(c.buffer_cost)}</b></span>
           </div>
         </div>
@@ -1431,17 +1515,19 @@ function renderHbarChart() {
 function calcSim() {
   const htl = Number(document.getElementById('sim-htl').value);
   const car = Number(document.getElementById('sim-car').value);
+  const tour = Number(document.getElementById('sim-tour').value);
   const drive = Number(document.getElementById('sim-drive').value);
   const buf = Number(document.getElementById('sim-buf').value);
   const meal = Number(document.getElementById('sim-meal').value);
-  const baseTotal = htl + car + drive;
+  const baseTotal = htl + car + tour + drive;
   const grandTotal = baseTotal + buf + meal;
   const per = Math.round(grandTotal / 4);
 
   const denom = Math.max(1, grandTotal);
   const segs = [
     { label: '숙소 2실', val: htl, color: 'var(--seg-htl)' },
-    { label: '렌터카', val: car, color: 'var(--seg-car)' },
+    { label: '차량/열차', val: car, color: 'var(--seg-car)' },
+    { label: '버스투어(4인)', val: tour, color: 'var(--seg-tour)' },
     { label: '유류·톨·주차', val: drive, color: 'var(--seg-drv)' },
     { label: '예비비 버퍼', val: buf, color: 'var(--seg-buf)' },
   ];
@@ -1458,115 +1544,116 @@ function calcSim() {
     .join('');
 
   document.getElementById('sim-desc').textContent =
-    `실측 고정비 ${baseTotal.toLocaleString()}원` +
+    `실측 고정비·투어 합계 ${baseTotal.toLocaleString()}원` +
     (buf > 0 ? ` + 예비비 버퍼 ${buf.toLocaleString()}원` : '') +
     (meal > 0 ? ` + 식비·온천 ${meal.toLocaleString()}원` : ' (식비·개인 쇼핑 별도)');
   document.getElementById('sim-total').textContent = grandTotal.toLocaleString() + '원';
   document.getElementById('sim-per').textContent = `1인당 ${per.toLocaleString()}원`;
 }
 
-function createPin(color, label, size = 25) {
+function createGmapPin(color, label) {
   return L.divIcon({
     className: '',
-    html: `<div class="map-pin" style="width:${size}px;height:${size}px;background:${color};">${label}</div>`,
-    iconSize: [size, size],
-    iconAnchor: [size / 2, size / 2],
-    popupAnchor: [0, -size / 2]
+    html: `<div class="gmap-pin" style="background:${color};">${label}</div>`,
+    iconSize: [28, 28],
+    iconAnchor: [14, 14],
+    popupAnchor: [0, -14]
   });
 }
-
-const SPK_SPOTS = [
-  { cat: 'apt', code: '공항', color: '#18181b', lat: 42.77520, lng: 141.69230, name: '신치토세 공항 · 라멘도장 · 디저트관', meta: '2/6 13:10 도착(14:00 인수) · 2/9 11:30 반납(14:40 출발)', desc: '국내선 3층 라멘도장 및 2층 로이스·롯카테이·옥수수빵 디저트 쇼핑' },
-  { cat: 'base', sub: 'htl', code: '숙1', color: '#2f6b55', lat: 42.63770, lng: 141.59944, name: '그랜드 호텔 뉴 오지 (도마코마이)', meta: '공항 25분 · 노보리베츠 40분 · 평면 무료주차', desc: '코스 1 전반 2박 및 코스 4 3박 연박 호텔 · 인근 이온몰 도마코마이 위치' },
-  { cat: 'base', sub: 'htl', code: '숙2', color: '#2f6b55', lat: 42.63210, lng: 141.59780, name: '뉴 도마코마이 프린스 호텔 나고미', meta: '인공온천 대욕장 · 향토 조식 뷔페 · 1/27 무료취소', desc: '코스 2 3박 연박 호텔' },
-  { cat: 'west', sub: 'htl', code: '숙3', color: '#2f6b55', lat: 43.14890, lng: 141.04560, name: '아사리 클라스 호텔 오타루', meta: '숲속 노천온천 리조트 · 오타루 운하 15분 · 삿포로 30분', desc: '코스 3 3박 연박 리조트 (27㎡ 금연 트윈 2실 · 무료주차)' },
-  { cat: 'downtown', sub: 'htl', code: '숙4', color: '#1e3a5f', lat: 43.06380, lng: 141.35650, name: '호텔 몬테레이 에델호프 삿포로 (4.5성)', meta: '14층 천연온천 스파 · 삿포로역·오도리 도보 6분', desc: '코스 1 후반 1박 호텔 (2/03까지 무료취소)' },
-  { cat: 'downtown', sub: 'htl', code: '숙5', color: '#1e3a5f', lat: 43.05880, lng: 141.35120, name: '홀리데이 인 & 스위트 오도리 공원 IHG', meta: '오도리 공원 도보 3분 · 관내 대욕장 · 전관 금연', desc: '코스 5 도심 3박 연박 호텔' },
-  { cat: 'downtown', sub: 'fest', code: '축제1', color: '#991b1b', lat: 43.06000, lng: 141.34800, name: '삿포로 오도리 공원 눈축제 행사장', meta: '2027.02.04~02.11 · 대설상 야간 라이트업(~22:00)', desc: '치카호 난방 지하보도로 삿포로역~오도리~스스키노 연결' },
-  { cat: 'downtown', sub: 'fest', code: '미식', color: '#991b1b', lat: 43.05530, lng: 141.35330, name: '스스키노 얼음축제 · 대게/징기스칸 · 돈키호테', meta: '얼음조각 거리 · 다누키코지 메가 돈키호테 면세 쇼핑', desc: '카니혼케·효세츠노몬(대게), 시로쿠마·마츠오(징기스칸), 가라쿠(스프카레) 밀집' },
-  { cat: 'downtown', sub: 'shop', code: '쇼핑1', color: '#475569', lat: 43.06830, lng: 141.35020, name: '삿포로역 다이마루 백화점 · 스텔라 플레이스', meta: '지하 1층 디저트 식품관(스노우치즈·바움쿠헨) · 패션 면세', desc: '삿포로 맥주박물관까지 차량 8분' },
-  { cat: 'west', sub: 'shop', code: '쇼핑2', color: '#475569', lat: 42.97180, lng: 141.47120, name: '미츠이 아웃렛 파크 기타히로시마', meta: '공항 30분 · 삿포로 30분 · 도마코마이 45분', desc: '실내형 2층 아웃렛 몰 · 몽벨·아크테릭스·빔즈·유니클로 면세 쇼핑' },
-  { cat: 'south', code: '온천', color: '#b45309', lat: 42.49750, lng: 141.14760, name: '노보리베츠 지옥계곡 & 다키모토칸 유황온천', meta: '공항 55분 · 도마코마이 40분', desc: '설경 화산 계곡 산책 및 대형 유황 노천탕 당일 입욕' },
-  { cat: 'south', code: '축제2', color: '#b45309', lat: 42.76880, lng: 141.40670, name: '치토세 · 시코츠호 얼음축제 (효토 마츠리)', meta: '2027.01.30~02.23 · 16:30~20:00 야간 라이트업', desc: '공항 35분 · 도마코마이 30분 거리의 호수 얼음 기둥 축제' },
-  { cat: 'west', code: '축제3', color: '#0369a1', lat: 43.19990, lng: 141.00180, name: '오타루 운하 눈빛거리 축제 · 삼각시장 · 오르골당', meta: '2027.02.06~02.13 (17:00~21:00 촛불 부표 점등)', desc: '카이센동·초밥 점심, 사카이마치 유리공방·르타오 본점 디저트, 저녁 운하 촛불 산책' },
-  { cat: 'west', code: '양조', color: '#0369a1', lat: 43.18740, lng: 140.79130, name: '닛카 요이치 위스키 증류소', meta: '오타루에서 고속도로 25~30분', desc: '석조 증류소 설경 및 위스키 박물관·기프트샵' }
-];
 
 function initSapporoMapIfNeeded() {
   if (spkMap) return;
-  spkMap = L.map('map-sapporo', { scrollWheelZoom: true }).setView([42.92, 141.35], 9);
-  const esri = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-    attribution: 'Tiles &copy; Esri, OpenStreetMap', maxZoom: 19
+  spkMap = L.map('map-sapporo', { scrollWheelZoom: true }).setView([43.0, 141.5], 8);
+  const gRoad = L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&hl=ko&scale=2&x={x}&y={y}&z={z}', {
+    subdomains: ['0', '1', '2', '3'],
+    attribution: 'Map data &copy; Google',
+    maxZoom: 20
   }).addTo(spkMap);
-  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; OpenStreetMap contributors', maxZoom: 19
+  const gHybrid = L.tileLayer('https://mt{s}.google.com/vt/lyrs=y&hl=ko&scale=2&x={x}&y={y}&z={z}', {
+    subdomains: ['0', '1', '2', '3'],
+    attribution: 'Imagery &copy; Google',
+    maxZoom: 20
   });
-  L.control.layers({ '도로 지도 (Esri)': esri, '현지어 병기 (OSM)': osm }).addTo(spkMap);
+  L.control.layers({ '구글 지도 (한국어)': gRoad, '구글 위성 지도': gHybrid }).addTo(spkMap);
   spkLayerGroup = L.layerGroup().addTo(spkMap);
 }
 
-function renderSapporo(cat) {
-  currentSpkCat = cat;
-  if (!spkMap) return;
+function setMapMode(mode, btn) {
+  currentMapMode = mode;
+  document.querySelectorAll('#spk-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderMap();
+}
+
+function renderMap() {
+  initSapporoMapIfNeeded();
   spkLayerGroup.clearLayers();
   const listEl = document.getElementById('spk-list');
   listEl.innerHTML = '';
 
-  const filtered = SPK_SPOTS.filter(s => {
-    if (cat === 'all') return true;
-    if (cat === 'base') return s.cat === 'base' || s.sub === 'htl' || s.cat === 'apt';
-    if (cat === 'downtown') return s.cat === 'downtown';
-    return s.cat === cat || s.cat === 'apt';
-  });
+  const selected = CASES_DATA.find(c => c.id === activeCaseId) || CASES_DATA[0];
+  document.getElementById('map-course-title').textContent =
+    currentMapMode === 'downtown'
+      ? '삿포로 도심 상세 지도 (눈축제 · 미식 · 쇼핑 · 호텔)'
+      : `${selected.id} 동선 지도 (구글 지도 한국어)`;
+  document.getElementById('gmaps-ext-btn').href = selected.gmaps_url;
+
+  let pins = [];
+  if (currentMapMode === 'downtown') {
+    pins = DOWNTOWN_PINS;
+  } else if (currentMapMode === 'day1') {
+    pins = selected.map_pins.filter(p => p.day === 1);
+  } else if (currentMapMode === 'day2') {
+    pins = selected.map_pins.filter(p => p.day === 2 || p.num === '3' || p.num === '4');
+  } else if (currentMapMode === 'day3') {
+    pins = selected.map_pins.filter(p => p.day === 3);
+  } else {
+    pins = selected.map_pins;
+  }
 
   const bounds = [];
-  filtered.forEach(s => {
-    const sz = s.code.length >= 3 ? 31 : 26;
-    const m = L.marker([s.lat, s.lng], { icon: createPin(s.color, s.code, sz) })
-      .bindTooltip(s.name, { direction: 'top', offset: [0, -10] })
-      .bindPopup(`<strong>${s.name}</strong><br/><span style="color:#52525b;font-size:12.4px;">${s.meta}</span><br/><span style="font-size:12.4px;">${s.desc}</span>`)
+  const latlngs = [];
+  pins.forEach(p => {
+    const gUrl = `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
+    const m = L.marker([p.lat, p.lng], { icon: createGmapPin(p.color, p.num) })
+      .bindTooltip(p.name, { direction: 'top', offset: [0, -12] })
+      .bindPopup(`<strong>${p.num}. ${p.name}</strong><br/><span style="color:#52525b;font-size:12.3px;">${p.meta}</span><br/><a href="${gUrl}" target="_blank" style="font-size:12px;color:#1e3a5f;font-weight:600;">구글 지도에서 위치 보기 ↗</a>`)
       .addTo(spkLayerGroup);
-    bounds.push([s.lat, s.lng]);
+    bounds.push([p.lat, p.lng]);
+    latlngs.push([p.lat, p.lng]);
 
     const row = document.createElement('div');
     row.className = 'spot-item';
     row.innerHTML = `
-      <span class="spot-badge" style="background:${s.color};">${s.code}</span>
+      <span class="spot-badge" style="background:${p.color};">${p.num}</span>
       <div class="spot-info">
-        <div class="s-name">${s.name}</div>
-        <div class="s-meta">${s.meta}</div>
+        <div class="s-name">${p.name}</div>
+        <div class="s-meta">${p.meta}</div>
       </div>
     `;
     row.onclick = () => {
-      spkMap.flyTo([s.lat, s.lng], s.cat === 'downtown' ? 15 : 12, { duration: 0.5 });
+      spkMap.flyTo([p.lat, p.lng], currentMapMode === 'downtown' ? 16 : 12, { duration: 0.45 });
       m.openPopup();
     };
     listEl.appendChild(row);
   });
 
-  if (cat === 'all' || cat === 'south') {
-    L.polyline([[42.7752, 141.6923], [42.4975, 141.1476], [42.7688, 141.4067], [42.6377, 141.5994]], { color: '#b45309', weight: 2.5, opacity: 0.75 }).addTo(spkLayerGroup);
-  }
-  if (cat === 'all' || cat === 'west') {
-    L.polyline([[42.6377, 141.5994], [42.9718, 141.4712], [43.0638, 141.3565], [43.1489, 141.0456], [43.1999, 141.0018], [43.1874, 140.7913]], { color: '#0369a1', weight: 2.5, opacity: 0.75 }).addTo(spkLayerGroup);
+  if (currentMapMode !== 'downtown' && latlngs.length >= 2) {
+    L.polyline(latlngs, { color: '#1e3a5f', weight: 2.5, opacity: 0.65, dashArray: '6 6' }).addTo(spkLayerGroup);
   }
 
   if (bounds.length > 0) {
-    spkMap.fitBounds(bounds, { padding: [36, 36], maxZoom: cat === 'downtown' ? 14 : 11 });
+    spkMap.fitBounds(bounds, {
+      padding: [24, 24],
+      maxZoom: currentMapMode === 'downtown' ? 15 : 11
+    });
   }
-}
-
-function filterSapporo(cat, btn) {
-  document.querySelectorAll('#spk-tabs .tab-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  renderSapporo(cat);
 }
 
 function escSvg(s) {
   return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
-/* Macro 4-Row S-Curve (Full 3N4D Flow) */
 function buildMacroSerpentineSvg(days) {
   const X_LEFT = 96, X_RIGHT = 844, ROW_GAP = 140, Y0 = 70, R = ROW_GAP / 2;
   const nRows = days.length;
@@ -1634,7 +1721,6 @@ function buildMacroSerpentineSvg(days) {
   `;
 }
 
-/* Per-Date Detailed 2-Row S-Curve (6~7 Stops Winding Row 1 -> Arc -> Row 2) */
 function buildDaySerpentineSvg(stops) {
   const topCount = Math.ceil(stops.length / 2);
   const rows = [stops.slice(0, topCount), stops.slice(topCount)];
@@ -1701,6 +1787,7 @@ function renderPlanner() {
   document.getElementById('spk-case-nav').innerHTML = CASES_DATA.map(c => {
     const wH = (c.hotel_cost / CHART_MAX * 100).toFixed(1);
     const wC = (c.car_cost / CHART_MAX * 100).toFixed(1);
+    const wT = (c.tour_cost / CHART_MAX * 100).toFixed(1);
     const wD = (c.drive_cost / CHART_MAX * 100).toFixed(1);
     const wB = (c.buffer_cost / CHART_MAX * 100).toFixed(1);
     return `
@@ -1710,6 +1797,7 @@ function renderPlanner() {
         <div class="cb-mini-bar">
           <div style="width:${wH}%;background:var(--seg-htl);"></div>
           <div style="width:${wC}%;background:var(--seg-car);"></div>
+          <div style="width:${wT}%;background:var(--seg-tour);"></div>
           <div style="width:${wD}%;background:var(--seg-drv);"></div>
           <div style="width:${wB}%;background:var(--seg-buf);"></div>
         </div>
@@ -1721,36 +1809,42 @@ function renderPlanner() {
 
   const pHtl = (selected.hotel_cost / selected.total * 100).toFixed(1);
   const pCar = (selected.car_cost / selected.total * 100).toFixed(1);
+  const pTur = (selected.tour_cost / selected.total * 100).toFixed(1);
   const pDrv = (selected.drive_cost / selected.total * 100).toFixed(1);
   const pBuf = (selected.buffer_cost / selected.total * 100).toFixed(1);
 
   const propBarHtml = `
     <div class="case-prop-box">
       <div class="case-prop-head">
-        <strong>예산 구성 비중 (식비·개인 쇼핑 별도 · 총 ${selected.total.toLocaleString()}원)</strong>
+        <strong>예산 구성 비중 (비에이 버스투어 및 예비비 포함 · 총 ${selected.total.toLocaleString()}원)</strong>
         <span style="color:var(--muted);font-size:12px;">예비비 기준: ${selected.buffer_detail}</span>
       </div>
       <div class="case-prop-bar">
         <div class="hbar-seg" style="width:${pHtl}%;background:var(--seg-htl);"></div>
         <div class="hbar-seg" style="width:${pCar}%;background:var(--seg-car);"></div>
-        <div class="hbar-seg" style="width:${pDrv}%;background:var(--seg-drv);"></div>
+        <div class="hbar-seg" style="width:${pTur}%;background:var(--seg-tour);"></div>
+        ${selected.drive_cost > 0 ? `<div class="hbar-seg" style="width:${pDrv}%;background:var(--seg-drv);"></div>` : ''}
         <div class="hbar-seg" style="width:${pBuf}%;background:var(--seg-buf);"></div>
       </div>
       <div class="case-prop-items">
         <div class="cpi">
-          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-htl);width:10px;height:10px;"></span>숙소 2실 (${pHtl}%)</div>
+          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-htl);width:9px;height:9px;"></span>숙소 2실 (${pHtl}%)</div>
           <div class="cpi-v">${selected.hotel_cost.toLocaleString()}원</div>
         </div>
         <div class="cpi">
-          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-car);width:10px;height:10px;"></span>렌터카 (${pCar}%)</div>
+          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-car);width:9px;height:9px;"></span>차량/열차 (${pCar}%)</div>
           <div class="cpi-v">${selected.car_cost.toLocaleString()}원</div>
         </div>
         <div class="cpi">
-          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-drv);width:10px;height:10px;"></span>유류·톨·주차 (${pDrv}%)</div>
+          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-tour);width:9px;height:9px;"></span>버스투어 (${pTur}%)</div>
+          <div class="cpi-v">${selected.tour_cost.toLocaleString()}원</div>
+        </div>
+        <div class="cpi">
+          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-drv);width:9px;height:9px;"></span>유류·톨·주차 (${pDrv}%)</div>
           <div class="cpi-v">${selected.drive_cost.toLocaleString()}원</div>
         </div>
         <div class="cpi">
-          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-buf);width:10px;height:10px;"></span>예비비 버퍼 (${pBuf}%)</div>
+          <div class="cpi-k"><span class="leg-swatch" style="background:var(--seg-buf);width:9px;height:9px;"></span>예비비 버퍼 (${pBuf}%)</div>
           <div class="cpi-v">+${selected.buffer_cost.toLocaleString()}원</div>
         </div>
       </div>
@@ -1761,7 +1855,7 @@ function renderPlanner() {
   const expHtml = `
     <div class="exp-box">
       <div class="exp-col">
-        <div class="ek">겨울축제 · 천연온천</div>
+        <div class="ek">겨울축제 · 버스투어 · 온천</div>
         <div class="ev">${em.festival_onsen}</div>
       </div>
       <div class="exp-col">
@@ -1859,19 +1953,19 @@ function renderPlanner() {
 
     <div class="sub-heading">
       <span>날짜별 상세 일정 및 일자별 S자 동선 (2/6 토 ~ 2/9 화)</span>
-      <span class="sec-caption">각 날짜별 방문지 · 식사 · 쇼핑 순서와 구간 이동 시간입니다</span>
+      <span class="sec-caption">비에이 일일 버스투어와 3대 겨울축제 · 미식 · 쇼핑 동선</span>
     </div>
     <div class="day-stack">${dayStackHtml}</div>
 
     <div class="sub-heading">
-      <span>예약 바로가기 및 준비 항목</span>
-      <span class="sec-caption">일정(2/6~2/9) 및 객실 조건(2실 · 성인 4인)이 입력된 링크입니다</span>
+      <span>사전 예약 링크 및 준비 순서</span>
+      <span class="sec-caption">일정(2/6~2/9) 및 객실 조건(2실 · 성인 4인)이 반영된 링크입니다</span>
     </div>
     <div class="booking-grid">${bookingsHtml}</div>
 
     <div class="sub-heading">
-      <span>고정경비 및 예비비 세부 내역 (식비 · 개인 쇼핑 별도)</span>
-      <span class="sec-caption">4인 합계 기준</span>
+      <span>고정경비 · 버스투어 · 예비비 세부 내역 (식비 · 개인 쇼핑 별도)</span>
+      <span class="sec-caption">성인 4인 합계</span>
     </div>
     <div class="tbl-scroll">
       <table>
@@ -1900,6 +1994,9 @@ function selectCase(caseId, scrollInto) {
   activeCaseId = caseId;
   renderHbarChart();
   renderPlanner();
+  if (currentMapMode !== 'downtown') {
+    renderMap();
+  }
   if (scrollInto) {
     const el = document.getElementById('plan-planner');
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1910,7 +2007,7 @@ renderHbarChart();
 renderPlanner();
 calcSim();
 const initHash = (location.hash || '').replace('#', '');
-switchTab(['plan', 'rental', 'hotels'].includes(initHash) ? initHash : 'plan', false);
+switchTab(['plan', 'tours', 'rental', 'hotels'].includes(initHash) ? initHash : 'plan', false);
 </script>
 </body>
 </html>
